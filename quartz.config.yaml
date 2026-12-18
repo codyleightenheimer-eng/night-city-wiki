@@ -3,18 +3,52 @@ configuration:
   pageTitle: Night City 2020
   baseUrl: codyleightenheimer-eng.github.io/night-city-wiki
   analytics: null
+  # Matches the player handouts (Session 0, Role dossiers): ink black, hot red,
+  # warning yellow, newsprint paper. Fonts are the same Google Fonts the PDFs use.
   theme:
+    fontOrigin: googleFonts
+    cdnCaching: true
+    typography:
+      title:
+        name: Anton
+        weights: [400]
+      header:
+        name: Oswald
+        weights: [400, 600, 700]
+      body:
+        name: Barlow Semi Condensed
+        weights: [400, 600, 700]
+        includeItalic: true
+      code:
+        name: Share Tech Mono
+        weights: [400]
     colors:
+      lightMode:
+        light: "#efe9dc"
+        lightgray: "#cfc6b4"
+        gray: "#6e665a"
+        darkgray: "#26221d"
+        dark: "#0b0b0d"
+        secondary: "#d0141e"
+        tertiary: "#0b0b0d"
+        highlight: rgba(232, 32, 42, 0.09)
+        textHighlight: "#f5e40099"
       darkMode:
-        light: "#0a0c16"
-        lightgray: "#262a3d"
-        gray: "#6c7393"
-        darkgray: "#d6d8e6"
-        dark: "#f2f3fa"
-        secondary: "#ff3c78"
-        tertiary: "#3cd2e6"
-        highlight: rgba(255, 60, 120, 0.12)
-        textHighlight: "#ff3c7855"
+        light: "#0b0b0d"
+        lightgray: "#34343a"
+        gray: "#8d8d94"
+        darkgray: "#dcdcdc"
+        dark: "#ffffff"
+        secondary: "#ff3a40"
+        tertiary: "#f5e400"
+        highlight: rgba(232, 32, 42, 0.12)
+        textHighlight: "#f5e40055"
 plugins:
   - source: "@quartz-community/obsidian-plugin-ttrpg-tools-maps"
     enabled: true
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        Night City Map: https://codyleightenheimer-eng.github.io/night-city-wiki/night-city-map
+        Gear Catalog: https://codyleightenheimer-eng.github.io/night-city-wiki/gear-catalog/
