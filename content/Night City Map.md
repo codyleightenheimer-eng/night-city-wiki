@@ -20,7 +20,7 @@ width: 100%
 
 ## The whole city
 
-The official Night City Area Freeways map (Night City Sourcebook p. 14), covering the whole metro area from Westbrook and North Oak down to Pacifica and Rancho Coronado. The gray square by the Del Coronado Bridge is Central Night City.
+The official Night City Area Freeways map (Night City Sourcebook p. 14), covering the whole metro area from Westbrook and North Oak down to Pacifica and Rancho Coronado. The gray square by the Del Coronado Bridge is Central Night City. The Forlorn Hope sits at its southern waterfront edge, just south of Charter Hill.
 
 ```zoommap
 image: assets/night-city-area-freeways.png

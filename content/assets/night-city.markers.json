@@ -77,6 +77,15 @@
  ],
  "markers": [
   {
+   "id": "forlorn-hope",
+   "x": 0.885,
+   "y": 0.985,
+   "layer": "known",
+   "link": "Forlorn Hope",
+   "resolvedHref": "./forlorn-hope",
+   "tooltip": "The Forlorn Hope: just south of Charter Hill, by the waterfront"
+  },
+  {
    "id": "arasaka-towers",
    "x": 0.39044,
    "y": 0.37897,

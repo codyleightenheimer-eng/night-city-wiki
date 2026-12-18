@@ -26,12 +26,12 @@
   },
   {
    "id": "forlorn-hope",
-   "x": 0.6291,
-   "y": 0.3118,
+   "x": 0.63,
+   "y": 0.322,
    "layer": "known",
    "link": "Forlorn Hope",
    "resolvedHref": "./forlorn-hope",
-   "tooltip": "The Forlorn Hope (old Hotel Sierra)"
+   "tooltip": "The Forlorn Hope: just south of Charter Hill, by the waterfront"
   }
  ]
 }
