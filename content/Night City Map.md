@@ -20,15 +20,15 @@ width: 100%
 
 ## The whole city
 
-The 2020 districts, for places outside the center, such as the Forlorn Hope in Old Downtown.
+The official Night City Area Freeways map (Night City Sourcebook p. 14), covering the whole metro area from Westbrook and North Oak down to Pacifica and Rancho Coronado. The gray square by the Del Coronado Bridge is Central Night City.
 
 ```zoommap
-image: assets/night-city-2020.png
-markers: assets/night-city-districts.markers.json
-minZoom: 0.3
-maxZoom: 4
-height: 520px
+image: assets/night-city-area-freeways.png
+markers: assets/night-city-area.markers.json
+minZoom: 0.2
+maxZoom: 3
+height: 720px
 width: 100%
 ```
 
-Map art © R. Talsorian Games, from the Night City Sourcebook. Location data from the [Cyberpunk Wiki](https://cyberpunk.fandom.com/wiki/Map:Central_Night_City_2020) (CC BY-SA). The district overview is fan-made for our table.
+Map art © R. Talsorian Games, from the Night City Sourcebook (pp. 4-5 and 14). Location data from the [Cyberpunk Wiki](https://cyberpunk.fandom.com/wiki/Map:Central_Night_City_2020) (CC BY-SA).

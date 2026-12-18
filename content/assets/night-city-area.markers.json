@@ -1,7 +1,7 @@
 {
  "size": {
-  "w": 2400,
-  "h": 1500
+  "w": 2152,
+  "h": 2588
  },
  "layers": [
   {
@@ -17,9 +17,17 @@
  ],
  "markers": [
   {
+   "id": "central-nc",
+   "x": 0.6171,
+   "y": 0.2998,
+   "layer": "known",
+   "resolvedHref": "#central-night-city",
+   "tooltip": "Central Night City (see the map above)"
+  },
+  {
    "id": "forlorn-hope",
-   "x": 0.672,
-   "y": 0.43,
+   "x": 0.6291,
+   "y": 0.3118,
    "layer": "known",
    "link": "Forlorn Hope",
    "resolvedHref": "./forlorn-hope",
