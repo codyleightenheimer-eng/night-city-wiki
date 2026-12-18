@@ -1,0 +1,131 @@
+category	name	cost	note
+Fashion	Pants	20eb	Multiply clothing by style: Generic Chic x1, Leisurewear x2, Businesswear x3, High Fashion x4, Urban Flash x2.
+Fashion	Top	15eb	
+Fashion	Jacket	35eb	
+Fashion	Footwear	25eb	
+Fashion	Jewelry	10-100eb	
+Fashion	Mirrorshades	5-50eb	
+Fashion	Contact lenses	100eb	
+Fashion	Glasses	50eb	
+Tools	Techscanner	600eb	
+Tools	Cutting torch	40eb	
+Tools	Tech toolkit	100eb	
+Tools	B&E tools	120eb	
+Tools	Electronics toolkit	100eb	
+Tools	Protective goggles	20eb	
+Tools	Flashtube	2eb	
+Tools	Glowstik	1eb	
+Tools	Flash paint	10eb per pint	
+Tools	Flash tape	10eb per foot	
+Tools	Rope	2eb per foot	
+Tools	Breathing mask	30eb	
+Personal electronics	Holo generator	500eb	
+Personal electronics	Video board	100eb per sq ft	
+Personal electronics	Data chip	10eb	
+Personal electronics	Logcompass	50eb	
+Personal electronics	Digital recorder	300eb	
+Personal electronics	Digital camera	150eb	
+Personal electronics	VideoCam	800eb	
+Personal electronics	Video/audio tape player	40eb	
+Personal electronics	VideoTape	4eb	
+Personal electronics	Pocket TV	80eb	
+Personal electronics	Digital chip player	150eb	
+Personal electronics	Digital music chip	20eb	
+Personal electronics	Electric guitar	100-500eb	
+Personal electronics	Electronic keyboard	200-900eb	
+Personal electronics	Drum synthesizer	200-800eb	
+Personal electronics	Amplifier	500-1000eb	
+Data systems	Laptop computer	900eb	
+Data systems	Pocket computer	100eb	
+Data systems	Cybermodem	varies by design	See the Netrunner rules.
+Data systems	Cellular cybermodem	varies by design	
+Data systems	Interface cables	20-30eb	
+Data systems	Low impedance cables	60eb	
+Data systems	'Trode set	20eb	
+Data systems	Keyboard	100eb	
+Data systems	Terminal	400eb	
+Communications	Mastoid commo	100eb	
+Communications	Pocket commo	50eb	
+Communications	Cellular phone	400eb	
+Communications	Mini cell phone	800eb	
+Surveillance	Binoglasses	200eb	
+Surveillance	Binoculars	20eb	
+Surveillance	Light booster goggles	200eb	
+Surveillance	IR goggles	250eb	
+Surveillance	IR flash	50eb	
+Entertainment	Movie	10eb	
+Entertainment	VCR/chip rental	4eb	
+Entertainment	Braindance	20eb	
+Entertainment	Live concert/sports event	50eb	
+Entertainment	Fast food meal	5eb	
+Entertainment	Well drink	3eb	Drinks and restaurant meals: Fair x1, Good x2, Excellent x3.
+Entertainment	Restaurant meal	20eb	
+Security	Keylock	20eb per level	
+Security	Cardlock	100eb per level	
+Security	Vocolock	200eb per level	
+Security	Line tap	200eb	
+Security	CodeDecryptor	500eb	
+Security	VocDecryptor	1,000eb	
+Security	Security scanner	1,500eb	
+Security	Poison sniffer	1,500eb	
+Security	Jamming transmitter	500eb	
+Security	Scanner plate	500eb	
+Security	Movement sensor	40eb	
+Security	Passcard	10eb	
+Security	Tracking device	1,000eb	
+Security	Tracer button	50eb	
+Security	Remote sensors	700eb	
+Security	PlasKuffs	100eb	
+Security	Stripwire binders	5eb	
+Medical	Dermal stapler	1,000eb	
+Medical	Spray skin	50eb per can	
+Medical	Slap patch	varies by drug	
+Medical	Cryotank	100,000eb	
+Medical	Medkit	50eb	
+Medical	Surgical kit	400eb	
+Medical	First aid kit	10eb	
+Medical	Medscanner	300eb	
+Medical	Drug analyser	75eb	
+Medical	Airhypo	100eb	
+Medical	Clinic visit	200eb	
+Medical	Day in hospital	300eb	
+Medical	Day in intensive care	1,000eb	
+Medical	Clone limb replacement	1,500eb	
+Furnishings	Nylon carrybag	5eb	
+Furnishings	Sleeping bag	25eb	
+Furnishings	Inflatable bed	25eb	
+Furnishings	Futon	90eb	
+Furnishings	Real wood furniture	200eb per piece	
+Furnishings	Synthetic furniture	100eb per piece	
+Furnishings	Apartment cube	5,000eb	
+Furnishings	Lamp	20eb	
+Furnishings	Cleaning bot	1,000eb	
+Furnishings	Vocal switcher system	100eb	
+Vehicles	Scooter	500eb	Double the price for cybercontrols.
+Vehicles	Motorcycle	1,500eb	
+Vehicles	CityCar	2,000eb	
+Vehicles	Small subcompact	6,000eb	
+Vehicles	Medium sedan	10,000eb	
+Vehicles	Sportscar	20,000eb	
+Vehicles	Luxury sedan	40,000eb	
+Lifestyle	Cell phone service	100eb per month + calls	
+Lifestyle	Standard phone service	30eb per month + calls	
+Lifestyle	Pay phone call	50 cents per minute	
+Lifestyle	Data term use	1eb per minute	
+Lifestyle	CredChip account	20eb per month	
+Lifestyle	Health plan	1,000eb per month	
+Lifestyle	Trauma Team account	500eb per month	
+Lifestyle	Air travel	5eb per minute	
+Lifestyle	Mag lev chit	25 cents per station	
+Lifestyle	Taxi	3eb per mile	
+Lifestyle	AV-taxi	10eb per mile	
+Lifestyle	Cable TV	40eb per month	
+Groceries	Kibble	50eb per week	
+Groceries	Generic prepak	150eb per week	
+Groceries	Good prepak	200eb per week	
+Groceries	Fresh food	300eb per week	
+Housing	Coffin	20eb per night	Housing by zone: Combat Zone x1, Moderate x2, Corporate x4, Executive x6.
+Housing	Hotel room	100eb per night	
+Housing	Apartment/condo	200eb per room per month	
+Housing	House	150eb per room per month	
+Housing	Utilities	100eb per month	

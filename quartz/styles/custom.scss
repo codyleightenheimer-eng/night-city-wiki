@@ -1,0 +1,31 @@
+@use "./variables.scss" as *;
+
+// Gear Catalog: compact, scrollable stat tables
+body[data-slug^="gear-catalog"] .table-container > table {
+  margin: 0.5rem 0;
+  padding: 0;
+  font-size: 0.85rem;
+
+  & > * {
+    line-height: 1.3rem;
+  }
+
+  th,
+  td {
+    min-width: 0;
+    padding: 0.25rem 0.5rem;
+    vertical-align: top;
+    white-space: nowrap;
+  }
+
+  // the last column holds free text (notes / what it does); let it wrap
+  th:last-child,
+  td:last-child {
+    white-space: normal;
+    min-width: 16rem;
+  }
+
+  tbody tr:nth-child(even) {
+    background: var(--highlight);
+  }
+}

@@ -1,0 +1,135 @@
+category	name	surgery	cost	hl	effect	source
+Fashionware	Biomonitor	N	100eb	1	+2 to Resist Torture/Drugs	Core
+Fashionware	Skinwatch	N	50eb	1	Timepiece under the skin	Core
+Fashionware	Light Tattoo	N	1-20eb	0.5	Glowing decorative tattoo	Core
+Fashionware	Shift-tacts	N	1-200eb	0.5	Color-changing contact lenses	Core
+Fashionware	ChemSkins	N	200eb	1D6/2	Color or pattern skin tints	Core
+Fashionware	Synthskins	N	400eb	1D6	Color or pattern changing artificial skin	Core
+Fashionware	Techhair	M	1-200eb	2	Color or light-emitting artificial hair	Core
+Neuralware	Neural Processor	M	1000eb	1D6	Required for every neuralware option	Core
+Neuralware	Kerenzikov Boosterware	N	500eb per level	1D6 / 2D6	+1 Initiative per level (two levels)	Core
+Neuralware	Speedware (Sandevistan)	N	1600eb	1D6/2	+3 Initiative for 5 turns	Core
+Neuralware	Tactile Boost	N	100eb	2	+2 to touch Awareness checks	Core
+Neuralware	Olfactory Boost	N	100eb	2	+2 Awareness by smell; scent tracking	Core
+Neuralware	Pain Editor	N	200eb	2D6	Shuts out heat, cold and pain	Core
+Neuralware	Cybermodem Link	N	100eb	1	Plug straight into a cybermodem	Core
+Neuralware	Vehicle Link	N	100eb	3	Run a vehicle directly	Core
+Neuralware	Smartgun Link	N	100eb	2	Run a smartgun directly	Core
+Neuralware	Machine/Tech Link	N	100eb	2	Run autofactories and machines	Core
+Neuralware	DataTerm Link	N	100eb	2	Download from DataTerms to memory	Core
+Neuralware	Interface Plugs	M	200eb	1D6 per pair	Jack into smartguns, vehicles, machines	Core
+Neuralware	Reflex Chips (APTR)	-	varies	0	Chips a REF skill or hands-on Tech skill	Core
+Neuralware	Memory Chips (MRAM)	-	varies	0	Chips INT-based skills and databases	Core
+Neuralware	Chipware Socket	N	200eb	1D6/2	Holds up to 10 chips	Core
+Implants	Nasal Filters	M	60eb	2	Blocks toxic gas and fumes (70%)	Core
+Implants	Gills	MA	400eb	3D6	Breathe water for 4 hours	Core
+Implants	Independent Air Supply	MA	300eb	2D6	25 minutes of air	Core
+Implants	Mr. Studd Sexual Implant	MA	300eb	2D6	Exactly what it sounds like	Core
+Implants	Contraceptive Implant	N	100eb	0.5	5 years, 98% effective	Core
+Implants	Subdermal Pocket	M	200eb	2D6	2"x4" hidden pocket with RealSkinn zipper	Core
+Implants	Adrenal Booster	M	400eb	2D6	+1 REF for 1D6+2 turns, 3 times a day	Core
+Implants	Subdermal Armor	CR	1,200eb	2D6	Torso SP 18	Core
+Implants	Motion Detector	M	200eb	2D6	Senses motion in 20 sq m (70%)	Core
+Implants	Digital Recorder	M	200eb	2	2 hours from any digital source	Core
+Implants	Audio/Video Tape Recorder	M	300eb	2	2 hours from video or audio links	Core
+Implants	Radar Sensor	M	200eb	2	100m radar; needs a cyberoptic (70%)	Core
+Implants	Sonar Implant	M	300eb	2	50m sonar, underwater only (70%)	Core
+Implants	Radiation Detector	M	200eb	2	10m range (80%)	Core
+Implants	Chemical Analyser	M	200eb	2	5m range (70%)	Core
+Implants	Voice Synthesizer	M	600eb	1D6	Mimics recorded sounds (60%), up to 10	Core
+Implants	AudioVox	M	700eb	2D6	Vocal effects; +2 Performance	Core
+Bioware	Grafted Muscle	MA	1000eb per point	2D6	Up to +2 Body Type	Core
+Bioware	Muscle and Bone Lace	N	1,500eb	1D6/2	+2 Body Type	Core
+Bioware	Skin Weave	N	2,000eb	2D6	Whole body SP 12	Core
+Bioware	Enhanced Antibodies	N	3,000eb	1D6/2	+1 healing per day	Core
+Bioware	Toxin Binders	N	3,000eb	1D6/2	+4 to Poison and Drug saves	Core
+Bioware	Nanosurgeons	N	6,000eb	1D6/2	Doubles healing rate	Core
+Cyberweapons (body)	Scratchers	N	100eb	2D6	Finger claws, 1D6/2	Core
+Cyberweapons (body)	Implanted Fangs (Vampires)	N	200eb	3D6	Bite, 1D6/3	Core
+Cyberweapons (body)	Rippers	M	400eb	3D6	Hand claws, 1D6+3 (AP like a knife)	Core
+Cyberweapons (body)	Wolvers	M	600eb	3D6+1	Hand blades, 3D6 (AP like a knife)	Core
+Cyberweapons (body)	Big Knucks	M	500eb	3D6	Armored knuckles, 1D6+2	Core
+Cyberweapons (body)	Slice N' Dice	M	700eb	3D6	Monofilament whip from the hand, 2D6	Core
+Cyberweapons (body)	Cybersnake	MA	1,200eb	4D6	Self-guided throat snake, 1D6	Core
+Cyberoptics	Cyberoptic (basic eye)	MA	500eb each	2D6 each	Up to 4 options per eye	Core
+Cyberoptics	Color Shift	N	300eb	0.5	Iris colors and fashion effects	Core
+Cyberoptics	Image Enhancement	N	300eb	1	+2 Awareness on visual searches	Core
+Cyberoptics	Targeting Scope	N	400eb	2	+1 to all smartgun attacks	Core
+Cyberoptics	Times Square Marquee	N	300eb	1	Text display in your vision	Core
+Cyberoptics	Teleoptics	N	150eb	0.5	20x telescope	Core
+Cyberoptics	Micro-optics	N	150eb	0.5	Microscope	Core
+Cyberoptics	Anti-Dazzle	N	200eb	0.5	Immune to flash and laser blinding	Core
+Cyberoptics	Low Lite	N	200eb	0.5	See in near-total darkness	Core
+Cyberoptics	Thermograph Sensor	N	200eb	1	See heat patterns and temperatures	Core
+Cyberoptics	Infrared	N	200eb	1	See in total darkness by heat	Core
+Cyberoptics	Ultraviolet	N	200eb	1	See in darkness with a UV flash	Core
+Cyberoptics	MicroVideo Optic	N	300eb	0.5	20 minutes of video (2 option slots)	Core
+Cyberoptics	Digital Camera	N	300eb	0.5	20 stills (2 option slots)	Core
+Cyberoptics	Dartgun	N	200eb	2	One poison dart (3 option slots)	Core
+Cyberaudio	Cyberaudio (basic module)	M	500eb	2D6	No limit on options	Core
+Cyberaudio	Amplified Hearing	N	200eb	1	+1 Awareness on sound	Core
+Cyberaudio	Radio Link	N	100eb	1	Radio out to 1 mile	Core
+Cyberaudio	Phone Splice	N	150eb	1	Built-in cell phone (big cities)	Core
+Cyberaudio	Scrambler	N	100eb	0.5	Can't be overheard without a descrambler	Core
+Cyberaudio	Bug Detector	N	200eb	0.5	Finds taps and bugs within 3m (60%)	Core
+Cyberaudio	Voice Stress Analyser	N	200eb	1	Lie detector; +2 Human Perception, Interrogation	Core
+Cyberaudio	Sound Editing	N	150eb	0.5	+2 Awareness to pick out one conversation	Core
+Cyberaudio	Enhanced Hearing Range	N	150eb	2	Hear supersonic and subsonic	Core
+Cyberaudio	Wearman	N	100eb	0.5	Built-in stereo	Core
+Cyberaudio	Radar Detector	N	150eb	0.5	Beeps on radar, finds source (40%)	Core
+Cyberaudio	Homing Tracer	N	200eb	0.5	Follow a tracer up to 1km	Core
+Cyberaudio	Tight Beam Radio Link	N	200eb	1	Untappable line-of-sight radio	Core
+Cyberaudio	Wide Band Radio Scanner	N	100eb	2	Hears every band	Core
+Cyberaudio	Micro-recorder Link	N	100eb	0.5	Sends to an internal or plugged recorder	Core
+Cyberaudio	Digital Recording Link	N	100eb	0.5	Sends sound to a digital recorder	Core
+Cyberaudio	Level Damper	N	300eb	0.5	Automatic noise compensation	Core
+Cyberlimbs	Cyberarm	CR	3,000eb	2D6	Replacement arm, 4 options	Core
+Cyberlimbs	Cyberleg	CR	2,000eb	2D6	Replacement leg, 3 options	Core
+Cyberlimbs	Quick Change Mount	N	200eb	2	Swap cyberware in one turn	Core
+Cyberlimbs	Hydraulic Rams	N	200eb	3	Limb SDP 30, triple damage	Core
+Cyberlimbs	Thickened Myomar	N	250eb	2	Limb SDP 25, double damage, +50% leaps	Core
+Cyberlimbs	Reinforced Joints	N	200eb	1	+5 limb SDP	Core
+Cyberlimbs	Artificial Shoulder Mount	CR	1,500eb	2D6	Mount a second pair of arms	Core
+Cyberlimbs	Microwave/EMP Shielding	N	300eb	1	Limb ignores microwave effects	Core
+Cyberlimbs	Plastic Covering	N	1-200eb	1	Colored or clear limb shell	Core
+Cyberlimbs	RealSkinn	N	200eb	-	Limb passes as real (Difficult); lowers HL by 1D6/2	Core
+Cyberlimbs	Superchrome	N	200eb	3	High-gloss metal finish	Core
+Cyberlimbs	Limb Armor	N	200eb	1D6	Limb SP 20	Core
+Cyberhands & feet	Standard Hand	N	150eb	0	Looks like a normal hand	Core
+Cyberhands & feet	Ripper Hand	N	600eb	2D6	Hand with rippers built in	Core
+Cyberhands & feet	HammerHand	N	600eb	2D6	Hydraulic fist, 1D10	Core
+Cyberhands & feet	BuzzHand	N	600eb	2D6	Wire saw, 2D6+2, chews soft armor	Core
+Cyberhands & feet	Tool Hand	N	200eb	2	Screwdriver, wrench, drill in the fingers	Core
+Cyberhands & feet	Grapple Hand	N	350eb	3	Rocket grapple, 100 ft line	Core
+Cyberhands & feet	Extension Hand	N	350eb	2	Hand extends up to 1m	Core
+Cyberhands & feet	Spike Hand	N	500eb	2D6	Palm spike, 1D6+3 AP	Core
+Cyberhands & feet	Modular Hand	N	600eb	2	Pick any 4 modular tools	Core
+Cyberhands & feet	Standard Foot	N	200eb	0	Looks like a normal foot	Core
+Cyberhands & feet	Talon Foot	N	600eb	2D6	Toe blades, 1D6 (AP like a knife)	Core
+Cyberhands & feet	Tool Foot	N	300eb	2	Tools in the toes	Core
+Cyberhands & feet	Web Foot	N	500eb	2	Double swim speed, +3 Swimming	Core
+Cyberhands & feet	Grip Foot	N	500eb	2	+2 Climb	Core
+Cyberhands & feet	Spike Heel Foot	N	500eb	2D6	Heel spike, 2D6 AP	Core
+Cyberlimb built-ins	AV Tape Recorder	N	250eb	1	2 hours, needs an outside pickup	Core
+Cyberlimb built-ins	Cybermodem	N	3,000eb	1	Built-in cyberdeck (5,000eb cellular)	Core
+Cyberlimb built-ins	Digital Recorder	N	300eb	1	Chip recorder	Core
+Cyberlimb built-ins	Storage Space	N	50eb	0.5	2"x6" lockable space	Core
+Cyberlimb built-ins	MiniCam	N	200eb	2	Pop-up camera, 20 shots	Core
+Cyberlimb built-ins	MiniVid	N	400eb	2	Pop-up video, 30 minutes	Core
+Cyberlimb built-ins	Hidden Holster	N	100eb	1	Weapon size depends on Body Type	Core
+Cyberlimb built-ins	LCD Screen Readout	N	200eb	1	Display for any output	Core
+Cyberlimb built-ins	Techscanner	N	400eb	3	Built-in diagnostic scanner	Core
+Cyberlimb weapons	Grenade Launcher	N	500eb	2D6	One grenade of any type	Core
+Cyberlimb weapons	Micro-Missile Launcher	N	900eb	2D6	4 mini-missiles, 4D6 each	Core
+Cyberlimb weapons	Popup Gun	N	200-800eb	2D6	Gun size depends on Body Type	Core
+Cyberlimb weapons	Flamethrower	N	600eb	2D6	2D6 first turn, 1D6/2 for 2 more turns	Core
+Cyberlimb weapons	Weapon Mount & Link	N	100eb	3	Mount plus neural link for one weapon	Core
+Cyberlimb weapons	2-Shot Capacitor Laser	N	800eb	2D6	Shoulder laser, 3D6	Core
+Linear frames	Linear Frame Sigma	MA	6,000eb	2D6	Strength 12	Core
+Linear frames	Linear Frame Beta	MA	8,000eb	2D6	Strength 14	Core
+Linear frames	Linear Frame Omega	MA	10,000eb	3D6	Strength 16	Core
+Body plating	Cowl	MA	200eb	1D6	Skullcap, head SP 25	Core
+Body plating	Faceplate	CR	400eb	4D6	Face mask, SP 25	Core
+Body plating	Torso Plate	MA	2,000eb	3D6	Torso SP 25	Core
+Body plating	Front Optic Mount	MA	1,000eb	4D6	Mount up to 5 optics on the face	Core
+Body plating	Sense Extensions ("Rabbit Ears")	M	500eb each	3D6	Head stalks for audio and optics	Core
