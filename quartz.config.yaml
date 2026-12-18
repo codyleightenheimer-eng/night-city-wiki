@@ -1,0 +1,20 @@
+extends: default
+configuration:
+  pageTitle: Night City 2020
+  baseUrl: codyleightenheimer-eng.github.io/night-city-wiki
+  analytics: null
+  theme:
+    colors:
+      darkMode:
+        light: "#0a0c16"
+        lightgray: "#262a3d"
+        gray: "#6c7393"
+        darkgray: "#d6d8e6"
+        dark: "#f2f3fa"
+        secondary: "#ff3c78"
+        tertiary: "#3cd2e6"
+        highlight: rgba(255, 60, 120, 0.12)
+        textHighlight: "#ff3c7855"
+plugins:
+  - source: "@quartz-community/obsidian-plugin-ttrpg-tools-maps"
+    enabled: true

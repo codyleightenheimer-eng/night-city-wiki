@@ -1,0 +1,4 @@
+.obsidian/workspace*.json
+.quartz/
+node_modules/
+public/

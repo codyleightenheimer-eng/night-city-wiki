@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "plugins": {
+    "@quartz-community/obsidian-plugin-ttrpg-tools-maps": {
+      "source": "@quartz-community/obsidian-plugin-ttrpg-tools-maps",
+      "version": "1.0.3",
+      "integrity": "sha512-vAhnwJ8D0YeZcavf2JM6/Ej7NIeTckytrI/A7eyXdLHDmpahZHDc/E6e1S5YYfh7jBOZfSSF7XqHjDNdnCsv+w==",
+      "resolved": "https://registry.npmjs.org/@quartz-community/obsidian-plugin-ttrpg-tools-maps/-/obsidian-plugin-ttrpg-tools-maps-1.0.3.tgz",
+      "installedAt": "2026-12-18T17:05:43.149Z"
+    }
+  }
+}
