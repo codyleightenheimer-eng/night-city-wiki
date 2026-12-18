@@ -1,5 +1,404 @@
 @use "./variables.scss" as *;
 
+// ---------------------------------------------------------------------------
+// Edgerunner ad style, matching the player handouts (Session 0 flyer, Role
+// dossiers): ink black + hot red + warning yellow, newsprint paper in light
+// mode, halftone dots, Anton / Oswald / Barlow / Share Tech Mono.
+// Colors themselves live in quartz.config.yaml; this file adds the shapes.
+// ---------------------------------------------------------------------------
+
+:root {
+  --nc-red: #e8202a;
+  --nc-yel: #f5e400;
+  --nc-ink: #0b0b0d;
+  --nc-paper: #efe9dc;
+  --nc-dot: rgba(232, 32, 42, 0.32);
+  --nc-panel: rgba(255, 255, 255, 0.035);
+  --nc-rule: #34343a;
+  --nc-strap-bg: var(--nc-yel);
+  --nc-strap-fg: var(--nc-ink);
+  --nc-label: var(--nc-yel);
+}
+
+:root[saved-theme="light"] {
+  --nc-dot: rgba(0, 0, 0, 0.1);
+  --nc-panel: #f7f3ea;
+  --nc-rule: var(--nc-ink);
+  --nc-label: var(--nc-red);
+}
+
+// halftone dot screen fading out from the top-left corner, like the flyer
+body {
+  background-color: var(--light);
+  &::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background: radial-gradient(circle, var(--nc-dot) 1.1px, transparent 1.3px) 0 0 / 7px 7px;
+    -webkit-mask: linear-gradient(160deg, #000 0%, transparent 42%);
+    mask: linear-gradient(160deg, #000 0%, transparent 42%);
+  }
+}
+:root[saved-theme="light"] body::before {
+  background-size: 5px 5px;
+  -webkit-mask: none;
+  mask: none;
+}
+#quartz-root {
+  position: relative;
+  z-index: 1;
+}
+
+// ticker line across the top of every page
+main.center::before {
+  content: "NET54 // PLAYER DATAFEED   ·   NIGHT CITY · 2020   ·   REF: EDGE-RUNNERS";
+  display: block;
+  white-space: pre;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 1.4rem;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--lightgray);
+  font-family: var(--codeFont);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: var(--gray);
+}
+
+body {
+  font-size: 1.08rem;
+}
+p,
+li {
+  line-height: 1.45;
+}
+strong,
+b {
+  color: var(--dark);
+  font-weight: 700;
+}
+
+// --- site title: the red "ROLE" block from the dossier masthead ------------
+.page-title {
+  font-family: var(--titleFont);
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: 2.1rem;
+  line-height: 0.95;
+  letter-spacing: 0.005em;
+  a {
+    display: inline-block;
+    background: var(--nc-red);
+    color: #fff !important;
+    padding: 0.15rem 0.5rem 0.1rem;
+    box-shadow: 5px 5px 0 var(--nc-yel);
+    &:hover {
+      background: var(--nc-ink);
+    }
+  }
+}
+:root[saved-theme="light"] .page-title a {
+  box-shadow: 5px 5px 0 var(--nc-ink);
+}
+
+@media all and #{$mobile} {
+  .page-title {
+    font-size: 1.35rem;
+    white-space: nowrap;
+    a {
+      box-shadow: 3px 3px 0 var(--nc-yel);
+      padding: 0.15rem 0.35rem 0.05rem;
+    }
+  }
+  main.center::before {
+    margin-top: 0.6rem;
+  }
+}
+
+// breadcrumbs as a mono "file path"
+.breadcrumb-container {
+  font-family: var(--codeFont);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  a {
+    font-weight: 400;
+  }
+}
+
+// frontmatter "Properties" panel: square corners like the rest
+.metadata-container,
+.note-properties {
+  border-radius: 0 !important;
+}
+
+// --- page heading: huge condensed poster type -----------------------------
+.article-title,
+article h1 {
+  font-family: var(--titleFont);
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: clamp(2.3rem, 6vw, 3.6rem);
+  line-height: 0.92;
+  letter-spacing: -0.005em;
+  margin: 1.2rem 0 0.4rem;
+  color: var(--dark);
+}
+article h1 {
+  font-size: clamp(1.9rem, 4.6vw, 2.6rem);
+}
+
+// date / reading time: a yellow skewed strap
+.content-meta {
+  display: inline-block;
+  margin: 0.4rem 0 0.6rem;
+  padding: 2px 10px 1px;
+  background: var(--nc-strap-bg);
+  color: var(--nc-strap-fg) !important;
+  font-family: var(--codeFont);
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transform: skew(-8deg);
+}
+
+// section headings: red, underlined, like "WHAT HAPPENS AT SESSION 0"
+article h2 {
+  font-family: var(--headerFont);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 1.55rem;
+  line-height: 1.1;
+  color: var(--nc-red);
+  border-bottom: 2px solid var(--nc-red);
+  padding-bottom: 2px;
+  margin-top: 2.2rem;
+}
+article h3 {
+  font-family: var(--headerFont);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 1.05rem;
+  color: var(--nc-label);
+  margin-top: 1.6rem;
+}
+article h4,
+article h5,
+article h6 {
+  font-family: var(--headerFont);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+// --- links ------------------------------------------------------------------
+a.internal {
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  border-bottom: 1px solid currentColor;
+  font-weight: 600;
+  &:hover {
+    background: var(--nc-red);
+    color: #fff !important;
+    border-bottom-color: var(--nc-red);
+  }
+}
+a.internal.broken {
+  border-bottom-style: dashed;
+}
+
+// --- lists: square yellow checkboxes instead of dots ------------------------
+article ul > li {
+  list-style: none;
+  position: relative;
+  & > .list-bullet {
+    display: none;
+  }
+  &::before {
+    content: "";
+    position: absolute;
+    left: -1.15rem;
+    top: 0.5em;
+    width: 0.55rem;
+    height: 0.55rem;
+    border: 2px solid var(--nc-label);
+  }
+}
+article ul.contains-task-list > li::before {
+  display: none;
+}
+article ol > li::marker {
+  font-family: var(--titleFont);
+  color: var(--nc-label);
+}
+
+// --- boxes: blockquotes and callouts read like the flyer's side boxes -------
+article blockquote,
+.callout {
+  border: 1.5px solid var(--lightgray);
+  border-left: 6px solid var(--nc-red);
+  border-radius: 0;
+  background: var(--nc-panel);
+  padding: 0.6rem 1rem;
+  margin: 1rem 0;
+}
+.callout .callout-title {
+  font-family: var(--headerFont);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+.callout[data-callout="warning"],
+.callout[data-callout="danger"],
+.callout[data-callout="caution"] {
+  border-color: var(--nc-red);
+  background: repeating-linear-gradient(-45deg, rgba(232, 32, 42, 0.13) 0 8px, transparent 8px 16px);
+}
+
+// --- tables: black header bar, mono yellow labels ---------------------------
+.table-container > table {
+  border-collapse: collapse;
+  th {
+    background: var(--nc-ink);
+    color: var(--nc-yel);
+    font-family: var(--codeFont);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.85em;
+    border: none;
+    border-bottom: 2px solid var(--nc-red);
+  }
+  td {
+    border-bottom: 1px solid var(--lightgray);
+  }
+}
+
+hr {
+  border: none;
+  height: 5px;
+  background: var(--nc-rule);
+  opacity: 0.9;
+}
+
+code {
+  font-family: var(--codeFont);
+  border-radius: 0;
+}
+
+// --- sidebars ---------------------------------------------------------------
+.search > .search-button {
+  border-radius: 0;
+  border: 1.5px solid var(--lightgray);
+  background: var(--nc-panel);
+  font-family: var(--codeFont);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.85rem;
+  &:hover {
+    border-color: var(--nc-label);
+  }
+}
+.search > .search-container > .search-space {
+  border-radius: 0;
+  border: 2px solid var(--nc-red);
+  & > .search-prompt > .search-bar {
+    font-family: var(--headerFont);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+}
+
+.sidebar h3,
+.explorer .title-button h2,
+.toc-header h3,
+.backlinks > h3,
+.graph > h3 {
+  font-family: var(--headerFont);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 1.05rem;
+  color: var(--nc-red);
+}
+.explorer {
+  .nav-file-title,
+  .folder-title,
+  a {
+    font-family: var(--headerFont);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  a.active {
+    color: var(--nc-label);
+    &::before {
+      content: "▸ ";
+    }
+  }
+}
+.toc-content li a,
+.backlinks li a {
+  font-family: var(--headerFont);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.92rem;
+}
+.graph > .graph-outer,
+.global-graph-outer > .global-graph-container {
+  border-radius: 0;
+  border: 1.5px solid var(--lightgray);
+}
+
+// tags as little red labels
+a.internal.tag-link,
+.tags a.internal {
+  border: none;
+  border-radius: 0;
+  background: var(--nc-red);
+  color: #fff !important;
+  font-family: var(--codeFont);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  padding: 1px 6px;
+}
+
+// --- footer: the flyer's fine print ----------------------------------------
+footer {
+  font-family: var(--codeFont);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  color: var(--gray);
+  opacity: 1;
+  &::before {
+    content: "Offer void where prohibited by Arasaka Security. Edgerunning may cause cyberpsychosis, death, or worse. The management of the Forlorn Hope is not liable for lost limbs.";
+    display: block;
+    margin-bottom: 0.6rem;
+  }
+  p,
+  a {
+    color: var(--gray) !important;
+  }
+  // keep our own links, drop the Quartz community links the default footer adds
+  ul li:nth-child(-n + 2) {
+    display: none;
+  }
+  ul li a {
+    text-transform: uppercase;
+    color: var(--secondary) !important;
+  }
+}
+
+// --- the interactive map frame ---------------------------------------------
+.zoommap,
+[class*="zoommap"] {
+  border-radius: 0 !important;
+}
+
 // Gear Catalog: compact, scrollable stat tables
 body[data-slug^="gear-catalog"] .table-container > table {
   margin: 0.5rem 0;
