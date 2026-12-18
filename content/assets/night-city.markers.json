@@ -1,0 +1,2985 @@
+{
+ "size": {
+  "w": 4993,
+  "h": 3255
+ },
+ "layers": [
+  {
+   "id": "visited",
+   "name": "Places we've been",
+   "visible": true
+  },
+  {
+   "id": "known",
+   "name": "Places we've heard of",
+   "visible": true
+  },
+  {
+   "id": "cat1",
+   "name": "Directory: Government Facility",
+   "visible": false
+  },
+  {
+   "id": "cat2",
+   "name": "Directory: Hotel",
+   "visible": false
+  },
+  {
+   "id": "cat3",
+   "name": "Directory: Apartment",
+   "visible": false
+  },
+  {
+   "id": "cat4",
+   "name": "Directory: Industrial Location, Warehouse",
+   "visible": false
+  },
+  {
+   "id": "cat5",
+   "name": "Directory: Shop",
+   "visible": false
+  },
+  {
+   "id": "cat6",
+   "name": "Directory: Hospital, Clinic",
+   "visible": false
+  },
+  {
+   "id": "cat7",
+   "name": "Directory: Corporate Office",
+   "visible": false
+  },
+  {
+   "id": "cat8",
+   "name": "Directory: Religious Building",
+   "visible": false
+  },
+  {
+   "id": "cat9",
+   "name": "Directory: Bar, Club",
+   "visible": false
+  },
+  {
+   "id": "cat10",
+   "name": "Directory: Restaurant",
+   "visible": false
+  },
+  {
+   "id": "cat11",
+   "name": "Directory: Recreation",
+   "visible": false
+  },
+  {
+   "id": "cat12",
+   "name": "Directory: Gang Location",
+   "visible": false
+  }
+ ],
+ "markers": [
+  {
+   "id": "arasaka-towers",
+   "x": 0.39044,
+   "y": 0.37897,
+   "layer": "known",
+   "link": "Arasaka Towers",
+   "resolvedHref": "./arasaka-towers",
+   "tooltip": "Arasaka Towers"
+  },
+  {
+   "id": "nc-1",
+   "x": 0.01122,
+   "y": 0.03456,
+   "layer": "cat7",
+   "tooltip": "Chrome Age Loan Company (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Chrome_Age_Loan_Company"
+  },
+  {
+   "id": "nc-2",
+   "x": 0.01073,
+   "y": 0.05455,
+   "layer": "cat5",
+   "tooltip": "Julius Electronics (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Julius_Electronics"
+  },
+  {
+   "id": "nc-3",
+   "x": 0.0683,
+   "y": 0.00691,
+   "layer": "cat5",
+   "tooltip": "Tamalpias Crimson Winery (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Tamalpias_Crimson_Winery"
+  },
+  {
+   "id": "nc-4",
+   "x": 0.05538,
+   "y": 0.03932,
+   "layer": "cat3",
+   "tooltip": "Arbathy Townhouses (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Arbathy_Townhouses"
+  },
+  {
+   "id": "nc-5",
+   "x": 0.07365,
+   "y": 0.03602,
+   "layer": "cat12",
+   "tooltip": "Empty Building (Gang Location)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Empty_Building"
+  },
+  {
+   "id": "nc-6",
+   "x": 0.09054,
+   "y": 0.02154,
+   "layer": "cat7",
+   "tooltip": "Balboa Aeronautics (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Balboa_Aeronautics"
+  },
+  {
+   "id": "nc-7",
+   "x": 0.11416,
+   "y": 0.04977,
+   "layer": "cat1",
+   "tooltip": "NCPD Precinct #2 (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/NCPD_Precinct_2_%282020%29"
+  },
+  {
+   "id": "nc-8",
+   "x": 0.00836,
+   "y": 0.10041,
+   "layer": "cat9",
+   "tooltip": "Franciscini's Cafe (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Franciscini%27s_Cafe"
+  },
+  {
+   "id": "nc-9",
+   "x": 0.02368,
+   "y": 0.14063,
+   "layer": "cat7",
+   "tooltip": "Cybertemps (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Cybertemps_Headquarters"
+  },
+  {
+   "id": "nc-10",
+   "x": 0.06018,
+   "y": 0.09048,
+   "layer": "cat11",
+   "tooltip": "Chrome Ring Gym (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Chrome_Ring_Gym"
+  },
+  {
+   "id": "nc-11",
+   "x": 0.08472,
+   "y": 0.0894,
+   "layer": "cat10",
+   "tooltip": "Beppo's Trattoria (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Beppo%27s_Trattoria"
+  },
+  {
+   "id": "nc-12",
+   "x": 0.06925,
+   "y": 0.12934,
+   "layer": "cat7",
+   "tooltip": "Continental Detective Agency (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Continental_Detective_Agency"
+  },
+  {
+   "id": "nc-13",
+   "x": 0.116,
+   "y": 0.12186,
+   "layer": "cat12",
+   "tooltip": "The Falcone Building (Gang Location)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Falcone_Building"
+  },
+  {
+   "id": "nc-14",
+   "x": 0.1429,
+   "y": 0.08398,
+   "layer": "cat5",
+   "tooltip": "Guido's Fashion Trim (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Guido%27s_Fashion_Trim"
+  },
+  {
+   "id": "nc-15",
+   "x": 0.1405,
+   "y": 0.09631,
+   "layer": "cat6",
+   "tooltip": "Da Vinci Somatic Artistry (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Da_Vinci_Somatic_Artistry"
+  },
+  {
+   "id": "nc-16",
+   "x": 0.14871,
+   "y": 0.11551,
+   "layer": "cat6",
+   "tooltip": "Doctor Bill's Sanitarium (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Doctor_Bill%27s_Sanitarium"
+  },
+  {
+   "id": "nc-17",
+   "x": 0.01532,
+   "y": 0.19386,
+   "layer": "cat6",
+   "tooltip": "The Clinic (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Clinic_%28Little_Italy%29"
+  },
+  {
+   "id": "nc-18",
+   "x": 0.01517,
+   "y": 0.22926,
+   "layer": "cat5",
+   "tooltip": "Black's Shirt Shop (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Black%27s_Shirt_Shop"
+  },
+  {
+   "id": "nc-19",
+   "x": 0.05859,
+   "y": 0.18197,
+   "layer": "cat9",
+   "tooltip": "Social Services Agency (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Social_Services_Agency_Building"
+  },
+  {
+   "id": "nc-20",
+   "x": 0.05595,
+   "y": 0.20114,
+   "layer": "cat5",
+   "tooltip": "Artist Supplies by Cagliari (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Artist_Supplies_by_Cagliari"
+  },
+  {
+   "id": "nc-21",
+   "x": 0.06379,
+   "y": 0.21736,
+   "layer": "cat7",
+   "tooltip": "Southwest Pacific Rim Trust Co. (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Southwest_Pacific_Rim_Trust_Offices"
+  },
+  {
+   "id": "nc-22",
+   "x": 0.08382,
+   "y": 0.23794,
+   "layer": "cat7",
+   "tooltip": "Bill G. Productions (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Bill_G._Productions_Headquarters"
+  },
+  {
+   "id": "nc-23",
+   "x": 0.12851,
+   "y": 0.20935,
+   "layer": "cat7",
+   "tooltip": "KJBR Studios (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/KJBR_Studios"
+  },
+  {
+   "id": "nc-24",
+   "x": 0.01829,
+   "y": 0.28279,
+   "layer": "cat5",
+   "tooltip": "Warder's Travel Agency (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Warder%27s_Travel_Agency_Office"
+  },
+  {
+   "id": "nc-25",
+   "x": 0.00671,
+   "y": 0.30722,
+   "layer": "cat7",
+   "tooltip": "Wilson and Company (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Wilson_and_Company_Offices"
+  },
+  {
+   "id": "nc-26",
+   "x": 0.07861,
+   "y": 0.29677,
+   "layer": "cat7",
+   "tooltip": "Stafford Metro Productions (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Stafford_Metro_Productions_Offices"
+  },
+  {
+   "id": "nc-27",
+   "x": 0.12467,
+   "y": 0.25469,
+   "layer": "cat3",
+   "tooltip": "Tokyo East Luxury Apartments (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Tokyo_East_Luxury_Apartments"
+  },
+  {
+   "id": "nc-28",
+   "x": 0.14971,
+   "y": 0.25547,
+   "layer": "cat7",
+   "tooltip": "Protective Lightning (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Protective_Lightning_Offices"
+  },
+  {
+   "id": "nc-29",
+   "x": 0.17665,
+   "y": 0.03289,
+   "layer": "cat2",
+   "tooltip": "Widmark Hotel (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Widmark_Hotel"
+  },
+  {
+   "id": "nc-30",
+   "x": 0.19109,
+   "y": 0.02835,
+   "layer": "cat4",
+   "tooltip": "Meratis Warehouse (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Meratis_Warehouse"
+  },
+  {
+   "id": "nc-31",
+   "x": 0.2053,
+   "y": 0.04587,
+   "layer": "cat7",
+   "tooltip": "Fax-Press (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Fax-Press_Offices"
+  },
+  {
+   "id": "nc-32",
+   "x": 0.24795,
+   "y": 0.02765,
+   "layer": "cat8",
+   "tooltip": "Holy Angels Church (Religious Building)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Holy_Angels_Church"
+  },
+  {
+   "id": "nc-33",
+   "x": 0.29151,
+   "y": 0.01367,
+   "layer": "cat5",
+   "tooltip": "The Range (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Range"
+  },
+  {
+   "id": "nc-34",
+   "x": 0.29803,
+   "y": 0.02561,
+   "layer": "cat9",
+   "tooltip": "O'Flaherty's Tavern (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/O%27Flaherty%27s_Tavern"
+  },
+  {
+   "id": "nc-35",
+   "x": 0.29241,
+   "y": 0.04055,
+   "layer": "cat3",
+   "tooltip": "Taira Apartments (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Taira_Apartments"
+  },
+  {
+   "id": "nc-36",
+   "x": 0.29112,
+   "y": 0.0568,
+   "layer": "cat5",
+   "tooltip": "Corrigan's Market (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Corrigan%27s_Market"
+  },
+  {
+   "id": "nc-37",
+   "x": 0.30624,
+   "y": 0.05623,
+   "layer": "cat5",
+   "tooltip": "The Taco Hut (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Taco_Hut"
+  },
+  {
+   "id": "nc-38",
+   "x": 0.31714,
+   "y": 0.0447,
+   "layer": "cat5",
+   "tooltip": "The Shooting Gallery (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Range"
+  },
+  {
+   "id": "nc-39",
+   "x": 0.19788,
+   "y": 0.09355,
+   "layer": "cat5",
+   "tooltip": "Deveron Showroom (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Deveron_Showroom"
+  },
+  {
+   "id": "nc-40",
+   "x": 0.25666,
+   "y": 0.09432,
+   "layer": "cat5",
+   "tooltip": "Deveron Showroom (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Deveron_Showroom"
+  },
+  {
+   "id": "nc-41",
+   "x": 0.25507,
+   "y": 0.19198,
+   "layer": "cat5",
+   "tooltip": "Ron Walker Showroom (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Ron_Walker_Showroom"
+  },
+  {
+   "id": "nc-42",
+   "x": 0.19668,
+   "y": 0.19339,
+   "layer": "cat5",
+   "tooltip": "Ron Walker Showroom (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Ron_Walker_Showroom"
+  },
+  {
+   "id": "nc-43",
+   "x": 0.30022,
+   "y": 0.1033,
+   "layer": "cat2",
+   "tooltip": "Sandorf Hotel (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Sandorf_Hotel"
+  },
+  {
+   "id": "nc-44",
+   "x": 0.31666,
+   "y": 0.13807,
+   "layer": "cat5",
+   "tooltip": "Uptown Mall (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Uptown_Mall"
+  },
+  {
+   "id": "nc-45",
+   "x": 0.29091,
+   "y": 0.1404,
+   "layer": "cat12",
+   "tooltip": "The Pit (Gang Location)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Pit_%282020%29"
+  },
+  {
+   "id": "nc-46",
+   "x": 0.17765,
+   "y": 0.26974,
+   "layer": "cat4",
+   "tooltip": "Night City Technical Exchange (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Technical_Exchange"
+  },
+  {
+   "id": "nc-47",
+   "x": 0.19581,
+   "y": 0.27527,
+   "layer": "cat5",
+   "tooltip": "Everything & More (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Everything_and_More"
+  },
+  {
+   "id": "nc-48",
+   "x": 0.21386,
+   "y": 0.25561,
+   "layer": "cat7",
+   "tooltip": "Renwald Plaza (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Renwald_Plaza"
+  },
+  {
+   "id": "nc-49",
+   "x": 0.24715,
+   "y": 0.25373,
+   "layer": "cat7",
+   "tooltip": "Dynalar Technologies (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Dynalar_Offices_%282020%29"
+  },
+  {
+   "id": "nc-50",
+   "x": 0.27155,
+   "y": 0.26488,
+   "layer": "cat7",
+   "tooltip": "Security Specialists Inc. (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Security_Specialists_Offices"
+  },
+  {
+   "id": "nc-51",
+   "x": 0.29494,
+   "y": 0.19458,
+   "layer": "cat5",
+   "tooltip": "Fury Sound Audio Electronics (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Fury_Sound_Audio_Electronics"
+  },
+  {
+   "id": "nc-52",
+   "x": 0.31928,
+   "y": 0.18459,
+   "layer": "cat7",
+   "tooltip": "Recording Systems (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Recording_Systems_Studio"
+  },
+  {
+   "id": "nc-53",
+   "x": 0.30393,
+   "y": 0.26989,
+   "layer": "cat4",
+   "tooltip": "Parking Garage (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Parking_Garage_%28Northside%29"
+  },
+  {
+   "id": "nc-54",
+   "x": 0.37069,
+   "y": 0.04282,
+   "layer": "cat5",
+   "tooltip": "Zenger's Electronics (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Zenger%27s_Electronics"
+  },
+  {
+   "id": "nc-55",
+   "x": 0.4092,
+   "y": 0.02505,
+   "layer": "cat5",
+   "tooltip": "Puddleforge's (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Puddleforge%27s"
+  },
+  {
+   "id": "nc-56",
+   "x": 0.42409,
+   "y": 0.04378,
+   "layer": "cat11",
+   "tooltip": "Fantasy Unlimited (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Fantasy_Unlimited_Headquarters"
+  },
+  {
+   "id": "nc-57",
+   "x": 0.39595,
+   "y": 0.03656,
+   "layer": "cat5",
+   "tooltip": "West Block (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/West_Block"
+  },
+  {
+   "id": "nc-58",
+   "x": 0.46313,
+   "y": 0.02311,
+   "layer": "cat7",
+   "tooltip": "Del Coronado Bay Journal (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Del_Coronado_Bay_Journal_Headquarters"
+  },
+  {
+   "id": "nc-59",
+   "x": 0.46495,
+   "y": 0.04793,
+   "layer": "cat4",
+   "tooltip": "Revere Courier Services (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Revere_Courier_Services_Shipping_Offices"
+  },
+  {
+   "id": "nc-60",
+   "x": 0.35432,
+   "y": 0.09841,
+   "layer": "cat5",
+   "tooltip": "Meridian Square (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Meridian_Square"
+  },
+  {
+   "id": "nc-61",
+   "x": 0.3458,
+   "y": 0.13479,
+   "layer": "cat7",
+   "tooltip": "FutSure (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/FutSure_Headquarters"
+  },
+  {
+   "id": "nc-62",
+   "x": 0.36972,
+   "y": 0.13671,
+   "layer": "cat3",
+   "tooltip": "The Hole (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Hole"
+  },
+  {
+   "id": "nc-63",
+   "x": 0.3941,
+   "y": 0.11921,
+   "layer": "cat10",
+   "tooltip": "Wing Chang (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Wing_Chang"
+  },
+  {
+   "id": "nc-64",
+   "x": 0.42234,
+   "y": 0.13819,
+   "layer": "cat8",
+   "tooltip": "Holy Church of God (Religious Building)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Holy_Church_of_God"
+  },
+  {
+   "id": "nc-65",
+   "x": 0.47346,
+   "y": 0.10906,
+   "layer": "cat7",
+   "tooltip": "Merrill, Asukaga & Finch Business Center (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Merrill%2C_Asukaga_%26_Finch_Business_Center"
+  },
+  {
+   "id": "nc-66",
+   "x": 0.36121,
+   "y": 0.20614,
+   "layer": "cat7",
+   "tooltip": "Demitrov, Koski, Pang & Lo Law Complex (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Demitrov%2C_Koski%2C_Pang_%26_Lo_Law_Complex"
+  },
+  {
+   "id": "nc-67",
+   "x": 0.40816,
+   "y": 0.17887,
+   "layer": "cat10",
+   "tooltip": "La Croix (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/La_Croix"
+  },
+  {
+   "id": "nc-68",
+   "x": 0.47897,
+   "y": 0.16544,
+   "layer": "cat7",
+   "tooltip": "Bay Area Savings & Loans Building (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Bay_Area_Savings_%26_Loans_Building"
+  },
+  {
+   "id": "nc-69",
+   "x": 0.3566,
+   "y": 0.26144,
+   "layer": "cat2",
+   "tooltip": "Burleson Tower (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Burleson_Tower"
+  },
+  {
+   "id": "nc-70",
+   "x": 0.42199,
+   "y": 0.25822,
+   "layer": "cat1",
+   "tooltip": "Night City Justice Court (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Justice_Court"
+  },
+  {
+   "id": "nc-71",
+   "x": 0.46663,
+   "y": 0.25982,
+   "layer": "cat11",
+   "tooltip": "Night City Museum (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Museum"
+  },
+  {
+   "id": "nc-72",
+   "x": 0.42777,
+   "y": 0.30829,
+   "layer": "cat1",
+   "tooltip": "City Hall (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Hall_%28City_Center%29"
+  },
+  {
+   "id": "nc-73",
+   "x": 0.46441,
+   "y": 0.31458,
+   "layer": "cat11",
+   "tooltip": "Burroughs Municipal Library (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Burroughs_Municipal_Library"
+  },
+  {
+   "id": "nc-74",
+   "x": 0.41688,
+   "y": 0.34624,
+   "layer": "cat5",
+   "tooltip": "Marcini's (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Marcini%27s"
+  },
+  {
+   "id": "nc-75",
+   "x": 0.47747,
+   "y": 0.33856,
+   "layer": "cat5",
+   "tooltip": "Grandmill (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Grandmill"
+  },
+  {
+   "id": "nc-76",
+   "x": 0.52694,
+   "y": 0.02773,
+   "layer": "cat7",
+   "tooltip": "Allworld Insurance (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Allworld_Insurance_Offices"
+  },
+  {
+   "id": "nc-77",
+   "x": 0.57681,
+   "y": 0.02872,
+   "layer": "cat4",
+   "tooltip": "Aquadynamics (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Aquadynamics_Laboratories"
+  },
+  {
+   "id": "nc-78",
+   "x": 0.62057,
+   "y": 0.01705,
+   "layer": "cat4",
+   "tooltip": "Barstow Enterprises (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Barstow_Enterprises_Complex"
+  },
+  {
+   "id": "nc-79",
+   "x": 0.51612,
+   "y": 0.08725,
+   "layer": "cat5",
+   "tooltip": "Metal Heaven (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Metal_Heaven_%282020%29"
+  },
+  {
+   "id": "nc-80",
+   "x": 0.51326,
+   "y": 0.11001,
+   "layer": "cat4",
+   "tooltip": "Mitifer Warehouses (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Mitifer_Warehouses"
+  },
+  {
+   "id": "nc-81",
+   "x": 0.53245,
+   "y": 0.11214,
+   "layer": "cat5",
+   "tooltip": "Kitty Liquor (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Kitty_Liquor"
+  },
+  {
+   "id": "nc-82",
+   "x": 0.52099,
+   "y": 0.1379,
+   "layer": "cat9",
+   "tooltip": "Metalstrom (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Metalstrom"
+  },
+  {
+   "id": "nc-83",
+   "x": 0.57791,
+   "y": 0.09697,
+   "layer": "cat7",
+   "tooltip": "DeskMate Corp (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/DeskMate_Corp_Headquarters"
+  },
+  {
+   "id": "nc-84",
+   "x": 0.61849,
+   "y": 0.12455,
+   "layer": "cat11",
+   "tooltip": "Windemere's (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Windemere%27s"
+  },
+  {
+   "id": "nc-85",
+   "x": 0.51057,
+   "y": 0.18237,
+   "layer": "cat7",
+   "tooltip": "Systems Original (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Systems_Original_Headquarters"
+  },
+  {
+   "id": "nc-86",
+   "x": 0.536,
+   "y": 0.19009,
+   "layer": "cat5",
+   "tooltip": "ALL-RX Drugs (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/ALL-RX_Drugs_Offices"
+  },
+  {
+   "id": "nc-87",
+   "x": 0.52318,
+   "y": 0.21705,
+   "layer": "cat9",
+   "tooltip": "Caf\u00e9 Chrome (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Caf%C3%A9_Chrome"
+  },
+  {
+   "id": "nc-88",
+   "x": 0.50863,
+   "y": 0.24559,
+   "layer": "cat7",
+   "tooltip": "NNews (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/NNews_Building"
+  },
+  {
+   "id": "nc-89",
+   "x": 0.57661,
+   "y": 0.17473,
+   "layer": "cat4",
+   "tooltip": "Delany Transport Plaza (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Delany_Transport_Plaza"
+  },
+  {
+   "id": "nc-90",
+   "x": 0.57135,
+   "y": 0.21475,
+   "layer": "cat5",
+   "tooltip": "Parkinson's Place (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Parkinson%27s_Place"
+  },
+  {
+   "id": "nc-91",
+   "x": 0.60134,
+   "y": 0.19555,
+   "layer": "cat7",
+   "tooltip": "CalBank Building (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/CalBank_Building"
+  },
+  {
+   "id": "nc-92",
+   "x": 0.6242,
+   "y": 0.19933,
+   "layer": "cat11",
+   "tooltip": "CiNEmaXUS (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/CiNEmaXUS"
+  },
+  {
+   "id": "nc-94",
+   "x": 0.62528,
+   "y": 0.21997,
+   "layer": "cat10",
+   "tooltip": "Global Foods (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Global_Foods_Headquarters"
+  },
+  {
+   "id": "nc-95",
+   "x": 0.51232,
+   "y": 0.27849,
+   "layer": "cat5",
+   "tooltip": "Modern Office (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Modern_Office_Store"
+  },
+  {
+   "id": "nc-96",
+   "x": 0.5725,
+   "y": 0.25576,
+   "layer": "cat2",
+   "tooltip": "The Advocet (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Advocet_Hotel"
+  },
+  {
+   "id": "nc-97",
+   "x": 0.59654,
+   "y": 0.26452,
+   "layer": "cat2",
+   "tooltip": "Havenford Hotel (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Havenford_Hotel"
+  },
+  {
+   "id": "nc-98",
+   "x": 0.62357,
+   "y": 0.26144,
+   "layer": "cat7",
+   "tooltip": "EuroBank 1 (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/EuroBank_1_Offices"
+  },
+  {
+   "id": "nc-99",
+   "x": 0.61908,
+   "y": 0.29716,
+   "layer": "cat1",
+   "tooltip": "Night City Fire Station #1 (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Fire_Station_1_%282020%29"
+  },
+  {
+   "id": "nc-100",
+   "x": 0.63508,
+   "y": 0.28376,
+   "layer": "cat5",
+   "tooltip": "Long Last Books (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Long_Last_Books"
+  },
+  {
+   "id": "nc-101",
+   "x": 0.64095,
+   "y": 0.27903,
+   "layer": "cat7",
+   "tooltip": "StreeTemps (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/StreeTemps_Headquarters"
+  },
+  {
+   "id": "nc-102",
+   "x": 0.67322,
+   "y": 0.09446,
+   "layer": "cat9",
+   "tooltip": "American Bar (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/American_Bar"
+  },
+  {
+   "id": "nc-103",
+   "x": 0.69377,
+   "y": 0.16367,
+   "layer": "cat1",
+   "tooltip": "Department of Motor Vehicles (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_DMV_Offices_%282020%29"
+  },
+  {
+   "id": "nc-104",
+   "x": 0.74039,
+   "y": 0.09707,
+   "layer": "cat1",
+   "tooltip": "Harbourmaster's Office (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Harbourmaster%27s_Office"
+  },
+  {
+   "id": "nc-105",
+   "x": 0.6981,
+   "y": 0.26606,
+   "layer": "cat6",
+   "tooltip": "Medicross Preservation (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Medicross_Preservation"
+  },
+  {
+   "id": "nc-106",
+   "x": 0.7434,
+   "y": 0.19563,
+   "layer": "cat7",
+   "tooltip": "Night City Today! (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Today_Headquarters_%282020%29"
+  },
+  {
+   "id": "nc-107",
+   "x": 0.75946,
+   "y": 0.19401,
+   "layer": "cat7",
+   "tooltip": "Servospiff (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Servospiff_Offices"
+  },
+  {
+   "id": "nc-108",
+   "x": 0.77829,
+   "y": 0.17465,
+   "layer": "cat7",
+   "tooltip": "Mustang Arms Co. (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Mustang_Arms_Regional_Offices"
+  },
+  {
+   "id": "nc-109",
+   "x": 0.78218,
+   "y": 0.21416,
+   "layer": "cat4",
+   "tooltip": "ACME Distributors (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Acme_Distributors_Headquarters"
+  },
+  {
+   "id": "nc-110",
+   "x": 0.80856,
+   "y": 0.20562,
+   "layer": "cat7",
+   "tooltip": "Chrome Cross (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Chrome_Cross_Offices"
+  },
+  {
+   "id": "nc-111",
+   "x": 0.76702,
+   "y": 0.15748,
+   "layer": "cat7",
+   "tooltip": "Cleanroom (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Cleanroom_Offices"
+  },
+  {
+   "id": "nc-112",
+   "x": 0.77451,
+   "y": 0.14373,
+   "layer": "cat9",
+   "tooltip": "24 Hour Caf\u00e9 (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/24_Hour_Cafe"
+  },
+  {
+   "id": "nc-113",
+   "x": 0.77661,
+   "y": 0.11923,
+   "layer": "cat7",
+   "tooltip": "SensuTours (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/SensuTours_Office"
+  },
+  {
+   "id": "nc-114",
+   "x": 0.81962,
+   "y": 0.1847,
+   "layer": "cat7",
+   "tooltip": "Osborne-Spielberg Publishing (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Osborne-Spielberg_Publishing_Headquarters"
+  },
+  {
+   "id": "nc-115",
+   "x": 0.83432,
+   "y": 0.14126,
+   "layer": "cat4",
+   "tooltip": "Big Blue Foods (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Big_Blue_Foods_Factory"
+  },
+  {
+   "id": "nc-116",
+   "x": 0.8161,
+   "y": 0.08488,
+   "layer": "cat4",
+   "tooltip": "C. Donut Express Co. (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/C._Donut_Express_Facility"
+  },
+  {
+   "id": "nc-117",
+   "x": 0.8574,
+   "y": 0.04501,
+   "layer": "cat10",
+   "tooltip": "Joe's Diner (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Joe%27s_Diner"
+  },
+  {
+   "id": "nc-118",
+   "x": 0.86744,
+   "y": 0.06164,
+   "layer": "cat5",
+   "tooltip": "Pier 3 Paradise (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Pier_Three_Paradise"
+  },
+  {
+   "id": "nc-119",
+   "x": 0.88026,
+   "y": 0.07646,
+   "layer": "cat5",
+   "tooltip": "Weird Stuff (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Weird_Stuff"
+  },
+  {
+   "id": "nc-120",
+   "x": 0.89524,
+   "y": 0.09877,
+   "layer": "cat7",
+   "tooltip": "Universal Export (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Universal_Export_Offices"
+  },
+  {
+   "id": "nc-121",
+   "x": 0.8661,
+   "y": 0.12649,
+   "layer": "cat7",
+   "tooltip": "United Express (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/United_Express_Offices"
+  },
+  {
+   "id": "nc-122",
+   "x": 0.90847,
+   "y": 0.12104,
+   "layer": "cat1",
+   "tooltip": "ILLW Hiring Hall (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/ILLW_Hiring_Hall"
+  },
+  {
+   "id": "nc-123",
+   "x": 0.93864,
+   "y": 0.10545,
+   "layer": "cat4",
+   "tooltip": "Stallion Slough Offices (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Stallion_Slough_Offices"
+  },
+  {
+   "id": "nc-124",
+   "x": 0.92999,
+   "y": 0.15303,
+   "layer": "cat7",
+   "tooltip": "Baltic Real Estate Co. (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Baltic_Real_Estate_Offices"
+  },
+  {
+   "id": "nc-125",
+   "x": 0.89355,
+   "y": 0.16651,
+   "layer": "cat7",
+   "tooltip": "Decker, Tanaka & Rogers (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Decker%2C_Tanaka_%26_Rogers_Offices_%282020%29"
+  },
+  {
+   "id": "nc-126",
+   "x": 0.91959,
+   "y": 0.20338,
+   "layer": "cat11",
+   "tooltip": "Reunification Hall and Social Club (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Reunification_Hall_and_Social_Club"
+  },
+  {
+   "id": "nc-127",
+   "x": 0.96455,
+   "y": 0.18341,
+   "layer": "cat5",
+   "tooltip": "Lucky Barber Shop (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Lucky_Barber_Shop"
+  },
+  {
+   "id": "nc-128",
+   "x": 0.96513,
+   "y": 0.26533,
+   "layer": "cat12",
+   "tooltip": "Eastern Star Novelty Co. (Gang Location)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Eastern_Star_Novelty_Offices"
+  },
+  {
+   "id": "nc-129",
+   "x": 0.91637,
+   "y": 0.24359,
+   "layer": "cat11",
+   "tooltip": "Arcade Arcade (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Arcade_Arcade"
+  },
+  {
+   "id": "nc-130",
+   "x": 0.9139,
+   "y": 0.25642,
+   "layer": "cat2",
+   "tooltip": "Good Night Rooms and Coffins (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Good_Night_Rooms_and_Coffins"
+  },
+  {
+   "id": "nc-131",
+   "x": 0.90379,
+   "y": 0.26983,
+   "layer": "cat5",
+   "tooltip": "Blue Light Special Sales (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Blue_Light_Special_Sales"
+  },
+  {
+   "id": "nc-132",
+   "x": 0.93491,
+   "y": 0.18025,
+   "layer": "cat4",
+   "tooltip": "Prudhoe Pride Oil Co. (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Prudhoe_Pride_Oil_Tank"
+  },
+  {
+   "id": "nc-133",
+   "x": 0.00471,
+   "y": 0.35407,
+   "layer": "cat7",
+   "tooltip": "Assorted Businesses (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Assorted_Businesses_Building"
+  },
+  {
+   "id": "nc-134",
+   "x": 0.02673,
+   "y": 0.34531,
+   "layer": "cat5",
+   "tooltip": "Honda-Avis Rentals (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Honda-Avis_Rentals"
+  },
+  {
+   "id": "nc-135",
+   "x": 0.05518,
+   "y": 0.34885,
+   "layer": "cat11",
+   "tooltip": "Convention Center (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night-Marriot_Hotel_%26_Convention_Center"
+  },
+  {
+   "id": "nc-136",
+   "x": 0.08912,
+   "y": 0.33241,
+   "layer": "cat2",
+   "tooltip": "Night-Marriot Hotel (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night-Marriot_Hotel"
+  },
+  {
+   "id": "nc-137",
+   "x": 0.14763,
+   "y": 0.35189,
+   "layer": "cat4",
+   "tooltip": "Parking Garage (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Parking_Garage_%28West_Hill%29"
+  },
+  {
+   "id": "nc-138",
+   "x": 0.06179,
+   "y": 0.44839,
+   "layer": "cat5",
+   "tooltip": "Pinewood Spa (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Pinewood_Spa"
+  },
+  {
+   "id": "nc-139",
+   "x": 0.06843,
+   "y": 0.46531,
+   "layer": "cat8",
+   "tooltip": "West Hill Church (Religious Building)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/West_Hill_Church"
+  },
+  {
+   "id": "nc-140",
+   "x": 0.08412,
+   "y": 0.46601,
+   "layer": "cat9",
+   "tooltip": "Tiajuana Caf\u00e9 (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Tiajuana_Cafe"
+  },
+  {
+   "id": "nc-141",
+   "x": 0.11956,
+   "y": 0.45308,
+   "layer": "cat5",
+   "tooltip": "Pinewood Bazaar (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Pinewood_Bazaar"
+  },
+  {
+   "id": "nc-142",
+   "x": 0.14435,
+   "y": 0.44862,
+   "layer": "cat9",
+   "tooltip": "Nino Tea House (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Nino_Tea_House"
+  },
+  {
+   "id": "nc-143",
+   "x": 0.01652,
+   "y": 0.41075,
+   "layer": "cat11",
+   "tooltip": "Petrochem Fine Arts Museum (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Petrochem_Fine_Arts_Museum"
+  },
+  {
+   "id": "nc-144",
+   "x": 0.01354,
+   "y": 0.53815,
+   "layer": "cat1",
+   "tooltip": "NCU Fine Arts Campus (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/NCU_Fine_Arts_Campus"
+  },
+  {
+   "id": "nc-145",
+   "x": 0.0697,
+   "y": 0.54516,
+   "layer": "cat3",
+   "tooltip": "Apartments, Artist Studios, Galleries (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Apartments%2C_Artist_Studios%2C_Galleries"
+  },
+  {
+   "id": "nc-146",
+   "x": 0.11677,
+   "y": 0.55268,
+   "layer": "cat11",
+   "tooltip": "West Hill Library (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/West_Hill_Library"
+  },
+  {
+   "id": "nc-147",
+   "x": 0.00935,
+   "y": 0.60297,
+   "layer": "cat11",
+   "tooltip": "Serengeti Gallery (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Serengeti_Gallery"
+  },
+  {
+   "id": "nc-148",
+   "x": 0.04707,
+   "y": 0.58986,
+   "layer": "cat4",
+   "tooltip": "Warehouses & Art Studios (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Warehouses_%26_Art_Studios"
+  },
+  {
+   "id": "nc-149",
+   "x": 0.04747,
+   "y": 0.61398,
+   "layer": "cat3",
+   "tooltip": "Apartments (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Apartments"
+  },
+  {
+   "id": "nc-150",
+   "x": 0.11937,
+   "y": 0.5977,
+   "layer": "cat5",
+   "tooltip": "Park Shops (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Park_Shops"
+  },
+  {
+   "id": "nc-151",
+   "x": 0.04438,
+   "y": 0.65231,
+   "layer": "cat5",
+   "tooltip": "Shops (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Shops"
+  },
+  {
+   "id": "nc-152",
+   "x": 0.07226,
+   "y": 0.64409,
+   "layer": "cat4",
+   "tooltip": "Warehouses & Art Studios (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Warehouses_%26_Art_Studios"
+  },
+  {
+   "id": "nc-153",
+   "x": 0.17024,
+   "y": 0.31229,
+   "layer": "cat9",
+   "tooltip": "L'Etranger (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/L%27Etranger"
+  },
+  {
+   "id": "nc-154",
+   "x": 0.18125,
+   "y": 0.3159,
+   "layer": "cat7",
+   "tooltip": "Balinger Building (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Balinger_Building"
+  },
+  {
+   "id": "nc-155",
+   "x": 0.17852,
+   "y": 0.35781,
+   "layer": "cat7",
+   "tooltip": "Dean Warner, Inc (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Dean_Warner_Headquarters"
+  },
+  {
+   "id": "nc-156",
+   "x": 0.19653,
+   "y": 0.34808,
+   "layer": "cat5",
+   "tooltip": "Modern Office Technologies (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Modern_Office_Technologies_Headquarters"
+  },
+  {
+   "id": "nc-157",
+   "x": 0.20499,
+   "y": 0.31121,
+   "layer": "cat7",
+   "tooltip": "700 9th Street (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/700_9th_Street"
+  },
+  {
+   "id": "nc-158",
+   "x": 0.19322,
+   "y": 0.38641,
+   "layer": "cat10",
+   "tooltip": "Robbie's Monster Subs (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Robbie%27s_Monster_Subs"
+  },
+  {
+   "id": "nc-159",
+   "x": 0.21465,
+   "y": 0.35146,
+   "layer": "cat7",
+   "tooltip": "Pacifica Bank (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Pacifica_Bank_Offices"
+  },
+  {
+   "id": "nc-160",
+   "x": 0.22991,
+   "y": 0.31731,
+   "layer": "cat5",
+   "tooltip": "Xian Electronic Exchange (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Xian_Electronic_Exchange"
+  },
+  {
+   "id": "nc-161",
+   "x": 0.25075,
+   "y": 0.32427,
+   "layer": "cat5",
+   "tooltip": "Marshall's Department Store (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Marshall%27s_Department_Store"
+  },
+  {
+   "id": "nc-162",
+   "x": 0.26748,
+   "y": 0.31811,
+   "layer": "cat6",
+   "tooltip": "Rael's Bodysculpting and Tattoos (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Rael%27s_Bodysculpting_and_Tattoos"
+  },
+  {
+   "id": "nc-163",
+   "x": 0.2688,
+   "y": 0.35738,
+   "layer": "cat9",
+   "tooltip": "Rainbow Nights Dance Club (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Rainbow_Nights_Dance_Club"
+  },
+  {
+   "id": "nc-164",
+   "x": 0.29872,
+   "y": 0.32581,
+   "layer": "cat2",
+   "tooltip": "Regal Hotel (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Regal_Hotel"
+  },
+  {
+   "id": "nc-165",
+   "x": 0.31673,
+   "y": 0.36044,
+   "layer": "cat4",
+   "tooltip": "Night City Towing and Storage (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Towing_and_Storage"
+  },
+  {
+   "id": "nc-166",
+   "x": 0.32516,
+   "y": 0.31198,
+   "layer": "cat2",
+   "tooltip": "Kuroshita Hotel and Convention Center (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Kuroshita_Hotel_%26_Convention_Center"
+  },
+  {
+   "id": "nc-167",
+   "x": 0.19417,
+   "y": 0.41543,
+   "layer": "cat11",
+   "tooltip": "Kumamoto Gallery (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Kumamoto_Gallery"
+  },
+  {
+   "id": "nc-168",
+   "x": 0.26264,
+   "y": 0.43282,
+   "layer": "cat2",
+   "tooltip": "Child Creche (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Child_Creche"
+  },
+  {
+   "id": "nc-169",
+   "x": 0.27241,
+   "y": 0.42972,
+   "layer": "cat10",
+   "tooltip": "Mac Donovan's (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Mac_Donovan%27s"
+  },
+  {
+   "id": "nc-170",
+   "x": 0.27897,
+   "y": 0.42723,
+   "layer": "cat7",
+   "tooltip": "Tourism Office (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Tourism_Office"
+  },
+  {
+   "id": "nc-171",
+   "x": 0.30164,
+   "y": 0.40301,
+   "layer": "cat5",
+   "tooltip": "10th Street Center (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/10th_Street_Center"
+  },
+  {
+   "id": "nc-172",
+   "x": 0.17798,
+   "y": 0.47022,
+   "layer": "cat7",
+   "tooltip": "Red Cab (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Red_Cab_Headquarters_%282020%29"
+  },
+  {
+   "id": "nc-173",
+   "x": 0.22343,
+   "y": 0.51867,
+   "layer": "cat1",
+   "tooltip": "EEC Consulate Building (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/EEC_Consulate_Building"
+  },
+  {
+   "id": "nc-174",
+   "x": 0.21499,
+   "y": 0.4703,
+   "layer": "cat5",
+   "tooltip": "The Town Center (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Town_Center"
+  },
+  {
+   "id": "nc-175",
+   "x": 0.23866,
+   "y": 0.44155,
+   "layer": "cat3",
+   "tooltip": "Chatworth Tower (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Chatworth_Tower"
+  },
+  {
+   "id": "nc-176",
+   "x": 0.23308,
+   "y": 0.49017,
+   "layer": "cat5",
+   "tooltip": "The Cavalier (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Cavalier"
+  },
+  {
+   "id": "nc-177",
+   "x": 0.16081,
+   "y": 0.4928,
+   "layer": "cat3",
+   "tooltip": "700 14th Street (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/700_14th_Street"
+  },
+  {
+   "id": "nc-178",
+   "x": 0.15778,
+   "y": 0.53821,
+   "layer": "cat3",
+   "tooltip": "Plaza East Tower (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Plaza_East_Tower"
+  },
+  {
+   "id": "nc-179",
+   "x": 0.18231,
+   "y": 0.5063,
+   "layer": "cat3",
+   "tooltip": "Plaza West Tower (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Plaza_West_Tower"
+  },
+  {
+   "id": "nc-180",
+   "x": 0.18848,
+   "y": 0.52722,
+   "layer": "cat3",
+   "tooltip": "Parkview Tower (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Parkview_Tower"
+  },
+  {
+   "id": "nc-181",
+   "x": 0.20773,
+   "y": 0.53656,
+   "layer": "cat5",
+   "tooltip": "World Travel Agency (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/World_Travel_Agency"
+  },
+  {
+   "id": "nc-182",
+   "x": 0.21971,
+   "y": 0.53103,
+   "layer": "cat1",
+   "tooltip": "Soviet Consulate (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Soviet_Consulate"
+  },
+  {
+   "id": "nc-183",
+   "x": 0.22014,
+   "y": 0.54627,
+   "layer": "cat1",
+   "tooltip": "Chinese Consulate (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Chinese_Consulate"
+  },
+  {
+   "id": "nc-184",
+   "x": 0.22149,
+   "y": 0.56133,
+   "layer": "cat1",
+   "tooltip": "Mexican Consulate (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Mexican_Consulate"
+  },
+  {
+   "id": "nc-185",
+   "x": 0.21557,
+   "y": 0.44115,
+   "layer": "cat11",
+   "tooltip": "Corporate Showing (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Corporate_Showing"
+  },
+  {
+   "id": "nc-186",
+   "x": 0.27704,
+   "y": 0.502,
+   "layer": "cat7",
+   "tooltip": "Raven Microcybernetics (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Raven_Microcybernetics_Headquarters_%282020%29"
+  },
+  {
+   "id": "nc-187",
+   "x": 0.28791,
+   "y": 0.54315,
+   "layer": "cat7",
+   "tooltip": "Euro Business Machines US Headquarters (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Euro_Business_Machines_US_Headquarters"
+  },
+  {
+   "id": "nc-188",
+   "x": 0.30848,
+   "y": 0.55952,
+   "layer": "cat7",
+   "tooltip": "Infocomp Building (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Infocomp_Building"
+  },
+  {
+   "id": "nc-189",
+   "x": 0.31264,
+   "y": 0.63357,
+   "layer": "cat7",
+   "tooltip": "Network News 54 (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Network_54_Offices_%282020%29"
+  },
+  {
+   "id": "nc-190",
+   "x": 0.32746,
+   "y": 0.39954,
+   "layer": "cat7",
+   "tooltip": "Microtech Center (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Microtech_Center"
+  },
+  {
+   "id": "nc-192",
+   "x": 0.34854,
+   "y": 0.49478,
+   "layer": "cat7",
+   "tooltip": "Petrochem International (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Petrochem_Offices_%282020%29"
+  },
+  {
+   "id": "nc-193",
+   "x": 0.35855,
+   "y": 0.51975,
+   "layer": "cat5",
+   "tooltip": "Plaza Business Tower (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Plaza_Business_Tower"
+  },
+  {
+   "id": "nc-194",
+   "x": 0.3725,
+   "y": 0.53071,
+   "layer": "cat7",
+   "tooltip": "West City Tower (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/West_City_Tower"
+  },
+  {
+   "id": "nc-195",
+   "x": 0.40886,
+   "y": 0.48971,
+   "layer": "cat7",
+   "tooltip": "World News Service (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/World_News_Service_Offices_%282020%29"
+  },
+  {
+   "id": "nc-196",
+   "x": 0.40617,
+   "y": 0.58433,
+   "layer": "cat7",
+   "tooltip": "Orbital Air (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Orbital_Air_Offices_%282020%29"
+  },
+  {
+   "id": "nc-197",
+   "x": 0.36761,
+   "y": 0.64124,
+   "layer": "cat7",
+   "tooltip": "Merrill, Asukaga & Finch (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Merrill%2C_Asukaga_%26_Finch_Tower"
+  },
+  {
+   "id": "nc-198",
+   "x": 0.36737,
+   "y": 0.30574,
+   "layer": "cat7",
+   "tooltip": "1st CitiBank Tower (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/1st_CitiBank_Tower"
+  },
+  {
+   "id": "nc-199",
+   "x": 0.36565,
+   "y": 0.34489,
+   "layer": "cat7",
+   "tooltip": "Fujiwara Bank Building (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Fujiwara_Bank_Building"
+  },
+  {
+   "id": "nc-200",
+   "x": 0.42079,
+   "y": 0.38778,
+   "layer": "cat1",
+   "tooltip": "Stock Exchange and Trade Center (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Stock_Exchange_and_Trade_Center_Building"
+  },
+  {
+   "id": "nc-201",
+   "x": 0.41912,
+   "y": 0.42769,
+   "layer": "cat7",
+   "tooltip": "Militech (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Militech_Offices_%282020%29"
+  },
+  {
+   "id": "nc-202",
+   "x": 0.42472,
+   "y": 0.44268,
+   "layer": "cat7",
+   "tooltip": "West Plaza Executive Tower (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/West_Plaza_Executive_Tower"
+  },
+  {
+   "id": "nc-203",
+   "x": 0.46195,
+   "y": 0.41455,
+   "layer": "cat1",
+   "tooltip": "Federal Building (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Federal_Building"
+  },
+  {
+   "id": "nc-204",
+   "x": 0.46362,
+   "y": 0.45845,
+   "layer": "cat1",
+   "tooltip": "Japanese Consulate (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Japanese_Consulate"
+  },
+  {
+   "id": "nc-205",
+   "x": 0.43958,
+   "y": 0.50439,
+   "layer": "cat2",
+   "tooltip": "Ashcroft Hotel (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Ashcroft_Hotel"
+  },
+  {
+   "id": "nc-206",
+   "x": 0.48865,
+   "y": 0.49753,
+   "layer": "cat5",
+   "tooltip": "Ashcroft & Hammersmith, Ltd (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Ashcroft_%26_Hammersmith_Store"
+  },
+  {
+   "id": "nc-207",
+   "x": 0.4743,
+   "y": 0.5358,
+   "layer": "cat6",
+   "tooltip": "Plaza Medical Services (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Plaza_Medical_Services"
+  },
+  {
+   "id": "nc-208",
+   "x": 0.45449,
+   "y": 0.54217,
+   "layer": "cat2",
+   "tooltip": "Safe Child (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Safe_Child"
+  },
+  {
+   "id": "nc-209",
+   "x": 0.46785,
+   "y": 0.59447,
+   "layer": "cat6",
+   "tooltip": "Night City Medical Center (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Medical_Center"
+  },
+  {
+   "id": "nc-210",
+   "x": 0.4526,
+   "y": 0.64682,
+   "layer": "cat1",
+   "tooltip": "Night City Technical College (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Technical_College"
+  },
+  {
+   "id": "nc-211",
+   "x": 0.53765,
+   "y": 0.28925,
+   "layer": "cat1",
+   "tooltip": "Municipal Criminal Justice Complex (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Municipal_Criminal_Justice_Complex"
+  },
+  {
+   "id": "nc-212",
+   "x": 0.52803,
+   "y": 0.37232,
+   "layer": "cat7",
+   "tooltip": "Eurasiabank Plaza (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Eurasiabank_Plaza"
+  },
+  {
+   "id": "nc-213",
+   "x": 0.54857,
+   "y": 0.40875,
+   "layer": "cat1",
+   "tooltip": "Post Office (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Post_Office"
+  },
+  {
+   "id": "nc-214",
+   "x": 0.56865,
+   "y": 0.30576,
+   "layer": "cat6",
+   "tooltip": "MacMillan Building (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/MacMillan_Building"
+  },
+  {
+   "id": "nc-215",
+   "x": 0.58817,
+   "y": 0.32085,
+   "layer": "cat9",
+   "tooltip": "The Grand Illusion (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Grand_Illusion"
+  },
+  {
+   "id": "nc-216",
+   "x": 0.57606,
+   "y": 0.33648,
+   "layer": "cat2",
+   "tooltip": "The Central (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Central"
+  },
+  {
+   "id": "nc-217",
+   "x": 0.51672,
+   "y": 0.52711,
+   "layer": "cat2",
+   "tooltip": "Hotel Hamilton (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Hotel_Hamilton"
+  },
+  {
+   "id": "nc-218",
+   "x": 0.51657,
+   "y": 0.58848,
+   "layer": "cat7",
+   "tooltip": "WorldSat Communications Center (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/WorldSat_Communications_Center"
+  },
+  {
+   "id": "nc-219",
+   "x": 0.55673,
+   "y": 0.47961,
+   "layer": "cat1",
+   "tooltip": "U(F)C Health Sciences Center (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/UFC_Health_Sciences_Center"
+  },
+  {
+   "id": "nc-220",
+   "x": 0.55157,
+   "y": 0.54731,
+   "layer": "cat6",
+   "tooltip": "Madre Mar\u00eda Children's Hospital (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Madre_Mar%C3%ADa_Children%27s_Hospital"
+  },
+  {
+   "id": "nc-221",
+   "x": 0.56043,
+   "y": 0.61206,
+   "layer": "cat6",
+   "tooltip": "Uniform Group Health Building (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Uniform_Group_Health_Building"
+  },
+  {
+   "id": "nc-222",
+   "x": 0.63757,
+   "y": 0.34171,
+   "layer": "cat2",
+   "tooltip": "Bay Bridge Residential Hotel (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Bay_Bridge_Residential_Hotel"
+  },
+  {
+   "id": "nc-223",
+   "x": 0.6056,
+   "y": 0.39293,
+   "layer": "cat9",
+   "tooltip": "The Afterlife (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Afterlife_%28Central_Night_City%29"
+  },
+  {
+   "id": "nc-224",
+   "x": 0.6259,
+   "y": 0.41406,
+   "layer": "cat4",
+   "tooltip": "Ameriline Depot (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Ameriline_Depot"
+  },
+  {
+   "id": "nc-225",
+   "x": 0.62152,
+   "y": 0.44355,
+   "layer": "cat4",
+   "tooltip": "Garage (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Ameriline_Depot"
+  },
+  {
+   "id": "nc-226",
+   "x": 0.59861,
+   "y": 0.43664,
+   "layer": "cat11",
+   "tooltip": "Night City Convention Center (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Convention_Center_%282020%29"
+  },
+  {
+   "id": "nc-227",
+   "x": 0.59501,
+   "y": 0.49237,
+   "layer": "cat6",
+   "tooltip": "Trauma Team Tower (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Trauma_Team_Tower_%282020%29"
+  },
+  {
+   "id": "nc-228",
+   "x": 0.62235,
+   "y": 0.49514,
+   "layer": "cat7",
+   "tooltip": "Barbican Building (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Barbican_Building"
+  },
+  {
+   "id": "nc-229",
+   "x": 0.59129,
+   "y": 0.54706,
+   "layer": "cat6",
+   "tooltip": "Crisis Medical Center (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Crisis_Medical_Center_%282020%29"
+  },
+  {
+   "id": "nc-230",
+   "x": 0.63764,
+   "y": 0.54869,
+   "layer": "cat2",
+   "tooltip": "Jellical Inn (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Jellical_Inn"
+  },
+  {
+   "id": "nc-231",
+   "x": 0.62119,
+   "y": 0.59482,
+   "layer": "cat6",
+   "tooltip": "Medical Technologies (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Medical_Technologies_Complex_%282020%29"
+  },
+  {
+   "id": "nc-232",
+   "x": 0.67108,
+   "y": 0.32777,
+   "layer": "cat10",
+   "tooltip": "Hari Kiri Sushi Bar (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Hari_Kiri_Sushi_Bar"
+  },
+  {
+   "id": "nc-233",
+   "x": 0.70684,
+   "y": 0.31068,
+   "layer": "cat3",
+   "tooltip": "Camden Court (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Camden_Court"
+  },
+  {
+   "id": "nc-234",
+   "x": 0.68794,
+   "y": 0.35998,
+   "layer": "cat5",
+   "tooltip": "Ranger Sports (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Ranger_Sports"
+  },
+  {
+   "id": "nc-235",
+   "x": 0.67019,
+   "y": 0.41905,
+   "layer": "cat7",
+   "tooltip": "REO Meatwagon (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/REO_Meatwagon_Offices"
+  },
+  {
+   "id": "nc-236",
+   "x": 0.70366,
+   "y": 0.37788,
+   "layer": "cat5",
+   "tooltip": "Tong Laundrys (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Tong_Laundrys"
+  },
+  {
+   "id": "nc-237",
+   "x": 0.70348,
+   "y": 0.41751,
+   "layer": "cat4",
+   "tooltip": "Savannah Medical Supply Warehouse (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Savannah_Medical_Supply_Warehouse"
+  },
+  {
+   "id": "nc-238",
+   "x": 0.67907,
+   "y": 0.50579,
+   "layer": "cat5",
+   "tooltip": "Rose, Dahlia & Flora's Creations (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Rose%2C_Dahlia_%26_Flora%27s_Creations"
+  },
+  {
+   "id": "nc-239",
+   "x": 0.72829,
+   "y": 0.48138,
+   "layer": "cat3",
+   "tooltip": "Meadowcreek Pines (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Meadowcreek_Pines"
+  },
+  {
+   "id": "nc-240",
+   "x": 0.74348,
+   "y": 0.47267,
+   "layer": "cat5",
+   "tooltip": "Golden State Pawn (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Golden_State_Pawn"
+  },
+  {
+   "id": "nc-241",
+   "x": 0.74417,
+   "y": 0.51855,
+   "layer": "cat10",
+   "tooltip": "Guevarra's (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Guevarra%27s"
+  },
+  {
+   "id": "nc-242",
+   "x": 0.76951,
+   "y": 0.48418,
+   "layer": "cat5",
+   "tooltip": "MaxiMarket (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/MaxiMarket"
+  },
+  {
+   "id": "nc-243",
+   "x": 0.7968,
+   "y": 0.47802,
+   "layer": "cat12",
+   "tooltip": "Derelict Tank (Gang Location)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Derelict_Tank"
+  },
+  {
+   "id": "nc-244",
+   "x": 0.76387,
+   "y": 0.52225,
+   "layer": "cat5",
+   "tooltip": "My Bakery (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/My_Bakery"
+  },
+  {
+   "id": "nc-245",
+   "x": 0.66914,
+   "y": 0.5697,
+   "layer": "cat5",
+   "tooltip": "Soul Foods News Kiosk (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Soul_Foods_News_Kiosk"
+  },
+  {
+   "id": "nc-246",
+   "x": 0.71921,
+   "y": 0.575,
+   "layer": "cat5",
+   "tooltip": "Counter Intelligence Associates (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Counter_Intelligence_Associates_Building"
+  },
+  {
+   "id": "nc-247",
+   "x": 0.76799,
+   "y": 0.54879,
+   "layer": "cat3",
+   "tooltip": "Bayview Condos (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Bayview_Condos"
+  },
+  {
+   "id": "nc-248",
+   "x": 0.79146,
+   "y": 0.56159,
+   "layer": "cat5",
+   "tooltip": "Bay Hardware (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Bay_Hardware"
+  },
+  {
+   "id": "nc-249",
+   "x": 0.79181,
+   "y": 0.57604,
+   "layer": "cat12",
+   "tooltip": "Barley's (Gang Location)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Barley%27s"
+  },
+  {
+   "id": "nc-250",
+   "x": 0.69793,
+   "y": 0.59286,
+   "layer": "cat1",
+   "tooltip": "Municipal Works Building (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Municipal_Works_Building"
+  },
+  {
+   "id": "nc-251",
+   "x": 0.68017,
+   "y": 0.62207,
+   "layer": "cat7",
+   "tooltip": "West City Bank (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/West_City_Bank_Offices"
+  },
+  {
+   "id": "nc-252",
+   "x": 0.72113,
+   "y": 0.61394,
+   "layer": "cat1",
+   "tooltip": "Stock Exchange (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Stock_Exchange"
+  },
+  {
+   "id": "nc-253",
+   "x": 0.71382,
+   "y": 0.63291,
+   "layer": "cat7",
+   "tooltip": "EH&M Legal Center (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/EH%26M_Legal_Center"
+  },
+  {
+   "id": "nc-254",
+   "x": 0.77958,
+   "y": 0.58548,
+   "layer": "cat7",
+   "tooltip": "Night City Medical Center (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Medical_Center"
+  },
+  {
+   "id": "nc-255",
+   "x": 0.85343,
+   "y": 0.34426,
+   "layer": "cat11",
+   "tooltip": "McCartney Stadium (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/McCartney_Stadium"
+  },
+  {
+   "id": "nc-256",
+   "x": 0.84217,
+   "y": 0.54571,
+   "layer": "cat3",
+   "tooltip": "Living Area Gamma (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/New_Harbor_Mallplex"
+  },
+  {
+   "id": "nc-257",
+   "x": 0.88227,
+   "y": 0.54367,
+   "layer": "cat5",
+   "tooltip": "Main Shopping Concourse (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Main_Shopping_Concourse_%28New_Harbor_Mallplex%29"
+  },
+  {
+   "id": "nc-258",
+   "x": 0.90737,
+   "y": 0.46728,
+   "layer": "cat7",
+   "tooltip": "Business Tower (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/New_Harbor_Mallplex"
+  },
+  {
+   "id": "nc-259",
+   "x": 0.8904,
+   "y": 0.6268,
+   "layer": "cat3",
+   "tooltip": "Living Area Beta (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/New_Harbor_Mallplex"
+  },
+  {
+   "id": "nc-260",
+   "x": 0.94125,
+   "y": 0.57461,
+   "layer": "cat3",
+   "tooltip": "Living Area Alpha (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/New_Harbor_Mallplex"
+  },
+  {
+   "id": "nc-261",
+   "x": 0.93533,
+   "y": 0.5437,
+   "layer": "cat5",
+   "tooltip": "Shop-Mart (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Shop-Mart_%28New_Harbour_Mallplex%29"
+  },
+  {
+   "id": "nc-262",
+   "x": 0.61492,
+   "y": 0.48795,
+   "layer": "cat9",
+   "tooltip": "Short Circuit (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Short_Circuit_%282020%29"
+  },
+  {
+   "id": "nc-263",
+   "x": 0.01297,
+   "y": 0.70545,
+   "layer": "cat6",
+   "tooltip": "Stuart Hospital (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Stuart_Hospital"
+  },
+  {
+   "id": "nc-264",
+   "x": 0.05332,
+   "y": 0.6821,
+   "layer": "cat3",
+   "tooltip": "Byrd Student Co-op Housing (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Byrd_Student_Co-op_Housing"
+  },
+  {
+   "id": "nc-265",
+   "x": 0.07876,
+   "y": 0.69171,
+   "layer": "cat2",
+   "tooltip": "The Ritz (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Ritz_Hotel"
+  },
+  {
+   "id": "nc-266",
+   "x": 0.01342,
+   "y": 0.76667,
+   "layer": "cat3",
+   "tooltip": "Apartments (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Apartments"
+  },
+  {
+   "id": "nc-267",
+   "x": 0.03695,
+   "y": 0.77237,
+   "layer": "cat5",
+   "tooltip": "Lombardy Groceries (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Lombardy_Groceries"
+  },
+  {
+   "id": "nc-268",
+   "x": 0.01457,
+   "y": 0.80134,
+   "layer": "cat9",
+   "tooltip": "Metro Caf\u00e9 (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Metro_Cafe"
+  },
+  {
+   "id": "nc-269",
+   "x": 0.00286,
+   "y": 0.81355,
+   "layer": "cat5",
+   "tooltip": "Fashion Cuts (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Fashion_Cuts"
+  },
+  {
+   "id": "nc-270",
+   "x": 0.01567,
+   "y": 0.82323,
+   "layer": "cat11",
+   "tooltip": "Biograph Theater (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Biograph_Theater"
+  },
+  {
+   "id": "nc-271",
+   "x": 0.05753,
+   "y": 0.86565,
+   "layer": "cat3",
+   "tooltip": "Apartments (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Apartments"
+  },
+  {
+   "id": "nc-272",
+   "x": 0.01587,
+   "y": 0.85349,
+   "layer": "cat9",
+   "tooltip": "Hababas (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Hababas"
+  },
+  {
+   "id": "nc-273",
+   "x": 0.00509,
+   "y": 0.86689,
+   "layer": "cat5",
+   "tooltip": "Market Drugs (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Market_Drugs"
+  },
+  {
+   "id": "nc-274",
+   "x": 0.00774,
+   "y": 0.87727,
+   "layer": "cat9",
+   "tooltip": "Paragon (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Paragon"
+  },
+  {
+   "id": "nc-275",
+   "x": 0.01417,
+   "y": 0.88048,
+   "layer": "cat9",
+   "tooltip": "Newgate Prison (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Newgate_Prison"
+  },
+  {
+   "id": "nc-276",
+   "x": 0.01132,
+   "y": 0.90806,
+   "layer": "cat5",
+   "tooltip": "Carriage Street Books & Afterwords Coffee House (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Carriage_Street_Books_%26_Afterwords_Coffee_House"
+  },
+  {
+   "id": "nc-277",
+   "x": 0.01798,
+   "y": 0.92648,
+   "layer": "cat10",
+   "tooltip": "McDonnell's (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/McDonnell%27s"
+  },
+  {
+   "id": "nc-278",
+   "x": 0.00578,
+   "y": 0.93429,
+   "layer": "cat5",
+   "tooltip": "Clothes in Modern (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Clothes_in_Modern"
+  },
+  {
+   "id": "nc-279",
+   "x": 0.0175,
+   "y": 0.93838,
+   "layer": "cat10",
+   "tooltip": "Don's Hot Nuts (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Don%27s_Hot_Nuts"
+  },
+  {
+   "id": "nc-280",
+   "x": 0.11486,
+   "y": 0.91106,
+   "layer": "cat1",
+   "tooltip": "NCU Administration (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/NCU_Administration_Building"
+  },
+  {
+   "id": "nc-281",
+   "x": 0.13058,
+   "y": 0.87809,
+   "layer": "cat1",
+   "tooltip": "Thompson Hall (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Thompson_Hall"
+  },
+  {
+   "id": "nc-282",
+   "x": 0.10778,
+   "y": 0.87469,
+   "layer": "cat1",
+   "tooltip": "Science Labs (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/NCU_Science_Labs"
+  },
+  {
+   "id": "nc-283",
+   "x": 0.11053,
+   "y": 0.82922,
+   "layer": "cat1",
+   "tooltip": "Science Tower (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Science_Tower"
+  },
+  {
+   "id": "nc-284",
+   "x": 0.12017,
+   "y": 0.82687,
+   "layer": "cat1",
+   "tooltip": "Knute Hall (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Knute_Hall"
+  },
+  {
+   "id": "nc-285",
+   "x": 0.10339,
+   "y": 0.81345,
+   "layer": "cat1",
+   "tooltip": "Robinson Hall (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Robinson_Hall"
+  },
+  {
+   "id": "nc-286",
+   "x": 0.10354,
+   "y": 0.79835,
+   "layer": "cat1",
+   "tooltip": "Brooks Library (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Brooks_Library"
+  },
+  {
+   "id": "nc-287",
+   "x": 0.10745,
+   "y": 0.77957,
+   "layer": "cat6",
+   "tooltip": "Clinic (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Campus_Clinic"
+  },
+  {
+   "id": "nc-288",
+   "x": 0.12245,
+   "y": 0.78151,
+   "layer": "cat1",
+   "tooltip": "Student Union (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Student_Union_Building"
+  },
+  {
+   "id": "nc-289",
+   "x": 0.10294,
+   "y": 0.75972,
+   "layer": "cat1",
+   "tooltip": "Howard Wong Building (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Howard_Wong_Building"
+  },
+  {
+   "id": "nc-290",
+   "x": 0.10197,
+   "y": 0.73517,
+   "layer": "cat1",
+   "tooltip": "Social Sciences Building (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Social_Sciences_Building"
+  },
+  {
+   "id": "nc-291",
+   "x": 0.09932,
+   "y": 0.71175,
+   "layer": "cat1",
+   "tooltip": "Humanities Building (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Humanities_Building"
+  },
+  {
+   "id": "nc-292",
+   "x": 0.12376,
+   "y": 0.70853,
+   "layer": "cat1",
+   "tooltip": "Schumaker Hall of Performing Arts (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Schumacher_Hall"
+  },
+  {
+   "id": "nc-293",
+   "x": 0.22036,
+   "y": 0.78998,
+   "layer": "cat11",
+   "tooltip": "The Lake (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Lake"
+  },
+  {
+   "id": "nc-294",
+   "x": 0.21207,
+   "y": 0.83049,
+   "layer": "cat12",
+   "tooltip": "Isadore Island (Gang Location)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Isadore_Island"
+  },
+  {
+   "id": "nc-295",
+   "x": 0.28326,
+   "y": 0.85256,
+   "layer": "cat11",
+   "tooltip": "Picnic Grounds (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Picnic_Grounds"
+  },
+  {
+   "id": "nc-296",
+   "x": 0.19312,
+   "y": 0.99273,
+   "layer": "cat1",
+   "tooltip": "Night City Fire Station #2 (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Fire_Station_2_%282020%29"
+  },
+  {
+   "id": "nc-297",
+   "x": 0.24384,
+   "y": 0.99316,
+   "layer": "cat7",
+   "tooltip": "Night City Transit Corporation (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Transit_Corporation_Office"
+  },
+  {
+   "id": "nc-298",
+   "x": 0.29667,
+   "y": 0.96855,
+   "layer": "cat7",
+   "tooltip": "Combat Cabb (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Combat_Cabb_Headquarters_%282020%29"
+  },
+  {
+   "id": "nc-299",
+   "x": 0.38449,
+   "y": 0.75641,
+   "layer": "cat11",
+   "tooltip": "The Garden (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Garden_%282020%29"
+  },
+  {
+   "id": "nc-300",
+   "x": 0.35718,
+   "y": 0.90488,
+   "layer": "cat11",
+   "tooltip": "Lake Park Bandstand (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Lake_Park_Bandstand"
+  },
+  {
+   "id": "nc-301",
+   "x": 0.38423,
+   "y": 0.89197,
+   "layer": "cat11",
+   "tooltip": "Gazebo (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Gazebo"
+  },
+  {
+   "id": "nc-302",
+   "x": 0.41288,
+   "y": 0.98422,
+   "layer": "cat3",
+   "tooltip": "Japanese Neighborhoods (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Japanese_Neighborhoods"
+  },
+  {
+   "id": "nc-303",
+   "x": 0.4663,
+   "y": 0.72757,
+   "layer": "cat11",
+   "tooltip": "Bodukkan Center for Performing Arts (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Bodukkan_Center_for_Performing_Arts"
+  },
+  {
+   "id": "nc-304",
+   "x": 0.44978,
+   "y": 0.81828,
+   "layer": "cat7",
+   "tooltip": "Japan Trade Center (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Japan_Trade_Center"
+  },
+  {
+   "id": "nc-305",
+   "x": 0.43743,
+   "y": 0.87083,
+   "layer": "cat11",
+   "tooltip": "Tokagawa Tower (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Tokagawa_Tower"
+  },
+  {
+   "id": "nc-306",
+   "x": 0.43756,
+   "y": 0.91438,
+   "layer": "cat5",
+   "tooltip": "Nichiban Mall (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Nichiban_Mall"
+  },
+  {
+   "id": "nc-307",
+   "x": 0.4623,
+   "y": 0.87521,
+   "layer": "cat5",
+   "tooltip": "Michiko's (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Michiko%27s"
+  },
+  {
+   "id": "nc-308",
+   "x": 0.46125,
+   "y": 0.88337,
+   "layer": "cat7",
+   "tooltip": "Imperial Bank (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Imperial_Bank_Building"
+  },
+  {
+   "id": "nc-309",
+   "x": 0.47218,
+   "y": 0.883,
+   "layer": "cat2",
+   "tooltip": "Hotel Yamagumi (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Hotel_Yamagumi"
+  },
+  {
+   "id": "nc-310",
+   "x": 0.46901,
+   "y": 0.90722,
+   "layer": "cat5",
+   "tooltip": "Nakagumi Business Plaza (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Nakagumi_Business_Plaza"
+  },
+  {
+   "id": "nc-311",
+   "x": 0.51379,
+   "y": 0.7231,
+   "layer": "cat1",
+   "tooltip": "Night City Transit Center (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Transit_Center"
+  },
+  {
+   "id": "nc-312",
+   "x": 0.58201,
+   "y": 0.72316,
+   "layer": "cat11",
+   "tooltip": "Piper Memorial Sports Arena (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Piper_Memorial_Sports_Arena"
+  },
+  {
+   "id": "nc-313",
+   "x": 0.59555,
+   "y": 0.75843,
+   "layer": "cat9",
+   "tooltip": "Club Atlantis (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Club_Atlantis"
+  },
+  {
+   "id": "nc-314",
+   "x": 0.6249,
+   "y": 0.69075,
+   "layer": "cat3",
+   "tooltip": "Crestview Place (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Crestview_Place"
+  },
+  {
+   "id": "nc-315",
+   "x": 0.63654,
+   "y": 0.7376,
+   "layer": "cat7",
+   "tooltip": "Office Building (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Office_Building_%28Little_China%29"
+  },
+  {
+   "id": "nc-316",
+   "x": 0.49812,
+   "y": 0.80326,
+   "layer": "cat7",
+   "tooltip": "First National Bank (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_First_National_Bank"
+  },
+  {
+   "id": "nc-317",
+   "x": 0.51424,
+   "y": 0.81367,
+   "layer": "cat4",
+   "tooltip": "Multilevel Parking Garage (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Parking_Garage_%28Little_China%29"
+  },
+  {
+   "id": "nc-318",
+   "x": 0.53134,
+   "y": 0.79754,
+   "layer": "cat7",
+   "tooltip": "AeroCab (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Aerocab_Headquarters_%282020%29"
+  },
+  {
+   "id": "nc-319",
+   "x": 0.59755,
+   "y": 0.82152,
+   "layer": "cat2",
+   "tooltip": "Highcourt Plaza Hotel (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Highcourt_Plaza_Hotel"
+  },
+  {
+   "id": "nc-320",
+   "x": 0.51836,
+   "y": 0.88308,
+   "layer": "cat1",
+   "tooltip": "NCPD Precinct #3 (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/NCPD_Precinct_1_%28RED%29"
+  },
+  {
+   "id": "nc-321",
+   "x": 0.55751,
+   "y": 0.88695,
+   "layer": "cat10",
+   "tooltip": "Chen's Oriental Gardens (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Chen%27s_Oriental_Gardens"
+  },
+  {
+   "id": "nc-322",
+   "x": 0.60144,
+   "y": 0.86315,
+   "layer": "cat2",
+   "tooltip": "Red Door Inn (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Red_Door_Inn"
+  },
+  {
+   "id": "nc-323",
+   "x": 0.57093,
+   "y": 0.9292,
+   "layer": "cat10",
+   "tooltip": "Silver Dragon (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Silver_Dragon"
+  },
+  {
+   "id": "nc-324",
+   "x": 0.59516,
+   "y": 0.92427,
+   "layer": "cat5",
+   "tooltip": "Madame Lin's Massage Parlor (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Madame_Lin%27s_Massage_Parlor"
+  },
+  {
+   "id": "nc-325",
+   "x": 0.62658,
+   "y": 0.93122,
+   "layer": "cat5",
+   "tooltip": "Ling Po Imports (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Ling_Po_Imports_Building"
+  },
+  {
+   "id": "nc-326",
+   "x": 0.49675,
+   "y": 0.97189,
+   "layer": "cat7",
+   "tooltip": "Renta-Robo (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Renta-Robo_Offices"
+  },
+  {
+   "id": "nc-327",
+   "x": 0.52634,
+   "y": 0.99877,
+   "layer": "cat5",
+   "tooltip": "Toy Box (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Toy_Box"
+  },
+  {
+   "id": "nc-328",
+   "x": 0.5547,
+   "y": 0.97214,
+   "layer": "cat5",
+   "tooltip": "Hong Kong Market (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Hong_Kong_Market"
+  },
+  {
+   "id": "nc-329",
+   "x": 0.56226,
+   "y": 0.98323,
+   "layer": "cat5",
+   "tooltip": "Old China (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Old_China"
+  },
+  {
+   "id": "nc-330",
+   "x": 0.55332,
+   "y": 0.99618,
+   "layer": "cat5",
+   "tooltip": "Ling Husan's New China Pharmacy (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Ling_Husan%27s_New_China_Pharmacy"
+  },
+  {
+   "id": "nc-331",
+   "x": 0.589,
+   "y": 0.96509,
+   "layer": "cat6",
+   "tooltip": "Wu Chii Lee and Son's Apothecary (Hospital, Clinic)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Wu_Chii_Lee_and_Son%27s_Apothecary"
+  },
+  {
+   "id": "nc-332",
+   "x": 0.68636,
+   "y": 0.73368,
+   "layer": "cat4",
+   "tooltip": "Studio B (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Colonial_Studios_%282020%29"
+  },
+  {
+   "id": "nc-333",
+   "x": 0.73378,
+   "y": 0.71786,
+   "layer": "cat4",
+   "tooltip": "Warehouse A (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Colonial_Studios_%282020%29"
+  },
+  {
+   "id": "nc-334",
+   "x": 0.75791,
+   "y": 0.71887,
+   "layer": "cat4",
+   "tooltip": "Warehouse B (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Colonial_Studios_%282020%29"
+  },
+  {
+   "id": "nc-335",
+   "x": 0.69317,
+   "y": 0.83103,
+   "layer": "cat7",
+   "tooltip": "Main Business Office (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Colonial_Studios_%282020%29"
+  },
+  {
+   "id": "nc-336",
+   "x": 0.74346,
+   "y": 0.82208,
+   "layer": "cat4",
+   "tooltip": "Post Production Building (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Colonial_Studios_%282020%29"
+  },
+  {
+   "id": "nc-337",
+   "x": 0.68992,
+   "y": 0.89816,
+   "layer": "cat4",
+   "tooltip": "Studio A (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Colonial_Studios_%282020%29"
+  },
+  {
+   "id": "nc-338",
+   "x": 0.74907,
+   "y": 0.89758,
+   "layer": "cat4",
+   "tooltip": "Studio C (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Colonial_Studios_%282020%29"
+  },
+  {
+   "id": "nc-339",
+   "x": 0.80431,
+   "y": 0.68467,
+   "layer": "cat3",
+   "tooltip": "Brookhaven Co-op (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Brookhaven_Co-op"
+  },
+  {
+   "id": "nc-340",
+   "x": 0.81421,
+   "y": 0.71586,
+   "layer": "cat11",
+   "tooltip": "Libertine Lanes (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Libertine_Lanes"
+  },
+  {
+   "id": "nc-341",
+   "x": 0.7839,
+   "y": 0.81229,
+   "layer": "cat7",
+   "tooltip": "Malorian Firearms, Inc (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Malorian_Firearms_Headquarters"
+  },
+  {
+   "id": "nc-342",
+   "x": 0.79103,
+   "y": 0.88671,
+   "layer": "cat8",
+   "tooltip": "United Non-denominational Church of God(s) (Religious Building)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/United_Non-denominational_Churches_of_God"
+  },
+  {
+   "id": "nc-343",
+   "x": 0.79757,
+   "y": 0.91171,
+   "layer": "cat7",
+   "tooltip": "Z-KNT Offices (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Z-KNT_Offices"
+  },
+  {
+   "id": "nc-344",
+   "x": 0.85377,
+   "y": 0.71398,
+   "layer": "cat3",
+   "tooltip": "Concord Apts. (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Concord_Apartments"
+  },
+  {
+   "id": "nc-345",
+   "x": 0.87574,
+   "y": 0.69457,
+   "layer": "cat3",
+   "tooltip": "Darkwood Apts. (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Darkwood_Apartments"
+  },
+  {
+   "id": "nc-346",
+   "x": 0.87633,
+   "y": 0.74352,
+   "layer": "cat7",
+   "tooltip": "Hydro-Technics Building (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Hydro-Technics_Building"
+  },
+  {
+   "id": "nc-347",
+   "x": 0.88733,
+   "y": 0.70438,
+   "layer": "cat7",
+   "tooltip": "The Wyman Building (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Wyman_Building"
+  },
+  {
+   "id": "nc-348",
+   "x": 0.90557,
+   "y": 0.69927,
+   "layer": "cat7",
+   "tooltip": "Synop-Tel Building (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Synop-Tel_Building"
+  },
+  {
+   "id": "nc-349",
+   "x": 0.91927,
+   "y": 0.69587,
+   "layer": "cat10",
+   "tooltip": "The Marina (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Marina"
+  },
+  {
+   "id": "nc-350",
+   "x": 0.89864,
+   "y": 0.80373,
+   "layer": "cat2",
+   "tooltip": "Night City Hilton (Hotel)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Night_City_Hilton_Hotel"
+  },
+  {
+   "id": "nc-351",
+   "x": 0.85161,
+   "y": 0.90427,
+   "layer": "cat11",
+   "tooltip": "The Hacienda (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Hacienda"
+  },
+  {
+   "id": "nc-352",
+   "x": 0.90654,
+   "y": 0.88207,
+   "layer": "cat10",
+   "tooltip": "Casa de Sevilla (Restaurant)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Casa_de_Sevilla"
+  },
+  {
+   "id": "nc-353",
+   "x": 0.91731,
+   "y": 0.86194,
+   "layer": "cat11",
+   "tooltip": "The Stars Theatre (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Stars_Theatre"
+  },
+  {
+   "id": "nc-354",
+   "x": 0.93266,
+   "y": 0.82866,
+   "layer": "cat11",
+   "tooltip": "Matsouka Gallery (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Matsouka_Gallery"
+  },
+  {
+   "id": "nc-355",
+   "x": 0.94234,
+   "y": 0.84159,
+   "layer": "cat5",
+   "tooltip": "Shaito Imports (Shop)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Shaito_Imports_Store"
+  },
+  {
+   "id": "nc-356",
+   "x": 0.96295,
+   "y": 0.81903,
+   "layer": "cat11",
+   "tooltip": "Richard Night Memorial Aquarium (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Richard_Night_Memorial_Aquarium"
+  },
+  {
+   "id": "nc-357",
+   "x": 0.96769,
+   "y": 0.87166,
+   "layer": "cat4",
+   "tooltip": "Warehouses (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Warehouses_%28Charter_Hill%29"
+  },
+  {
+   "id": "nc-358",
+   "x": 0.9307,
+   "y": 0.90647,
+   "layer": "cat7",
+   "tooltip": "Hydrosubsidium (Corporate Office)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Hydrosubsidium_Research_Facility"
+  },
+  {
+   "id": "nc-359",
+   "x": 0.84115,
+   "y": 0.83068,
+   "layer": "cat4",
+   "tooltip": "Parking Garage (Industrial Location, Warehouse)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Parking_Garage_%28Charter_Hill%29"
+  },
+  {
+   "id": "nc-360",
+   "x": 0.38549,
+   "y": 0.26221,
+   "layer": "cat1",
+   "tooltip": "NCART City Center Station (Government Facility)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/NCART_City_Center_Station"
+  },
+  {
+   "id": "nc-361",
+   "x": 0.37098,
+   "y": 0.28495,
+   "layer": "cat9",
+   "tooltip": "Totentanz (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Totentanz_%28City_Center%29"
+  },
+  {
+   "id": "nc-362",
+   "x": 0.07843,
+   "y": 0.41997,
+   "layer": "cat3",
+   "tooltip": "West Hill Gardens (Apartment)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Westhill_Gardens"
+  },
+  {
+   "id": "nc-363",
+   "x": 0.59974,
+   "y": 0.96498,
+   "layer": "cat11",
+   "tooltip": "Yeh Ching Yah School of Martial Arts (Recreation)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/Yeh_Ching_Yah_School_of_Martial_Arts"
+  },
+  {
+   "id": "nc-364",
+   "x": 0.63984,
+   "y": 0.02808,
+   "layer": "cat9",
+   "tooltip": "The Slammer (Bar, Club)",
+   "resolvedHref": "https://cyberpunk.fandom.com/wiki/The_Slammer_%282020%29"
+  }
+ ]
+}

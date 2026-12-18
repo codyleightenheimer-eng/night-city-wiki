@@ -1,0 +1,29 @@
+{
+ "size": {
+  "w": 2400,
+  "h": 1500
+ },
+ "layers": [
+  {
+   "id": "visited",
+   "name": "Places we've been",
+   "visible": true
+  },
+  {
+   "id": "known",
+   "name": "Places we've heard of",
+   "visible": true
+  }
+ ],
+ "markers": [
+  {
+   "id": "forlorn-hope",
+   "x": 0.672,
+   "y": 0.43,
+   "layer": "known",
+   "link": "Forlorn Hope",
+   "resolvedHref": "./forlorn-hope",
+   "tooltip": "The Forlorn Hope (old Hotel Sierra)"
+  }
+ ]
+}
