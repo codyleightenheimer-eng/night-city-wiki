@@ -13,3 +13,4 @@ This wiki grows as you play. Everything here is something your characters know.
 - [[Places We've Been]]
 - [[Net 54 Bulletins]]
 - [[Session Recaps]]
+- [[Gear Catalog/index|Gear Catalog]]: weapons, armor, cyberware and gear

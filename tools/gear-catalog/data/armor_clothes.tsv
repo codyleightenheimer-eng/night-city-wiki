@@ -1,0 +1,12 @@
+sp	light_cost	light_ev	medium_cost	medium_ev	heavy_cost	heavy_ev
+4	x1.1	0	x1.05	0	x1	0
+6	x1.2	0	x1.1	0	x1.05	0
+8	x1.35	0	x1.2	0	x1.15	0
+10	x1.5	0	x1.25	0	x1.25	0
+12	x1.75	0	x1.5	0	x1.5	0
+14	x2	-1	x1.75	0	x1.75	0
+16	x2.5	-2	x2	0	x2	0
+18	x3	-3	x2.5	-1	x2.25	0
+20	-	-	x3	-2	x2.5	-1
+22	-	-	x3.25	-3	x2.75	-2
+24	-	-	-	-	x3	-3
