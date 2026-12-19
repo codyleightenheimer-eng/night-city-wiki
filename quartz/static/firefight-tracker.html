@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firefight tracker</title>
+<meta name="claude:search" content="A referee's combat tracker for Cyberpunk 2020 Friday Night Firefight. Roll REF + 1D10 initiative, step through turn order, resolve hits by location against armor SP, cover and Body Type Modifier, and mark the 40-box wound track with stun and death saves. Styled like a black, red and yellow street flyer on newsprint. Also called an initiative tracker, combat tracker or GM wound tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;800&family=Oswald:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --paper:light-dark(#efe9dc,#141417);--card:light-dark(#f8f4ea,#1d1d22);--ink:light-dark(#0b0b0d,#efe9dc);
+  --band:#0b0b0d;--bandink:#efe9dc;--red:#e8202a;--yel:#f5e400;--rule:light-dark(#c9c1b0,#3a3a42);--mute:light-dark(#5d584f,#a49d90);
+  --hatch:light-dark(rgba(232,32,42,.09),rgba(232,32,42,.16))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.4 'Barlow Condensed',system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:2px solid var(--ink);background:var(--card);padding:6px 12px;min-height:44px;font-family:'Oswald',sans-serif;font-weight:500;font-size:15px;letter-spacing:.02em;text-transform:uppercase}
+button:hover{background:var(--yel);color:#0b0b0d}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button.hot{background:var(--red);color:#fff;border-color:var(--red)}
+button.hot:hover{background:var(--yel);color:#0b0b0d;border-color:var(--ink)}
+button.sm{min-height:36px;padding:3px 9px;font-size:13px}
+button:disabled{opacity:.4;cursor:default;background:var(--card);color:var(--ink)}
+input,select{border:2px solid var(--ink);background:var(--card);padding:6px 8px;min-height:44px;font-size:16px;width:100%}
+input[type=checkbox]{width:22px;height:22px;min-height:0;accent-color:var(--red);flex:none}
+label{display:block;font-family:'Oswald';font-weight:500;font-size:13px;text-transform:uppercase;letter-spacing:.03em}
+label.ck{display:flex;gap:8px;align-items:center;font-family:'Barlow Condensed';font-size:16px;text-transform:none;letter-spacing:0;min-height:36px;cursor:pointer}
+h1,h2,h3{margin:0;font-weight:400}
+
+header{background:var(--band);color:var(--bandink);border-bottom:6px solid var(--red)}
+.hwrap{max-width:1400px;margin:0 auto;padding:14px 18px 12px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
+h1{font-family:'Anton',sans-serif;font-size:clamp(32px,4.5vw,50px);line-height:1.05;text-transform:uppercase}
+h1 span{background:var(--red);padding:0 .12em}
+.round{display:flex;align-items:center;gap:14px}
+.round .n{font-family:'Anton';font-size:46px;line-height:1;color:var(--yel)}
+.round small{display:block;font-family:'Bebas Neue';font-size:20px;letter-spacing:.06em;line-height:1}
+.round small+small{font-family:'Barlow Condensed';font-size:15px;letter-spacing:0;color:#c9c1b0}
+.bar{display:flex;flex-wrap:wrap;gap:8px}
+header button{background:transparent;color:var(--bandink);border-color:var(--bandink)}
+header button:hover{background:var(--yel);color:#0b0b0d;border-color:var(--yel)}
+header button.hot{background:var(--red);border-color:var(--red);color:#fff}
+header a.wiki{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;color:var(--bandink);font-family:'Oswald';font-size:15px;text-transform:uppercase;letter-spacing:.02em}
+header a.wiki:hover{color:var(--yel)}
+header button:disabled{background:transparent;color:var(--bandink)}
+
+main{max-width:1400px;margin:0 auto;padding:16px 18px 40px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:980px){main{grid-template-columns:minmax(0,1fr)}}
+h2{font-family:'Bebas Neue';font-size:26px;letter-spacing:.04em;line-height:1;background:var(--band);color:var(--bandink);padding:6px 10px 3px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+h2 em{font-style:normal;font-family:'Barlow Condensed';font-size:15px;letter-spacing:0;color:var(--yel)}
+h3{font-family:'Oswald';font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.03em;color:var(--red);margin:14px 0 6px}
+section{margin-bottom:22px}
+.note{font-size:15px;color:var(--mute);margin:6px 0}
+
+/* turn order */
+#order{list-style:none;margin:0;padding:0;border:2px solid var(--ink);border-top:0}
+#order li{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 10px;border-top:1px solid var(--rule);background:var(--card);cursor:pointer;position:relative}
+#order li:first-child{border-top:0}
+#order li.sel{box-shadow:inset 6px 0 0 var(--red)}
+#order li.now{background:var(--yel);color:#0b0b0d}
+#order li.now .sub,#order li.now .tag{color:#0b0b0d}
+#order li.now input,#order li.now button{background:transparent;color:#0b0b0d;border-color:#0b0b0d}
+#order li.now button:hover{background:#0b0b0d;color:var(--yel)}
+#order li.done .ini{opacity:.45}
+#order li.dead{opacity:.5}
+#order li.dead .nm{text-decoration:line-through}
+.ini{font-family:'Anton';font-size:34px;line-height:1;text-align:center}
+.ini input{font-family:'Anton';font-size:26px;text-align:center;padding:2px;min-height:44px}
+.nm{font-family:'Oswald';font-weight:700;font-size:19px;text-transform:uppercase;line-height:1.1;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.tag{font-family:'Share Tech Mono';font-size:13px;font-weight:400;border:1.5px solid currentColor;padding:0 5px;line-height:1.4;text-transform:none}
+.tag.pc{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+#order li.now .tag.pc{background:#0b0b0d;color:var(--yel)}
+.tag.st{background:var(--red);color:#fff;border-color:var(--red)}
+.sub{font-size:15px;color:var(--mute)}
+.mini{display:flex;gap:3px;margin-top:4px}
+.mini i{flex:1;height:9px;border:1.5px solid currentColor;max-width:34px}
+.mini i.f{background:var(--red);border-color:var(--red)}
+.mini i.h{background:linear-gradient(90deg,var(--red) var(--p),transparent var(--p))}
+.acts{display:flex;gap:6px}
+
+/* panels */
+.panel{border:2px solid var(--ink);border-top:0;background:var(--card);padding:10px 12px 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.locs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.loc{display:flex;flex-direction:column;align-items:stretch;text-align:left;min-height:56px;padding:4px 8px;text-transform:none;font-family:'Barlow Condensed';font-size:15px}
+.loc b{font-family:'Oswald';font-weight:700;font-size:15px;text-transform:uppercase}
+.loc.on{background:var(--ink);color:var(--paper)}
+.loc.on:hover{background:var(--ink);color:var(--paper)}
+.big{font-family:'Anton';font-size:22px;padding:2px 8px}
+.result{border:2px solid var(--ink);margin-top:10px;padding:8px 10px;background:repeating-linear-gradient(-45deg,var(--hatch) 0 7px,transparent 7px 14px)}
+.result ol{margin:4px 0 0;padding-left:22px;font-size:16px}
+.result .tot{font-family:'Anton';font-size:28px;line-height:1.1}
+.result .tot span{color:var(--red)}
+
+/* saves */
+#saves:empty{display:none}
+.save{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:center;border:2px solid var(--red);border-left-width:8px;background:var(--card);padding:8px 10px;margin-bottom:8px}
+.save .t{font-family:'Oswald';font-weight:700;text-transform:uppercase;font-size:17px;line-height:1.15}
+.save .t span{color:var(--red)}
+.save .w{font-size:15px;color:var(--mute)}
+
+/* wound track */
+.track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px 6px}
+.lvl{font-family:'Share Tech Mono';font-size:13px;line-height:1.2}
+.lvl b{display:block;font-family:'Oswald';font-weight:700;font-size:14px;text-transform:uppercase}
+.lvl.cur b{color:var(--red)}
+.boxes{display:flex;gap:3px;margin-top:3px}
+.boxes button{flex:1;min-height:34px;padding:0;border-width:2px;background:var(--card)}
+.boxes button.f{background:var(--red);border-color:var(--red)}
+.boxes button:hover{background:var(--yel)}
+.eff{margin-top:10px;padding:6px 10px;background:var(--yel);color:#0b0b0d;border-left:6px solid var(--red);font-size:16px}
+.eff b{font-family:'Oswald';text-transform:uppercase}
+
+#log{list-style:none;margin:0;padding:0;font-family:'Share Tech Mono';font-size:14px;max-height:340px;overflow:auto}
+#log li{padding:4px 0;border-top:1px dashed var(--rule)}
+#log li:first-child{border-top:0}
+#log li span{color:var(--red)}
+.empty{padding:24px 12px;text-align:center;color:var(--mute);background:var(--card);border:2px solid var(--ink);border-top:0}
+details summary{cursor:pointer;font-family:'Oswald';font-weight:700;text-transform:uppercase;font-size:15px;min-height:36px;display:flex;align-items:center}
+.ref{columns:2 260px;font-size:15px;margin:0;padding-left:18px}
+.ref li{margin-bottom:3px;break-inside:avoid}
+.sample{font-family:'Share Tech Mono';font-size:13px;color:var(--mute);margin:6px 0 0}
+@media(prefers-reduced-motion:no-preference){#order li{transition:background .15s}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap">
+    <h1>Friday Night <span>Firefight</span></h1>
+    <div class="round"><div class="n" id="rnd">1</div><div><small>Round</small><small id="who">Roll initiative to start</small></div></div>
+    <div class="bar">
+      <a class="wiki" id="wiki-link" href="../" target="_top">Back to the wiki</a>
+      <button class="hot" id="b-next" title="Shortcut: N">Next turn</button>
+      <button id="b-roll">Roll initiative</button>
+      <button id="b-undo" title="Shortcut: Ctrl+Z">Undo</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<div>
+  <section>
+    <h2>Turn order <em>1D10 + REF + boosts, high goes first</em></h2>
+    <ul id="order"></ul>
+    <div class="panel">
+      <div class="row">
+        <label class="ck"><input type="checkbox" id="o-reroll"> Re-roll initiative every round</label>
+        <label class="ck"><input type="checkbox" id="o-party"> Party initiative (one 1D10 for all PCs)</label>
+        <label class="ck"><input type="checkbox" id="o-staged"> Staged penetration (armor loses 1 SP per hit through)</label>
+      </div>
+      <div class="row" style="margin-top:6px">
+        <button class="sm" id="b-endnpc">End fight: remove NPCs</button>
+        <button class="sm" id="b-clear">Clear everyone</button>
+        <button class="sm" id="b-heal">Reset initiative</button>
+      </div>
+      <p class="sample" id="sample-note">A sample fight is loaded so you can try it. "Clear everyone" empties it.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Add combatant <em>PC damage carries over between fights</em></h2>
+    <form class="panel" id="add">
+      <div class="grid">
+        <div style="grid-column:span 2"><label for="a-name">Name</label><input id="a-name" required placeholder="Gonk #1" autocomplete="off"></div>
+        <div><label for="a-side">Side</label><select id="a-side"><option value="npc">NPC</option><option value="pc">PC</option></select></div>
+        <div><label for="a-ref">REF</label><input id="a-ref" type="number" min="1" max="15" value="6" inputmode="numeric"></div>
+        <div><label for="a-bod">BOD</label><input id="a-bod" type="number" min="1" max="15" value="6" inputmode="numeric"></div>
+        <div><label for="a-mod" title="Combat Sense, Kerenzikov, Sandevistan, etc.">Init bonus</label><input id="a-mod" type="number" min="-10" max="10" value="0" inputmode="numeric"></div>
+        <div><label for="a-n">How many</label><input id="a-n" type="number" min="1" max="12" value="1" inputmode="numeric"></div>
+      </div>
+      <h3>Armor SP</h3>
+      <div class="grid">
+        <div><label for="a-head">Head</label><input id="a-head" type="number" min="0" value="0" inputmode="numeric"></div>
+        <div><label for="a-torso">Torso</label><input id="a-torso" type="number" min="0" value="14" inputmode="numeric"></div>
+        <div><label for="a-arms">Arms</label><input id="a-arms" type="number" min="0" value="14" inputmode="numeric"></div>
+        <div><label for="a-legs">Legs</label><input id="a-legs" type="number" min="0" value="0" inputmode="numeric"></div>
+      </div>
+      <h3>Quick fill</h3>
+      <div class="row" id="presets"></div>
+      <div class="row" style="margin-top:12px"><button class="hot" type="submit">Add to fight</button></div>
+      <p class="sample">Quick-fill stats are rough generic examples, not from a book. Check your NPC cards.</p>
+    </form>
+  </section>
+</div>
+
+<div>
+  <div id="saves"></div>
+  <section id="sel"></section>
+  <section>
+    <h2>Combat log <em><button class="sm" id="b-copy" style="background:transparent;color:inherit;border-color:currentColor">Copy log</button></em></h2>
+    <div class="panel"><ul id="log"></ul></div>
+  </section>
+  <section>
+    <details class="panel" style="border-top:2px solid var(--ink)">
+      <summary>Rules this tracker uses (core rulebook pp.97–105)</summary>
+      <ul class="ref">
+        <li>Initiative: 1D10 + REF + boosts (Combat Sense, Kerenzikov +1/+2, Sandevistan +3). Fast draw +3 init, −3 to hit. Ties go to the higher REF.</li>
+        <li>Hit location 1D10: 1 head, 2–4 torso, 5 right arm, 6 left arm, 7–8 right leg, 9–0 left leg.</li>
+        <li>Damage − armor SP (cover combined by the proportional rule). Head hits double what got through. Then − BTM. Anything past armor does at least 1.</li>
+        <li>AP: armor at half SP and the damage that gets through is halved. Edged weapons vs soft armor: half SP.</li>
+        <li>More than 8 points to a limb in one hit: limb is gone, Death save at Mortal 0. To the head: dead.</li>
+        <li>Stun save every time damage is taken: 1D10 ≤ BOD − wound level penalty. Fail = out; roll again each turn to come back.</li>
+        <li>At Mortal 0 or worse: Death save each turn, 1D10 ≤ BOD − Mortal level. Only stabilization stops the rolls.</li>
+        <li>Serious: −2 REF. Critical: REF, INT, COOL halved. Mortal: to a third. Round up.</li>
+        <li>BTM by BOD: 2 or less 0, 3–4 −1, 5–7 −2, 8–9 −3, 10 −4, 11+ −5.</li>
+      </ul>
+      <p class="note">Everything saves in this browser on this device. Shortcuts: N next turn, Ctrl+Z undo.</p>
+    </details>
+  </section>
+</div>
+</main>
+
+<script>
+{
+const LOCS=[{k:'head',n:'Head',r:'1'},{k:'torso',n:'Torso',r:'2–4'},{k:'rarm',n:'R. arm',r:'5'},{k:'larm',n:'L. arm',r:'6'},{k:'rleg',n:'R. leg',r:'7–8'},{k:'lleg',n:'L. leg',r:'9–0'}];
+const LV=['Light','Serious','Critical','Mortal 0','Mortal 1','Mortal 2','Mortal 3','Mortal 4','Mortal 5','Mortal 6'];
+const PRESETS=[
+  {n:'Street punk',ref:6,bod:5,mod:0,sp:[0,8,8,0]},
+  {n:'Booster',ref:7,bod:7,mod:1,sp:[0,14,14,0]},
+  {n:'Corp guard',ref:7,bod:7,mod:0,sp:[14,18,18,0]},
+  {n:'Cyber psycho',ref:10,bod:11,mod:3,sp:[10,20,20,10]},
+  {n:'Bystander',ref:4,bod:4,mod:0,sp:[0,0,0,0]}];
+const KEY='fnff-tracker-v1';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const d10=()=>1+Math.floor(Math.random()*10);
+const uid=()=>Math.random().toString(36).slice(2,9);
+
+let S,undo=[],selId=null,hit={loc:'torso',dmg:'3d6',ap:false,edged:false,cover:0,last:null};
+
+function sampleState(){
+  const mk=(name,side,ref,bod,mod,sp,dmg=0)=>({id:uid(),name,side,ref,bod,mod,fast:false,sp:{head:sp[0],torso:sp[1],rarm:sp[2],larm:sp[2],rleg:sp[3],lleg:sp[3]},dmg,status:'ok',stable:false,init:null,roll:null,lost:[]});
+  const c=[mk('Vex','pc',9,7,2,[0,18,18,0]),mk('Patch','pc',6,6,0,[0,14,14,0],3),mk('Jinx','pc',7,5,0,[0,10,10,0]),
+    mk('Booster 1','npc',7,7,1,[0,14,14,0]),mk('Booster 2','npc',7,7,1,[0,14,14,0]),mk('Booster boss','npc',8,8,2,[10,18,18,0])];
+  return {c,round:1,cur:null,acted:[],log:[],saves:[],opt:{reroll:true,party:false,staged:true},sample:true};
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function snap(){undo.push(JSON.stringify(S));if(undo.length>60)undo.shift()}
+function log(t){S.log.unshift({r:S.round,t});if(S.log.length>300)S.log.length=300}
+const byId=id=>S.c.find(c=>c.id===id);
+
+// ---- rules ----
+const btm=b=>b<=2?0:b<=4?1:b<=7?2:b<=9?3:b===10?4:5;
+const lvl=d=>d<=0?-1:Math.min(9,Math.ceil(d/4)-1);
+function effRef(c){const l=lvl(c.dmg);return l>=3?Math.ceil(c.ref/3):l===2?Math.ceil(c.ref/2):l===1?c.ref-2:c.ref}
+const stunTarget=c=>c.bod-Math.max(0,lvl(c.dmg));
+const deathTarget=(c,m)=>c.bod-(m??Math.max(0,lvl(c.dmg)-3));
+const mortal=c=>lvl(c.dmg)>=3;
+function prop(a,b){const hi=Math.max(a,b),lo=Math.min(a,b);if(lo<=0)return hi;const d=hi-lo;return hi+(d<=4?5:d<=8?4:d<=14?3:d<=20?2:d<=26?1:0)}
+function rollLoc(){const r=d10();return {r,k:r===1?'head':r<=4?'torso':r===5?'rarm':r===6?'larm':r<=8?'rleg':'lleg'}}
+function dice(expr){
+  const s=String(expr).replace(/\s/g,'').toLowerCase();if(/^\d+$/.test(s))return {total:+s,text:s};
+  const m=s.match(/^(\d*)d(\d+)([+-]\d+)?$/);if(!m)return null;
+  const n=Math.min(+(m[1]||1),30),f=+m[2],b=+(m[3]||0),rs=[];for(let i=0;i<n;i++)rs.push(1+Math.floor(Math.random()*f));
+  const total=Math.max(0,rs.reduce((a,x)=>a+x,0)+b);return {total,text:`${s} → [${rs.join(', ')}]${b?(b>0?' + ':' − ')+Math.abs(b):''} = ${total}`};
+}
+
+function order(){
+  return S.c.slice().sort((a,b)=>{
+    const ai=a.init??-99,bi=b.init??-99;if(bi!==ai)return bi-ai;
+    const r=effRef(b)-effRef(a);return r||a.name.localeCompare(b.name)});
+}
+const canAct=c=>c.status!=='dead';
+
+// ---- actions ----
+function rollInit(){
+  const party=S.opt.party?d10():null;
+  for(const c of S.c){const r=(c.side==='pc'&&party)?party:d10();c.roll=r;c.init=r+effRef(c)+(+c.mod||0)+(c.fast?3:0)}
+  S.acted=[];S.cur=null;
+  log(`Initiative rolled${party?` (party die ${party})`:''}: `+order().map(c=>`${c.name} ${c.init}`).join(', '));
+  S.sample=false;
+}
+function startTurn(c){
+  S.cur=c.id;selId=c.id;
+  if(c.status==='stunned')addSave(c,'recover');
+  if(mortal(c)&&!c.stable&&c.status!=='dead')addSave(c,'death');
+}
+function next(){
+  snap();
+  if(!S.c.some(c=>c.init!=null))rollInit();
+  const o=order().filter(canAct);
+  if(!o.length){render();return}
+  if(S.cur)S.acted.includes(S.cur)||S.acted.push(S.cur);
+  let nx=o.find(c=>!S.acted.includes(c.id));
+  if(!nx){
+    S.round++;S.acted=[];log(`— Round ${S.round} —`);
+    if(S.opt.reroll)rollInit();
+    nx=order().filter(canAct)[0];
+  }
+  startTurn(nx);log(`${nx.name}'s turn (init ${nx.init}).`);
+  S.sample=false;save();render();
+}
+function addSave(c,kind,why,m){
+  if(S.saves.some(s=>s.cid===c.id&&s.kind===kind&&!m))return;
+  S.saves.push({id:uid(),cid:c.id,kind,why:why||'',m:m??null});
+}
+function setDmg(c,d,why){
+  const before=c.dmg;c.dmg=Math.max(0,Math.min(40,d));
+  if(c.dmg>before){c.stable=false}
+  if(c.dmg>=40&&c.status!=='dead'){c.status='dead';log(`${c.name} takes 40 damage. Dead.`)}
+  if(why)log(why);
+}
+function resolveHit(){
+  const c=byId(selId);if(!c)return;
+  const dr=dice(hit.dmg);if(!dr){hit.last={err:'Damage must be a number or dice like 3d6+1.'};renderSel();return}
+  snap();
+  let steps=[],locRoll=null,k=hit.loc;
+  if(k==='roll'){const r=rollLoc();k=r.k;locRoll=r.r}
+  const L=LOCS.find(l=>l.k===k);
+  steps.push(`${locRoll?`Location roll ${locRoll}: `:''}${L.n}. Damage ${dr.text}.`);
+  let sp=c.sp[k]||0;
+  if(hit.ap||hit.edged){const h=Math.floor(sp/2);steps.push(`${hit.ap?'AP round':'Edged vs soft armor'}: armor SP ${sp} counts as ${h}.`);sp=h}
+  const cov=+hit.cover||0;let stop=sp;
+  if(cov>0){stop=prop(sp,cov);steps.push(`Cover SP ${cov} with armor ${sp} (proportional): stops ${stop}.`)}
+  else steps.push(`Armor stops ${stop}.`);
+  let through=dr.total-stop,final=0,staged=false;
+  if(through<=0){steps.push(`Nothing gets through. No damage, no stun save.`)}
+  else{
+    if(hit.ap){const h=Math.floor(through/2);steps.push(`AP: ${through} through, halved to ${h}.`);through=h}
+    if(k==='head'){steps.push(`Head hit doubles it: ${through} × 2 = ${through*2}.`);through*=2}
+    const b=btm(c.bod);final=Math.max(1,through-b);
+    steps.push(`BTM −${b} (BOD ${c.bod}): ${final} damage${through-b<1?' (minimum 1)':''}.`);
+    if(S.opt.staged&&(c.sp[k]||0)>0){c.sp[k]--;staged=true;steps.push(`Staged penetration: ${L.n} armor drops to SP ${c.sp[k]}.`)}
+  }
+  const name=c.name;
+  if(final>0){
+    setDmg(c,c.dmg+final,`${name} hit in the ${L.n.toLowerCase()} for ${final} (${dr.total} rolled). Now ${c.dmg}/40, ${LV[lvl(c.dmg)]||'unhurt'}.`);
+    if(final>8&&k!=='torso'&&c.status!=='dead'){
+      if(k==='head'){c.status='dead';steps.push(`More than 8 to the head: killed outright.`);log(`${name}: head wound over 8. Dead.`)}
+      else{c.lost.includes(k)||c.lost.push(k);steps.push(`More than 8 to a limb: ${L.n.toLowerCase()} severed or crushed. Death save at Mortal 0 now.`);log(`${name} loses the ${L.n.toLowerCase()}.`);addSave(c,'death','Limb loss',0)}
+    }
+    if(c.status!=='dead')addSave(c,'stun','Took damage');
+  } else log(`${name} hit in the ${L.n.toLowerCase()}, stopped by armor (${dr.total} vs SP ${stop}).`);
+  hit.last={steps,final,name,loc:L.n};
+  S.sample=false;save();render();
+}
+function rollSave(sid,forced){
+  const s=S.saves.find(x=>x.id===sid);if(!s)return;const c=byId(s.cid);
+  snap();S.saves=S.saves.filter(x=>x.id!==sid);if(!c){save();render();return}
+  const t=s.kind==='death'?deathTarget(c,s.m):stunTarget(c);
+  const r=forced?null:d10();const pass=forced?forced==='pass':r<=t;
+  const what=s.kind==='death'?'Death save':s.kind==='stun'?'Stun save':'Stun recovery';
+  log(`${c.name} ${what} ${r!=null?`rolled ${r} vs ${t}`:`(table roll) vs ${t}`}: ${pass?'pass':'FAIL'}.`);
+  if(s.kind==='stun'&&!pass){c.status='stunned';log(`${c.name} is down: stunned / in shock.`)}
+  if(s.kind==='recover'&&pass){c.status='ok';log(`${c.name} shakes it off and is back up.`)}
+  if(s.kind==='recover'&&!pass){log(`${c.name} stays down this turn.`)}
+  if(s.kind==='death'&&!pass){c.status='dead';S.saves=S.saves.filter(x=>x.cid!==c.id);log(`${c.name} dies at the end of the turn.`)}
+  save();render();
+}
+function addCombatants(e){
+  e.preventDefault();snap();
+  const v=id=>$(id).value,n=Math.max(1,Math.min(12,+v('a-n')||1));let base=v('a-name').trim()||'Combatant';
+  for(let i=0;i<n;i++){
+    let name=n>1?`${base} ${i+1}`:base;let j=2;while(S.c.some(c=>c.name===name))name=`${base} ${j++}`;
+    const c={id:uid(),name,side:v('a-side'),ref:+v('a-ref')||1,bod:+v('a-bod')||1,mod:+v('a-mod')||0,fast:false,
+      sp:{head:+v('a-head')||0,torso:+v('a-torso')||0,rarm:+v('a-arms')||0,larm:+v('a-arms')||0,rleg:+v('a-legs')||0,lleg:+v('a-legs')||0},
+      dmg:0,status:'ok',stable:false,init:null,roll:null,lost:[]};
+    if(S.c.some(x=>x.init!=null)){c.roll=d10();c.init=c.roll+c.ref+c.mod;log(`${name} joins the fight, initiative ${c.init}.`)}
+    else log(`${name} joins the fight.`);
+    S.c.push(c);selId=c.id;
+  }
+  $('a-name').value='';$('a-n').value=1;S.sample=false;save();render();
+}
+
+// ---- render ----
+function miniBar(d){let h='';for(let i=0;i<10;i++){const f=Math.max(0,Math.min(4,d-i*4));h+=f>=4?'<i class="f"></i>':f>0?`<i class="h" style="--p:${f*25}%"></i>`:'<i></i>'}return `<div class="mini" aria-hidden="true">${h}</div>`}
+function chips(c){
+  let h='';const l=lvl(c.dmg);
+  if(c.status==='dead')h+='<span class="tag st">Dead</span>';
+  else{if(c.status==='stunned')h+='<span class="tag st">Stunned</span>';
+    if(l>=0)h+=`<span class="tag">${LV[l]}</span>`;if(c.stable&&mortal(c))h+='<span class="tag">Stabilized</span>'}
+  if(c.lost.length)h+=`<span class="tag">No ${c.lost.map(k=>LOCS.find(x=>x.k===k).n.toLowerCase()).join(', ')}</span>`;
+  if(c.fast)h+='<span class="tag">Fast draw</span>';
+  return h;
+}
+function renderOrder(){
+  const o=order(),el=$('order');
+  if(!o.length){el.innerHTML='<li class="empty" style="display:block;cursor:default">No one in the fight yet. Add combatants below.</li>';return}
+  el.innerHTML=o.map(c=>{
+    const cls=[c.id===S.cur?'now':'',c.id===selId?'sel':'',S.acted.includes(c.id)?'done':'',c.status==='dead'?'dead':''].join(' ');
+    return `<li class="${cls}" data-id="${c.id}">
+      <div class="ini"><input aria-label="Initiative for ${esc(c.name)}" data-init="${c.id}" type="number" inputmode="numeric" value="${c.init??''}" placeholder="–"></div>
+      <div><div class="nm">${esc(c.name)} <span class="tag ${c.side}">${c.side.toUpperCase()}</span>${chips(c)}</div>
+        <div class="sub">REF ${effRef(c)}${effRef(c)!==c.ref?` (of ${c.ref})`:''} · BOD ${c.bod} · BTM −${btm(c.bod)} · ${c.dmg}/40${c.roll!=null?` · rolled ${c.roll}`:''}</div>${miniBar(c.dmg)}</div>
+      <div class="acts"><button class="sm" data-hitme="${c.id}" title="Select and resolve a hit">Hit</button></div></li>`}).join('');
+}
+function renderSaves(){
+  $('saves').innerHTML=S.saves.map(s=>{const c=byId(s.cid);if(!c)return'';
+    const t=s.kind==='death'?deathTarget(c,s.m):stunTarget(c);
+    const lbl=s.kind==='death'?`Death save${s.m===0?' at Mortal 0':''}`:s.kind==='stun'?'Stun save':'Stun recovery';
+    const w=s.kind==='recover'?'Down from shock. Pass to act this turn.':s.kind==='death'?(s.why||'Mortally wounded. Fail = dies at end of turn.'):'Every time damage is taken. Fail = out of the fight.';
+    return `<div class="save"><div><div class="t">${esc(c.name)}: ${lbl} · roll <span>${t<=0?'impossible':`${t} or less`}</span></div><div class="w">${esc(w)}</div></div>
+      <div class="row"><button class="hot" data-sv="${s.id}">Roll 1D10</button><button class="sm" data-pass="${s.id}">Pass</button><button class="sm" data-fail="${s.id}">Fail</button></div></div>`}).join('');
+}
+function renderSel(){
+  const c=byId(selId),el=$('sel');
+  if(!c){el.innerHTML='<h2>Resolve a hit</h2><div class="panel"><p class="note">Pick someone in the turn order to resolve hits and mark wounds.</p></div>';return}
+  const l=lvl(c.dmg);
+  const locBtns=LOCS.map(L=>`<button type="button" class="loc ${hit.loc===L.k?'on':''}" data-loc="${L.k}"><b>${L.n}</b>${L.r} · SP ${c.sp[L.k]||0}</button>`).join('');
+  const track=LV.map((n,i)=>`<div class="lvl ${i===l?'cur':''}"><b>${n}</b>Stun −${i}<div class="boxes">${[1,2,3,4].map(j=>{const v=i*4+j;return `<button type="button" aria-label="Set damage to ${v}" class="${v<=c.dmg?'f':''}" data-box="${v}"></button>`}).join('')}</div></div>`).join('');
+  const eff=c.status==='dead'?'<b>Dead.</b> Out of the fight for good, unless someone has Trauma Team on speed dial.':
+    l<0?'<b>Unhurt.</b>':l===0?'<b>Light.</b> No penalty. It just hurts.':l===1?'<b>Serious.</b> −2 REF on all actions.':l===2?'<b>Critical.</b> REF, INT and COOL halved (round up).':
+    `<b>${LV[l]}.</b> REF, INT and COOL at one third (round up). ${c.stable?'Stabilized: no more Death saves.':`Death save each turn: roll ${deathTarget(c)} or less.`}`;
+  const r=hit.last;
+  const res=r?(r.err?`<div class="result">${esc(r.err)}</div>`:`<div class="result"><div class="tot">${esc(r.name)}: <span>${r.final}</span> damage${r.final?` to the ${esc(r.loc.toLowerCase())}`:''}</div><ol>${r.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>`):'';
+  el.innerHTML=`<h2>${esc(c.name)} <em>${c.side.toUpperCase()} · stun save ${stunTarget(c)} or less</em></h2>
+  <div class="panel">
+    <h3 style="margin-top:4px">Resolve a hit</h3>
+    <div class="locs">${locBtns}</div>
+    <div class="row" style="margin-top:6px"><button type="button" class="sm ${hit.loc==='roll'?'loc on':''}" data-loc="roll" style="${hit.loc==='roll'?'background:var(--ink);color:var(--paper)':''}">Roll location 1D10</button></div>
+    <div class="grid" style="margin-top:8px">
+      <div style="grid-column:span 2"><label for="h-dmg">Damage (number or dice)</label><input id="h-dmg" value="${esc(hit.dmg)}" autocomplete="off" placeholder="3d6 or 11"></div>
+      <div><label for="h-cov">Cover SP</label><input id="h-cov" type="number" min="0" inputmode="numeric" value="${hit.cover||0}"></div>
+    </div>
+    <div class="row" style="margin-top:4px">${['1d6','2d6','3d6','4d6','5d6','6d6+2'].map(d=>`<button type="button" class="sm" data-dq="${d}">${d.toUpperCase()}</button>`).join('')}</div>
+    <div class="row"><label class="ck"><input type="checkbox" id="h-ap" ${hit.ap?'checked':''}> AP round</label><label class="ck"><input type="checkbox" id="h-edged" ${hit.edged?'checked':''}> Edged vs soft armor</label></div>
+    <div class="row" style="margin-top:4px"><button class="hot" id="b-hit" type="button">Apply hit</button></div>
+    ${res}
+    <h3>Wound track · ${c.dmg}/40</h3>
+    <div class="track">${track}</div>
+    <div class="row" style="margin-top:8px"><button type="button" class="sm" data-dd="-1">− 1</button><button type="button" class="sm" data-dd="1">+ 1</button><button type="button" class="sm" id="b-stun">Stun save</button><button type="button" class="sm" id="b-stab">${c.stable?'Unstabilize':'Stabilize'}</button><button type="button" class="sm" id="b-status">${c.status==='ok'?'Mark stunned':c.status==='stunned'?'Mark up':'Bring back'}</button><button type="button" class="sm" id="b-kill">Mark dead</button></div>
+    <div class="eff">${eff}</div>
+    <h3>Stats and armor</h3>
+    <div class="grid">
+      <div style="grid-column:span 2"><label for="e-name">Name</label><input id="e-name" value="${esc(c.name)}"></div>
+      <div><label for="e-side">Side</label><select id="e-side"><option value="npc" ${c.side==='npc'?'selected':''}>NPC</option><option value="pc" ${c.side==='pc'?'selected':''}>PC</option></select></div>
+      <div><label for="e-ref">REF</label><input id="e-ref" type="number" inputmode="numeric" value="${c.ref}"></div>
+      <div><label for="e-bod">BOD</label><input id="e-bod" type="number" inputmode="numeric" value="${c.bod}"></div>
+      <div><label for="e-mod">Init bonus</label><input id="e-mod" type="number" inputmode="numeric" value="${c.mod}"></div>
+      ${LOCS.map(L=>`<div><label for="e-${L.k}">${L.n} SP</label><input id="e-${L.k}" data-sp="${L.k}" type="number" min="0" inputmode="numeric" value="${c.sp[L.k]||0}"></div>`).join('')}
+    </div>
+    <div class="row" style="margin-top:8px"><label class="ck"><input type="checkbox" id="e-fast" ${c.fast?'checked':''}> Fast draw this round (+3 init, −3 to hit)</label></div>
+    <div class="row" style="margin-top:6px"><button type="button" class="sm" id="b-dup">Duplicate</button><button type="button" class="sm" id="b-reroll1">Re-roll initiative</button><button type="button" class="sm" id="b-del">Remove from fight</button></div>
+  </div>`;
+}
+function render(){
+  $('rnd').textContent=S.round;
+  const cur=byId(S.cur);$('who').textContent=cur?`${cur.name} is up`:S.c.some(c=>c.init!=null)?'Press Next turn to begin':'Roll initiative to start';
+  $('b-undo').disabled=!undo.length;
+  $('o-reroll').checked=S.opt.reroll;$('o-party').checked=S.opt.party;$('o-staged').checked=S.opt.staged;
+  $('sample-note').style.display=S.sample?'':'none';
+  renderOrder();renderSaves();renderSel();
+  $('log').innerHTML=S.log.length?S.log.map(e=>`<li><span>R${e.r}</span> ${esc(e.t)}</li>`).join(''):'<li>Nothing yet.</li>';
+}
+
+// ---- events ----
+try{if(window.top!==window.self)$('wiki-link').hidden=true}catch(e){$('wiki-link').hidden=true}
+$('b-next').onclick=next;
+$('b-roll').onclick=()=>{snap();rollInit();save();render()};
+$('b-undo').onclick=doUndo;
+function doUndo(){if(!undo.length)return;S=JSON.parse(undo.pop());if(!byId(selId))selId=null;hit.last=null;save();render()}
+$('b-endnpc').onclick=()=>{snap();const n=S.c.filter(c=>c.side==='npc').length;S.c=S.c.filter(c=>c.side==='pc');S.saves=S.saves.filter(s=>byId(s.cid));S.c.forEach(c=>{c.init=null;c.roll=null;c.fast=false;if(c.status==='stunned')c.status='ok'});S.round=1;S.cur=null;S.acted=[];log(`Fight over. ${n} NPC${n===1?'':'s'} removed; PC wounds kept.`);S.sample=false;save();render()};
+$('b-clear').onclick=()=>{snap();S.c=[];S.saves=[];S.round=1;S.cur=null;S.acted=[];S.log=[];S.sample=false;selId=null;hit.last=null;save();render()};
+$('b-heal').onclick=()=>{snap();S.c.forEach(c=>{c.init=null;c.roll=null});S.round=1;S.cur=null;S.acted=[];log('Initiative cleared, back to round 1.');save();render()};
+for(const [id,k] of [['o-reroll','reroll'],['o-party','party'],['o-staged','staged']])$(id).onchange=e=>{S.opt[k]=e.target.checked;save()};
+$('add').onsubmit=addCombatants;
+$('presets').innerHTML=PRESETS.map((p,i)=>`<button type="button" class="sm" data-pre="${i}">${p.n}</button>`).join('');
+$('presets').onclick=e=>{const b=e.target.closest('[data-pre]');if(!b)return;const p=PRESETS[b.dataset.pre];
+  $('a-name').value=p.n;$('a-side').value='npc';$('a-ref').value=p.ref;$('a-bod').value=p.bod;$('a-mod').value=p.mod;
+  ['a-head','a-torso','a-arms','a-legs'].forEach((id,i)=>$(id).value=p.sp[i])};
+$('b-copy').onclick=async e=>{const t=S.log.slice().reverse().map(x=>`R${x.r} ${x.t}`).join('\n');try{await navigator.clipboard.writeText(t);e.target.textContent='Copied'}catch(_){e.target.textContent='Copy blocked'}setTimeout(()=>e.target.textContent='Copy log',1500)};
+
+$('order').addEventListener('click',e=>{
+  if(e.target.closest('input'))return;
+  const li=e.target.closest('li[data-id]');if(!li)return;
+  if(selId!==li.dataset.id){selId=li.dataset.id;hit.last=null}
+  render();if(e.target.closest('[data-hitme]'))$('h-dmg')?.focus();
+});
+$('order').addEventListener('change',e=>{const id=e.target.dataset.init;if(!id)return;snap();const c=byId(id);const v=e.target.value.trim();c.init=v===''?null:+v;c.roll=null;log(`${c.name} initiative set to ${v||'none'}.`);save();render()});
+$('saves').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.sv)rollSave(b.dataset.sv);else if(b.dataset.pass)rollSave(b.dataset.pass,'pass');else if(b.dataset.fail)rollSave(b.dataset.fail,'fail')});
+
+const sel=$('sel');
+sel.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const c=byId(selId);if(!c)return;
+  if(b.dataset.loc){hit.loc=b.dataset.loc;renderSel();return}
+  if(b.dataset.dq){hit.dmg=b.dataset.dq;renderSel();return}
+  if(b.id==='b-hit'){resolveHit();return}
+  if(b.dataset.box){snap();const v=+b.dataset.box;const nd=v===c.dmg?v-1:v;setDmg(c,nd,`${c.name} wound track set to ${nd}/40.`);save();render();return}
+  if(b.dataset.dd){snap();setDmg(c,c.dmg+ +b.dataset.dd,`${c.name} damage ${+b.dataset.dd>0?'+1':'−1'}: ${Math.max(0,Math.min(40,c.dmg+ +b.dataset.dd))}/40.`);save();render();return}
+  snap();
+  if(b.id==='b-stun')addSave(c,'stun','Called by the referee');
+  else if(b.id==='b-stab'){c.stable=!c.stable;if(c.stable)S.saves=S.saves.filter(s=>!(s.cid===c.id&&s.kind==='death'));log(`${c.name} ${c.stable?'stabilized':'no longer stabilized'}.`)}
+  else if(b.id==='b-status'){c.status=c.status==='ok'?'stunned':'ok';log(`${c.name} marked ${c.status==='ok'?'up':'stunned'}.`)}
+  else if(b.id==='b-kill'){c.status='dead';S.saves=S.saves.filter(s=>s.cid!==c.id);log(`${c.name} marked dead.`)}
+  else if(b.id==='b-dup'){const d=JSON.parse(JSON.stringify(c));d.id=uid();const base=c.name.replace(/\s*\d+$/,'');let j=2;while(S.c.some(x=>x.name===`${base} ${j}`))j++;d.name=`${base} ${j}`;d.dmg=0;d.status='ok';d.stable=false;d.lost=[];if(d.init!=null){d.roll=d10();d.init=d.roll+d.ref+(+d.mod||0)}S.c.push(d);selId=d.id;log(`${d.name} added.`)}
+  else if(b.id==='b-reroll1'){c.roll=d10();c.init=c.roll+effRef(c)+(+c.mod||0)+(c.fast?3:0);log(`${c.name} re-rolls initiative: ${c.init}.`)}
+  else if(b.id==='b-del'){S.c=S.c.filter(x=>x.id!==c.id);S.saves=S.saves.filter(s=>s.cid!==c.id);if(S.cur===c.id)S.cur=null;log(`${c.name} removed.`);selId=null}
+  else{undo.pop();return}
+  S.sample=false;save();render();
+});
+sel.addEventListener('input',e=>{const t=e.target;if(t.id==='h-dmg')hit.dmg=t.value;if(t.id==='h-cov')hit.cover=+t.value||0});
+sel.addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.target.id==='h-dmg'||e.target.id==='h-cov')){e.preventDefault();resolveHit()}});
+sel.addEventListener('change',e=>{
+  const t=e.target,c=byId(selId);if(!c)return;
+  if(t.id==='h-ap'){hit.ap=t.checked;return}if(t.id==='h-edged'){hit.edged=t.checked;return}
+  if(t.id==='h-dmg'||t.id==='h-cov')return;
+  snap();
+  if(t.id==='e-name')c.name=t.value.trim()||c.name;
+  else if(t.id==='e-side')c.side=t.value;
+  else if(t.id==='e-ref')c.ref=+t.value||1;
+  else if(t.id==='e-bod')c.bod=+t.value||1;
+  else if(t.id==='e-mod')c.mod=+t.value||0;
+  else if(t.dataset.sp)c.sp[t.dataset.sp]=Math.max(0,+t.value||0);
+  else if(t.id==='e-fast'){c.fast=t.checked;if(c.init!=null&&c.roll!=null)c.init=c.roll+effRef(c)+(+c.mod||0)+(c.fast?3:0)}
+  else{undo.pop();return}
+  save();renderOrder();renderSaves();$('who').textContent=byId(S.cur)?`${byId(S.cur).name} is up`:$('who').textContent;
+  if(t.dataset.sp||t.id==='e-bod'){const keep=t.id;renderSel();$(keep)?.focus()}
+});
+addEventListener('keydown',e=>{
+  if(e.target.closest('input,select,textarea'))return;
+  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){e.preventDefault();doUndo()}
+  else if(!e.ctrlKey&&!e.metaKey&&!e.altKey&&e.key.toLowerCase()==='n'){e.preventDefault();next()}
+});
+
+function start(d){
+  let s=d&&d.S;
+  if(!s){try{s=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}}
+  S=s&&Array.isArray(s.c)?s:sampleState();
+  S.opt=Object.assign({reroll:true,party:false,staged:true},S.opt||{});S.saves=S.saves||[];S.acted=S.acted||[];S.log=S.log||[];
+  S.c.forEach(c=>{c.lost=c.lost||[];c.sp=c.sp||{}});
+  if(S.sample&&!S.c.some(c=>c.init!=null)){rollInit();S.sample=true;const f=order()[0];startTurn(f);
+  }
+  if(d&&d.sel)selId=d.sel;else if(!selId)selId=S.cur||S.c[0]?.id||null;
+  render();
+  window.claude?.hot?.snapshot?.(()=>({S,sel:selId}));
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

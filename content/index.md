@@ -14,3 +14,4 @@ This wiki grows as you play. Everything here is something your characters know.
 - [[Net 54 Bulletins]]
 - [[Session Recaps]]
 - [[Gear Catalog/index|Gear Catalog]]: weapons, armor, cyberware and gear
+- [[Firefight Tracker]]: initiative and wounds for combat
