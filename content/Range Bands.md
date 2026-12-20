@@ -39,8 +39,8 @@ One move action covers MA × 3 m.
 | Shift | On foot |
 |---|---|
 | Close ↔ Engaged | One move action |
-| Close ↔ Medium | One move action at MA 5+, running die 2 otherwise |
-| Medium ↔ Far | One move action at MA 5+, running die 2 otherwise |
+| Close ↔ Medium | One move action at MA 4+, running die 2 otherwise |
+| Medium ↔ Far | One move action at MA 4+, running die 2 otherwise |
 | Far ↔ Long | Running die: 3 at MA 9+, 4 at MA 7-8, 5 at MA 6, 6 at MA 5 or less |
 | Long ↔ Extreme | You're leaving the fight |
 
