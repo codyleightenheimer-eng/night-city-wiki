@@ -39,10 +39,16 @@ One move action covers MA × 3 m.
 | Shift | On foot |
 |---|---|
 | Close ↔ Engaged | One move action |
-| Close ↔ Medium | One move action at MA 4+, two turns otherwise |
-| Medium ↔ Far | One move action at MA 5+, two turns otherwise |
-| Far ↔ Long | 3 turns at MA 9+, 4 at MA 7-8, 5 at MA 6, 6 at MA 5, 7 at MA 4 or less |
+| Close ↔ Medium | One move action at MA 5+, running die 2 otherwise |
+| Medium ↔ Far | One move action at MA 5+, running die 2 otherwise |
+| Far ↔ Long | Running die: 3 at MA 9+, 4 at MA 7-8, 5 at MA 6, 6 at MA 5 or less |
 | Long ↔ Extreme | You're leaving the fight |
+
+**Running die:** set a d6 on your mini to the number above and turn it down one each turn you run. When it would go below 1, you arrive.
+
+## On the mat
+
+The crew sits at the left edge, and each mini's zone is its range from the crew. Between any two minis, use the farther mini's zone. Minis in the same zone are Close, and bases touching are Engaged. Medium next to Far counts as Medium.
 
 ## Cover
 
