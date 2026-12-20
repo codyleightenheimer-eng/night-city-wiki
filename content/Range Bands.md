@@ -47,3 +47,11 @@ One move action covers MA × 3 m.
 ## Cover
 
 The GM tags cover to a band when setting the scene. Ducking behind cover in your own band is part of any move action. Cover anywhere else means moving there first.
+
+## Blasts and spread
+
+- **Blast radius up to 6 m** (grenades, RPGs, mines, Molotovs, flamethrowers): hits the target and anyone Engaged or bunched up with them.
+- **7-12 m**: everyone at Close to the blast point. **13-25 m**: out to Medium. Big TNT, plastique or C-6 charges get there.
+- **Claymore**: sprays one way, out to Long.
+- **Missed throw**: roll 1D10. On 1-5 the blast still catches the target. On 6-10 it lands off and hits only whoever the GM puts nearest it.
+- **Shotguns** spread by the number you needed: Engaged or Close 1 m (4D6), Medium 2 m (3D6), Far 3 m (2D6).
