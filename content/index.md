@@ -15,3 +15,4 @@ This wiki grows as you play. Everything here is something your characters know.
 - [[Session Recaps]]
 - [[Gear Catalog/index|Gear Catalog]]: weapons, armor, cyberware and gear
 - [[Firefight Tracker]]: initiative and wounds for combat
+- [[Range Bands]]: our house rule for range and movement in gunfights

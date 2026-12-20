@@ -1,0 +1,49 @@
+---
+title: Range Bands
+publish: true
+---
+
+House rule for this campaign: gunfights use range bands instead of metres. The GM tells you which band a target is in, and you never measure.
+
+## The bands
+
+| Band | Distance | Feels like |
+|---|---|---|
+| Engaged | 0-1 m | Touching, grappling, knife range |
+| Close | 2-12 m | Same room, same bar, across the alley |
+| Medium | 13-25 m | Across the street, a warehouse floor |
+| Far | 26-50 m | Across the parking lot, the far end of the block |
+| Long | 51-200 m | Down the block, rooftop to street |
+| Extreme | 201-800 m | Sniper country |
+
+## To hit
+
+Roll **REF + weapon skill + WA + 1D10 + modifiers** and match or beat the number for your weapon's reach and the target's band. A dash means out of range.
+
+| Reach (listed range) | Engaged | Close | Medium | Far | Long | Extreme |
+|---|---|---|---|---|---|---|
+| Holdout (up to 30 m) | 10 | 20 | 25 | 30 | – | – |
+| Short (31-90 m): pistols, shotguns | 10 | 15 | 20 | 25 | – | – |
+| Mid (91-250 m): SMGs, bows | 10 | 15 | 15 | 20 | 25 | – |
+| Long (251-700 m): rifles | 10 | 15 | 15 | 15 | 20 | 25 |
+| Heavy (over 700 m) | 10 | 15 | 15 | 15 | 15 | 20 |
+
+- Melee only works at Engaged. Thrown knives and stars use the Holdout row. Grenades reach 10 m × BODY, so pick the row by that distance.
+- All the usual modifiers still apply: aiming, ambush, moving target, called shots and so on.
+- Rules that name a range, like three-round burst, use the one your number matches: 15 is Close, 20 Medium, 25 Long, 30 Extreme.
+
+## Moving
+
+One move action covers MA × 3 m.
+
+| Shift | On foot |
+|---|---|
+| Close ↔ Engaged | One move action |
+| Close ↔ Medium | One move action at MA 4+, two turns otherwise |
+| Medium ↔ Far | One move action at MA 5+, two turns otherwise |
+| Far ↔ Long | 3 turns at MA 9+, 4 at MA 7-8, 5 at MA 6, 6 at MA 5, 7 at MA 4 or less |
+| Long ↔ Extreme | You're leaving the fight |
+
+## Cover
+
+The GM tags cover to a band when setting the scene. Ducking behind cover in your own band is part of any move action. Cover anywhere else means moving there first.

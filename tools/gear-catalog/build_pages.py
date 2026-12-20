@@ -41,7 +41,7 @@ legend = '''Weapon code key:
 - **Conc**: P fits a pocket, J a jacket, L a long coat, N can't be hidden
 - **Avail**: E excellent (anywhere), C common, P poor (specialty dealers), R rare (stolen, black market)
 - **Rel**: VR very reliable, ST standard, UR unreliable (jams or fumbles more often)
-- **Range**: the listed figure is long range in metres; close is a quarter of it, medium half, extreme double
+- **Range**: the listed figure sets the weapon's reach on the [[Range Bands]] table: up to 30 m Holdout, 31-90 m Short (most pistols and shotguns), 91-250 m Mid (SMGs), 251-700 m Long (rifles), over 700 m Heavy
 '''
 body = '\n\n'.join(f'## {c}\n\n' + table(wcols, rs) for c, rs in group(w).items())
 page('Weapons', 'Weapons', f'{len(w)} weapons, from knives to rocket launchers. Use the search bar (or Ctrl+F) to find one by name.\n\n' + legend, body + FOOT)
