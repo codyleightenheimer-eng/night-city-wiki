@@ -61,3 +61,10 @@ The GM tags cover to a band when setting the scene. Ducking behind cover in your
 - **Claymore**: sprays one way, out to Long.
 - **Missed throw**: roll 1D10. On 1-5 the blast still catches the target. On 6-10 it lands off and hits only whoever the GM puts nearest it.
 - **Shotguns** spread by the number you needed: Engaged or Close 1 m (4D6), Medium 2 m (3D6), Far 3 m (2D6).
+
+## Gear rulings
+
+- **Boosted MA** (cyberlegs, Overdrive hearts, drugs): use the boosted MA for the running die.
+- **Teleoptics** work as a telescopic sight: +1 when you need 20, +2 when you need 30.
+- **Boosted BODY** (muscle and bone lace, grafted muscle) sets grenade throw range.
+- **Leaps** (RUN ÷ 4, Leg Boosters, Thickened Myomar) stay in metres. They're for jumping gaps, not moving between bands.

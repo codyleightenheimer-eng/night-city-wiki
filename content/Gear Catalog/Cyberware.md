@@ -92,8 +92,8 @@ tags:
 | AudioVox | M | 700eb | 2D6 | Core | Vocal effects; +2 Performance |
 | Rebreathers | - | 700eb | 1D6+1 | Chromebook 1 | Hold breath 15 minutes; filters some gases |
 | Decentralized Heart | - | 1300eb | 1D6+4 | Chromebook 1 | +2 Death Saves from torso wounds |
-| Pacesetter Sport Heart | - | 900eb | 1D6 | Chromebook 1 | Overdrive: +1 MA and BOD for 4 minutes (risky) |
-| Pacesetter 2000 Overdrive Heart | - | 985eb | 1D6 | Chromebook 1 | Overdrive: +2 MA and BOD for 2 minutes (risky) |
+| Pacesetter Sport Heart | - | 900eb | 1D6 | Chromebook 1 | Overdrive: +1 MA and BOD for 4 minutes (risky); boosted MA sets the running die |
+| Pacesetter 2000 Overdrive Heart | - | 985eb | 1D6 | Chromebook 1 | Overdrive: +2 MA and BOD for 2 minutes (risky); boosted MA sets the running die |
 | T-MAXX Cyberliver | - | 450eb | 1D6 | Chromebook 1 | +4 vs drugs and poisons; filters alcohol |
 | E-Monitor | - | 185eb | 1 | Chromebook 1 | Air and pressure monitor for space |
 | Gyro-Stabilizer | - | 1000eb | 1D6 | Chromebook 1 | Perfect balance; +1 balance Athletics, helps in zero-G |
@@ -109,8 +109,8 @@ tags:
 
 | Item | Surgery | Cost | HL | Source | What it does |
 |---|---|---|---|---|---|
-| Grafted Muscle | MA | 1000eb per point | 2D6 | Core | Up to +2 Body Type |
-| Muscle and Bone Lace | N | 1,500eb | 1D6/2 | Core | +2 Body Type |
+| Grafted Muscle | MA | 1000eb per point | 2D6 | Core | Up to +2 Body Type (raised BODY also sets grenade throw range) |
+| Muscle and Bone Lace | N | 1,500eb | 1D6/2 | Core | +2 Body Type (raised BODY also sets grenade throw range) |
 | Skin Weave | N | 2,000eb | 2D6 | Core | Whole body SP 12 |
 | Enhanced Antibodies | N | 3,000eb | 1D6/2 | Core | +1 healing per day |
 | Toxin Binders | N | 3,000eb | 1D6/2 | Core | +4 to Poison and Drug saves |
@@ -124,7 +124,7 @@ tags:
 | Advanced Muscle and Bone Lace | N | 1000/1500/3000eb | 1-2 / 1D6/2 / 1D6+1 | Chromebook 4 | +1, +2 or +3 Body Type |
 | Replitech TuffBone (Alpha) | M | 1300eb | 1D6/2 | Chromebook 4 | +1 Body Type for lifting and damage |
 | Replitech TuffBone (Beta) | M | 2800eb | 1D6 | Chromebook 4 | +2 Body Type for lifting and damage; -1 ATTR |
-| Bodyweight Metaheme Hemological Replacement | M | 1300eb | 1D6/2 | Chromebook 4 | +1 MA, +1 Endurance, hold breath 4 more minutes |
+| Bodyweight Metaheme Hemological Replacement | M | 1300eb | 1D6/2 | Chromebook 4 | +1 MA, +1 Endurance, hold breath 4 more minutes; boosted MA sets the running die |
 | Biotechnica NeoAppendix | MA | 500eb | 1D6/2 | Chromebook 4 | Digest cellulose; +2 Wilderness Survival for food |
 | Utopian NanoAuditory Rebuild | N | 1500eb | 1D6/2 | Chromebook 4 | Enhanced hearing range and level damper without cyberaudio |
 | Biotechnica "Sunblocker" Sunscreen | M | 250eb | 1 | Chromebook 4 | No sunburn |
@@ -170,7 +170,7 @@ tags:
 | Image Enhancement | N | 300eb | 1 | Core | +2 Awareness on visual searches |
 | Targeting Scope | N | 400eb | 2 | Core | +1 to all smartgun attacks |
 | Times Square Marquee | N | 300eb | 1 | Core | Text display in your vision |
-| Teleoptics | N | 150eb | 0.5 | Core | 20x telescope |
+| Teleoptics | N | 150eb | 0.5 | Core | 20x telescope; counts as a telescopic sight (+1 when you need 20, +2 when you need 30) |
 | Micro-optics | N | 150eb | 0.5 | Core | Microscope |
 | Anti-Dazzle | N | 200eb | 0.5 | Core | Immune to flash and laser blinding |
 | Low Lite | N | 200eb | 0.5 | Core | See in near-total darkness |
@@ -235,7 +235,7 @@ tags:
 | Cyberleg | CR | 2,000eb | 2D6 | Core | Replacement leg, 3 options |
 | Quick Change Mount | N | 200eb | 2 | Core | Swap cyberware in one turn |
 | Hydraulic Rams | N | 200eb | 3 | Core | Limb SDP 30, triple damage |
-| Thickened Myomar | N | 250eb | 2 | Core | Limb SDP 25, double damage, +50% leaps |
+| Thickened Myomar | N | 250eb | 2 | Core | Limb SDP 25, double damage, +50% leaps (leaps stay in metres) |
 | Reinforced Joints | N | 200eb | 1 | Core | +5 limb SDP |
 | Artificial Shoulder Mount | CR | 1,500eb | 2D6 | Core | Mount a second pair of arms |
 | Microwave/EMP Shielding | N | 300eb | 1 | Core | Limb ignores microwave effects |
@@ -245,12 +245,12 @@ tags:
 | Limb Armor | N | 200eb | 1D6 | Core | Limb SP 20 |
 | Independent Cyberhand | - | 750eb | 1D6 | Chromebook 1 | Hand-only replacement; 1D10 crush, 4 finger options |
 | SyCust FleshWeave | - | 20% of cyberlimb cost + 200eb | 0 | Chromebook 3 | Living skin woven over a cyberlimb; repairs cost 50% more |
-| Leg Boosters | N | 500eb | 1D6 | Chromebook 3 | +3m leaps, softens falls (pair of cyberlegs, 2 slots) |
+| Leg Boosters | N | 500eb | 1D6 | Chromebook 3 | +3m leaps, softens falls (pair of cyberlegs, 2 slots); leaps stay in metres |
 | SuperSized Arms | - | 4000-5000eb | - | Chromebook 3 | Huge monster arms: 2D10 crush, 3D6 punch, SP 20, -2 REF actions |
 | Wyzard "Romanova" Cyberlegs | CR | 5000eb per pair | - | Chromebook 3 | Fashion legs with built-in heels; +1 Wardrobe & Style |
 | Dynalar Extra Twist Joint Addition | - | +30% of limb cost (+10% per extra joint) | - | Chromebook 4 | Extra joints: +2 to athletic REF/MA rolls, +2 Grapple and Escape |
-| NovelTech Corvette Cyberlegs (basic) | CR | 4500eb | 3 | Chromebook 4 | +3 MA, +1 on maneuvers; kicks +4 |
-| NovelTech Corvette Cyberlegs (advanced) | CR | 5000eb (500eb upgrade) | 3D6+4 | Chromebook 4 | +8 MA, +2 on maneuvers |
+| NovelTech Corvette Cyberlegs (basic) | CR | 4500eb | 3 | Chromebook 4 | +3 MA, +1 on maneuvers; kicks +4; boosted MA sets the running die |
+| NovelTech Corvette Cyberlegs (advanced) | CR | 5000eb (500eb upgrade) | 3D6+4 | Chromebook 4 | +8 MA, +2 on maneuvers; boosted MA sets the running die |
 | SyCust Extending Leg Units | N | +400eb to leg cost | +4 | Chromebook 4 | Telescoping legs, up to 3 ft taller (2 slots per leg) |
 | SyCust Double-Jointed Option | N | 1000eb | 1D6/2 per set | Chromebook 4 | +1 grapple/hold/choke, +1 escape per limb set |
 | SyCust Locking Joints | N | 100eb | 0.5 | Chromebook 4 | Lock a joint so it can't move or bend |

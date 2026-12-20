@@ -38,8 +38,8 @@ Implants	Radiation Detector	M	200eb	2	10m range (80%)	Core
 Implants	Chemical Analyser	M	200eb	2	5m range (70%)	Core
 Implants	Voice Synthesizer	M	600eb	1D6	Mimics recorded sounds (60%), up to 10	Core
 Implants	AudioVox	M	700eb	2D6	Vocal effects; +2 Performance	Core
-Bioware	Grafted Muscle	MA	1000eb per point	2D6	Up to +2 Body Type	Core
-Bioware	Muscle and Bone Lace	N	1,500eb	1D6/2	+2 Body Type	Core
+Bioware	Grafted Muscle	MA	1000eb per point	2D6	Up to +2 Body Type (raised BODY also sets grenade throw range)	Core
+Bioware	Muscle and Bone Lace	N	1,500eb	1D6/2	+2 Body Type (raised BODY also sets grenade throw range)	Core
 Bioware	Skin Weave	N	2,000eb	2D6	Whole body SP 12	Core
 Bioware	Enhanced Antibodies	N	3,000eb	1D6/2	+1 healing per day	Core
 Bioware	Toxin Binders	N	3,000eb	1D6/2	+4 to Poison and Drug saves	Core
@@ -56,7 +56,7 @@ Cyberoptics	Color Shift	N	300eb	0.5	Iris colors and fashion effects	Core
 Cyberoptics	Image Enhancement	N	300eb	1	+2 Awareness on visual searches	Core
 Cyberoptics	Targeting Scope	N	400eb	2	+1 to all smartgun attacks	Core
 Cyberoptics	Times Square Marquee	N	300eb	1	Text display in your vision	Core
-Cyberoptics	Teleoptics	N	150eb	0.5	20x telescope	Core
+Cyberoptics	Teleoptics	N	150eb	0.5	20x telescope; counts as a telescopic sight (+1 when you need 20, +2 when you need 30)	Core
 Cyberoptics	Micro-optics	N	150eb	0.5	Microscope	Core
 Cyberoptics	Anti-Dazzle	N	200eb	0.5	Immune to flash and laser blinding	Core
 Cyberoptics	Low Lite	N	200eb	0.5	See in near-total darkness	Core
@@ -87,7 +87,7 @@ Cyberlimbs	Cyberarm	CR	3,000eb	2D6	Replacement arm, 4 options	Core
 Cyberlimbs	Cyberleg	CR	2,000eb	2D6	Replacement leg, 3 options	Core
 Cyberlimbs	Quick Change Mount	N	200eb	2	Swap cyberware in one turn	Core
 Cyberlimbs	Hydraulic Rams	N	200eb	3	Limb SDP 30, triple damage	Core
-Cyberlimbs	Thickened Myomar	N	250eb	2	Limb SDP 25, double damage, +50% leaps	Core
+Cyberlimbs	Thickened Myomar	N	250eb	2	Limb SDP 25, double damage, +50% leaps (leaps stay in metres)	Core
 Cyberlimbs	Reinforced Joints	N	200eb	1	+5 limb SDP	Core
 Cyberlimbs	Artificial Shoulder Mount	CR	1,500eb	2D6	Mount a second pair of arms	Core
 Cyberlimbs	Microwave/EMP Shielding	N	300eb	1	Limb ignores microwave effects	Core

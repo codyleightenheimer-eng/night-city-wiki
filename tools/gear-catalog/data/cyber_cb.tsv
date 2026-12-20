@@ -24,8 +24,8 @@ Cyberhands & feet	Cutting Torch	-	100eb	1D6/2+1	Hand torch, 1D6+2, cuts up to SP
 Cyberhands & feet	Derringer	-	220eb	1D6	2-shot 5mm pistol in the hand	Chromebook 1
 Implants	Rebreathers	-	700eb	1D6+1	Hold breath 15 minutes; filters some gases	Chromebook 1
 Implants	Decentralized Heart	-	1300eb	1D6+4	+2 Death Saves from torso wounds	Chromebook 1
-Implants	Pacesetter Sport Heart	-	900eb	1D6	Overdrive: +1 MA and BOD for 4 minutes (risky)	Chromebook 1
-Implants	Pacesetter 2000 Overdrive Heart	-	985eb	1D6	Overdrive: +2 MA and BOD for 2 minutes (risky)	Chromebook 1
+Implants	Pacesetter Sport Heart	-	900eb	1D6	Overdrive: +1 MA and BOD for 4 minutes (risky); boosted MA sets the running die	Chromebook 1
+Implants	Pacesetter 2000 Overdrive Heart	-	985eb	1D6	Overdrive: +2 MA and BOD for 2 minutes (risky); boosted MA sets the running die	Chromebook 1
 Implants	T-MAXX Cyberliver	-	450eb	1D6	+4 vs drugs and poisons; filters alcohol	Chromebook 1
 Cyberoptics	TimesSquare Plus	-	500eb	2	Face recognition and database lookup (3 options)	Chromebook 1
 Implants	E-Monitor	-	185eb	1	Air and pressure monitor for space	Chromebook 1
@@ -77,7 +77,7 @@ Cyberhands & feet	DIGITS Laser Pointer finger	-	150eb	0.5	20m laser dot; works a
 Cyberoptics	Cyclops International "Bug Eye"	MA	750eb each	3D6	Oversized insect eye; holds 6 options; may cost ATTR	Chromebook 3
 Implants	Raven Microcyb Supercompact Braindance Recorder	CR	15,000eb	2D6	Records 2 hours of braindance in your head	Chromebook 3
 Cyberhands & feet	Smartgun 2 SmartPlate Weapons Link	N	300eb	1	Smartgun link through the palm, no cables	Chromebook 3
-Cyberlimbs	Leg Boosters	N	500eb	1D6	+3m leaps, softens falls (pair of cyberlegs, 2 slots)	Chromebook 3
+Cyberlimbs	Leg Boosters	N	500eb	1D6	+3m leaps, softens falls (pair of cyberlegs, 2 slots); leaps stay in metres	Chromebook 3
 Cyberoptics	Cyberoptic Compass	-	300eb	1	Compass or logcompass on TimesSquare	Chromebook 3
 Cyberaudio	Mediaware Cellular Phone	MA	500eb	3	Built-in cell phone	Chromebook 3
 Cyberoptics	Kiroshi Laser-Comm Optic	M	425eb	1	Eye-to-eye laser messaging, 20m (all option slots)	Chromebook 3
@@ -117,8 +117,8 @@ Cyberlimbs	Dynalar Extra Twist Joint Addition	-	+30% of limb cost (+10% per extr
 Cyberhands & feet	DIGITS Flesh Mount	M	100eb	1	Put cyberfingers on a meat hand	Chromebook 4
 Cyberhands & feet	DIGITS One-Shot Special finger	N	250eb	2	Single 5mm round in the fingertip	Chromebook 4
 Cyberhands & feet	DIGITS Ballpoint Finger	N	25eb	0.5	Pen in your fingertip	Chromebook 4
-Cyberlimbs	NovelTech Corvette Cyberlegs (basic)	CR	4500eb	3	+3 MA, +1 on maneuvers; kicks +4	Chromebook 4
-Cyberlimbs	NovelTech Corvette Cyberlegs (advanced)	CR	5000eb (500eb upgrade)	3D6+4	+8 MA, +2 on maneuvers	Chromebook 4
+Cyberlimbs	NovelTech Corvette Cyberlegs (basic)	CR	4500eb	3	+3 MA, +1 on maneuvers; kicks +4; boosted MA sets the running die	Chromebook 4
+Cyberlimbs	NovelTech Corvette Cyberlegs (advanced)	CR	5000eb (500eb upgrade)	3D6+4	+8 MA, +2 on maneuvers; boosted MA sets the running die	Chromebook 4
 Cyberhands & feet	Donner & Savage Medical Modular Hand	N	975eb	1D6/2	Scalpel, air hypo, stapler, clamps and biomonitor in the fingers	Chromebook 4
 Cyberhands & feet	Catspaw Stealth Foot	N	+150eb to leg cost	1	+1 Stealth	Chromebook 4
 Cyberlimbs	SyCust Extending Leg Units	N	+400eb to leg cost	+4	Telescoping legs, up to 3 ft taller (2 slots per leg)	Chromebook 4
@@ -154,7 +154,7 @@ Bioware	OTEC Nitrogen Binders	N	1400eb	1-2	No more "bends" when diving	Chromeboo
 Bioware	Advanced Muscle and Bone Lace	N	1000/1500/3000eb	1-2 / 1D6/2 / 1D6+1	+1, +2 or +3 Body Type	Chromebook 4
 Bioware	Replitech TuffBone (Alpha)	M	1300eb	1D6/2	+1 Body Type for lifting and damage	Chromebook 4
 Bioware	Replitech TuffBone (Beta)	M	2800eb	1D6	+2 Body Type for lifting and damage; -1 ATTR	Chromebook 4
-Bioware	Bodyweight Metaheme Hemological Replacement	M	1300eb	1D6/2	+1 MA, +1 Endurance, hold breath 4 more minutes	Chromebook 4
+Bioware	Bodyweight Metaheme Hemological Replacement	M	1300eb	1D6/2	+1 MA, +1 Endurance, hold breath 4 more minutes; boosted MA sets the running die	Chromebook 4
 Bioware	Biotechnica NeoAppendix	MA	500eb	1D6/2	Digest cellulose; +2 Wilderness Survival for food	Chromebook 4
 Bioware	Utopian NanoAuditory Rebuild	N	1500eb	1D6/2	Enhanced hearing range and level damper without cyberaudio	Chromebook 4
 Bioware	Biotechnica "Sunblocker" Sunscreen	M	250eb	1	No sunburn	Chromebook 4
