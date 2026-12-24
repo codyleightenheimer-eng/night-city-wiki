@@ -18,17 +18,17 @@ House rule for this campaign: gunfights use range bands instead of metres. The G
 
 ## To hit
 
-Roll **REF + weapon skill + WA + 1D10 + modifiers** and match or beat the number for your weapon's reach and the target's band. A dash means out of range.
+Roll **REF + weapon skill + WA + 1D10 + modifiers** and match or beat the number for your weapon's listed range and the target's band. A dash means out of range. Every weapon in [[Weapons]] already has its six numbers in the "To hit" column.
 
-| Reach (listed range) | Engaged | Close | Medium | Far | Long | Extreme |
+| Weapon's listed range | Engaged | Close | Medium | Far | Long | Extreme |
 |---|---|---|---|---|---|---|
-| Holdout (up to 30 m) | 10 | 20 | 25 | 30 | – | – |
-| Short (31-90 m): pistols, shotguns | 10 | 15 | 20 | 25 | – | – |
-| Mid (91-250 m): SMGs, bows | 10 | 15 | 15 | 20 | 25 | – |
-| Long (251-700 m): rifles | 10 | 15 | 15 | 15 | 20 | 25 |
-| Heavy (over 700 m) | 10 | 15 | 15 | 15 | 15 | 20 |
+| Up to 30 m: tiny pistols, thrown knives | 10 | 20 | 25 | 30 | – | – |
+| 31-90 m: pistols, shotguns | 10 | 15 | 20 | 25 | – | – |
+| 91-250 m: SMGs, bows | 10 | 15 | 15 | 20 | 25 | – |
+| 251-700 m: rifles | 10 | 15 | 15 | 15 | 20 | 25 |
+| Over 700 m: heavy and sniper weapons | 10 | 15 | 15 | 15 | 15 | 20 |
 
-- Melee only works at Engaged. Thrown knives and stars use the Holdout row. Grenades reach 10 m × BODY, so pick the row by that distance.
+- Melee only works at Engaged. Thrown knives and stars use the "up to 30 m" row. Grenades reach 10 m × BODY, so pick the row by that distance.
 - All the usual modifiers still apply: aiming, ambush, moving target, called shots and so on.
 - Rules that name a range, like three-round burst, use the one your number matches: 15 is Close, 20 Medium, 25 Long, 30 Extreme.
 

@@ -41,10 +41,24 @@ def sections(cols, g, cats, intro=None):
 FOOT = ('\n\n---\nStats are summarized from the R. Talsorian Cyberpunk 2020 books named in the Source column, '
         'for use at our table. Ask the GM before buying anything that isn\'t Core: availability is the GM\'s call.')
 
+HITROWS = [(30, '10/20/25/30/–/–'), (90, '10/15/20/25/–/–'), (250, '10/15/15/20/25/–'), (700, '10/15/15/15/20/25'), (float('inf'), '10/15/15/15/15/20')]
+def tohit(r):
+    '''Number to hit in each range band (house rule), from the listed range.'''
+    import re
+    t = r['range'].lower()
+    if r['category'] == 'Mines & explosives': return ''
+    if t.startswith('throw'): return 'by BODY' if r['category'] == 'Grenades' else HITROWS[0][1]
+    if r['type'] == 'MEL': return 'both roll'
+    m = re.findall(r'\d+(?:\.\d+)?', t)
+    if not m: return ''
+    far = max(map(float, m)) * (1000 if 'km' in t else 1)
+    return next(row for top, row in HITROWS if far <= top)
+
 # Weapons (drop the non-canon Interface Magazine entries)
 w = [r for r in rows('weapons.tsv') if r['source'] != 'Interface Magazine']
+for r in w: r['tohit'] = tohit(r)
 wcols = [('Weapon','name'),('Type','type'),('WA','wa'),('Conc','conc'),('Avail','avail'),('Damage','damage'),
-         ('Shots','shots'),('ROF','rof'),('Rel','rel'),('Range','range'),('Cost','cost'),('Source','source'),('Notes','note')]
+         ('Shots','shots'),('ROF','rof'),('Rel','rel'),('Range','range'),('To hit','tohit'),('Cost','cost'),('Source','source'),('Notes','note')]
 legend = '''How to read a weapon line:
 
 - **Type**: P pistol, SMG submachinegun, SHT shotgun, RIF rifle, HVY heavy weapon, MEL melee, EX exotic
@@ -54,7 +68,8 @@ legend = '''How to read a weapon line:
 - **Damage**: dice rolled on a hit, with the ammo in brackets. AP means armor piercing.
 - **Shots**: rounds in a full magazine. **ROF**: shots you can fire in one turn.
 - **Rel**: VR very reliable, ST standard, UR unreliable (jams or fumbles more often)
-- **Range**: the listed figure sets the weapon's reach on the [[Range Bands]] table: up to 30 m Holdout, 31-90 m Short (most pistols and shotguns), 91-250 m Mid (SMGs), 251-700 m Long (rifles), over 700 m Heavy
+- **Range**: the listed range from the book.
+- **To hit**: the number to beat with 1D10 + REF + skill + WA at each of our [[Range Bands]], in order: Engaged / Close / Medium / Far / Long / Extreme. A dash is out of range. Copy these six into the range boxes on your sheet. "Both roll" is hand to hand. "By BODY" (grenades): your range is 10 m × BODY; look that up on the Range Bands page.
 - Monoblades (MonoKatana, monoknife and so on) treat soft armor as 1/3 of its SP and hard armor as 2/3.
 '''
 wintro = {
