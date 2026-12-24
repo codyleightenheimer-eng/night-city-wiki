@@ -28,7 +28,7 @@ Roll **REF + weapon skill + WA + 1D10 + modifiers** and match or beat the number
 | 251-700 m: rifles | 10 | 15 | 15 | 15 | 20 | 25 |
 | Over 700 m: heavy and sniper weapons | 10 | 15 | 15 | 15 | 15 | 20 |
 
-- Melee only works at Engaged. Thrown knives and stars use the "up to 30 m" row. Grenades reach 10 m × BODY, so pick the row by that distance.
+- Melee only works at Engaged. Thrown knives and stars reach 3 m × BODY: the "up to 30 m" row, or 31-90 m at BODY 11+. Grenades reach 10 m × BODY, so pick the row by that distance.
 - All the usual modifiers still apply: aiming, ambush, moving target, called shots and so on.
 - Rules that name a range, like three-round burst, use the one your number matches: 15 is Close, 20 Medium, 25 Long, 30 Extreme.
 
