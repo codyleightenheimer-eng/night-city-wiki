@@ -444,7 +444,7 @@ tags:
 | AV-taxi | 10eb per mile | Core | – |
 | Cable TV | 40eb per month | Core | – |
 | REO Meatwagon account | 250eb per month | House rule | – |
-| REO Meatwagon pickup | 50eb per minute | House rule | – |
+| REO Meatwagon pickup | 50eb per minute | House rule | Arrives in 1D6+2 minutes; 1-2 on 1D10 and a Trauma Team shows up too, shooting |
 
 ## Groceries
 
