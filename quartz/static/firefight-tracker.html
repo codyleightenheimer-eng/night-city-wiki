@@ -211,7 +211,7 @@ details summary{cursor:pointer;font-family:'Oswald';font-weight:700;text-transfo
       <summary>Rules this tracker uses (core rulebook pp.97–112)</summary>
       <ul class="ref">
         <li>Initiative: 1D10 + REF + boosts (Combat Sense, Kerenzikov +1/+2, Sandevistan +3). Fast draw +3 init, −3 to hit. Ties go to the higher REF.</li>
-        <li>To hit: REF + skill + WA + 1D10 + modifiers, equal to or over the number for your weapon's reach and the target's range band (our range band house rule). Natural 10: roll again and add. Natural 1: fumble.</li>
+        <li>To hit: REF + skill + WA + 1D10 + modifiers, equal to or over the number for your weapon's listed range and the target's range band (our range band house rule). Natural 10: roll again and add. Natural 1: fumble.</li>
         <li>3-round burst: +3 when you need 20 or less, 1D6÷2 rounds hit (at least 1). Full auto: +1 per 10 rounds at Close, −1 per 10 farther out, one round hits per point over the number.</li>
         <li>Suppressive fire: anyone in the zone rolls Athletics + REF + 1D10 against rounds ÷ zone width in metres, or takes 1D6 rounds.</li>
         <li>Engaged (point blank): maximum damage. Each extra action in a turn is −3.</li>
@@ -242,7 +242,7 @@ const PRESETS=[
   {n:'Bystander',ref:4,bod:4,mod:0,sp:[0,0,0,0]}];
 const BANDS=['Engaged','Close','Medium','Far','Long','Extreme'];
 const REACH={Holdout:[10,20,25,30,0,0],Short:[10,15,20,25,0,0],Mid:[10,15,15,20,25,0],Long:[10,15,15,15,20,25],Heavy:[10,15,15,15,15,20]};
-const REACHTXT={Holdout:'Holdout (30 m or less)',Short:'Short: pistol, shotgun',Mid:'Mid: SMG, bow',Long:'Long: rifle',Heavy:'Heavy (over 700 m)'};
+const REACHTXT={Holdout:'Up to 30 m',Short:'31-90 m: pistol, shotgun',Mid:'91-250 m: SMG, bow',Long:'251-700 m: rifle',Heavy:'Over 700 m'};
 const CAL=[['5mm','1d6'],['6mm','1d6+1'],['9mm','2d6+1'],['10mm','2d6+3'],['11mm','3d6'],['12mm','4d6+1'],['00 shot','4d6'],['5.56','5d6'],['7.62','6d6+2'],['20mm','4d10']];
 const AMMO={n:['Normal',1,0],ap:['AP round (or slug vs soft armor)',1/2,1],apx:['AP rocket (or slug vs hard armor)',1/2,0],edge:['Edged vs soft armor',1/2,0],ms:['Mono blade vs soft armor',1/3,0],mh:['Mono blade vs hard armor',2/3,0]};
 const MODE={one:'Single shots',burst:'3-round burst',full:'Full auto',sup:'Suppressive'};
@@ -507,7 +507,7 @@ const sgn=v=>(v<0?'−':'+')+Math.abs(v);
 function needHtml(){
   const p=plan();if(!p)return '';const w=p.w;
   if(w.mode==='sup'){const on=byId(A.on),sv=Math.floor(w.rounds/Math.max(2,A.width));return `<b>Save ${sv}</b><span>${w.rounds} rounds ÷ ${Math.max(2,A.width)} m. ${on?(x=>x>20?`${esc(on.name)} can't make it.`:x>10?`${esc(on.name)} needs a 10, then ${x-10} or more.`:`${esc(on.name)} needs ${Math.max(1,x)} or more on 1D10.`)(sv-effRef(on)-A.ath):''}</span>`}
-  if(!p.dv)return `<b>Out of range</b><span>${w.reach} weapons don't reach ${BANDS[A.band]}.</span>`;
+  if(!p.dv)return `<b>Out of range</b><span>This weapon can't hit at ${BANDS[A.band]}.</span>`;
   const n=p.need,on=n<=2?'2 or more':n<=10?`${n} or more`:n<=20?`10, then ${Math.max(1,n-10)} or more`:'Impossible';
   return `<b>${n>20?on:'Roll '+on}</b><span>${chance(n)}% · REF ${effRef(p.c)} + skill ${w.skill} ${sgn(w.wa)} WA ${sgn(p.mod)} mods = ${p.base+p.mod} vs ${p.dv}</span>`+
     (p.list.length?`<span style="flex-basis:100%">${p.list.map(x=>`${esc(x[0])} ${sgn(x[1])}`).join(' · ')}</span>`:'');
@@ -531,7 +531,7 @@ function renderAtk(){
       ${sup?'':num('k-skill','Skill',w.skill,0,20,'Handgun, Rifle, SMG and so on')+num('k-wa','WA',w.wa,-10,10,'Weapon accuracy')}
       ${w.mode==='one'?num('k-shots','Shots',w.shots,1,10,'Up to the weapon\'s ROF. Each shot rolls on its own.'):w.mode==='burst'?'':num('k-rounds','Rounds fired',w.rounds,1,200)}
       ${sup?num('k-width','Zone width (m)',A.width,2,50,'At least 2 m')+num('k-ath','Target\'s Athletics',A.ath,0,20):''}
-      ${sup?'':`<div style="grid-column:span 2"><label for="k-reach">Reach</label><select id="k-reach">${Object.entries(REACHTXT).map(([k,l])=>opt(k,l,w.reach)).join('')}</select></div>`}
+      ${sup?'':`<div style="grid-column:span 2"><label for="k-reach">Listed range</label><select id="k-reach">${Object.entries(REACHTXT).map(([k,l])=>opt(k,l,w.reach)).join('')}</select></div>`}
       <div><label for="k-cal">Caliber</label><select id="k-cal">${opt('','Other',cal?cal[1]:'')}${CAL.map(x=>opt(x[1],x[0],cal?cal[1]:'')).join('')}</select></div>
       <div><label for="k-dmg">Damage</label><input id="k-dmg" value="${esc(w.dmg)}" autocomplete="off"></div>
       <div style="grid-column:span 2"><label for="k-ammo">Ammo</label><select id="k-ammo">${['n','ap','apx'].map(k=>opt(k,AMMO[k][0],w.ammo)).join('')}</select></div>
