@@ -1,0 +1,130 @@
+category	name	avail	cost	spaces	description	source
+Performance & structure	Added Structure	C	x2 per extra SDP	-	Up to 25% more SDP than the vehicle type normally allows	Maximum Metal
+Performance & structure	Weaker Structure	C	-	-	Only half the normal SDP; cheaper, takes damage worse and breaks down often	Maximum Metal
+Performance & structure	Added Top Speed	C	+25% SDP cost per step	5% per step	Each step adds 10% Top Speed (max +100%)	Maximum Metal
+Performance & structure	Lowered Top Speed	C	-10% SDP cost per step	gain 10% per step	Each step removes 10% Top Speed	Maximum Metal
+Performance & structure	Boosted Acceleration	C	+5% SDP cost per step	-	Each step adds 10% Acceleration (min 5 mph, max +100%)	Maximum Metal
+Performance & structure	Heavy-Duty Brakes	C	+5% SDP cost per step	-	Each step adds 25% Deceleration (max +100% ground, +50% air and hover)	Maximum Metal
+Performance & structure	Better Handling	C	+50% SDP cost per +1	-	+1 to Driving/Piloting rolls per step (max +3)	Maximum Metal
+Performance & structure	Off-Road Capability	C	+15% SDP cost	-	Drive off paved roads at 1/3 top road speed	Maximum Metal
+Performance & structure	Cargo Capacity	C	-	-	Each extra 10% of mass as cargo costs 10% Top Speed (max cargo 50% of mass)	Maximum Metal
+Performance & structure	Aircraft Cargo Capacity	C	-	-	Airships: each 10% Top Speed given up adds 33% cargo	Maximum Metal
+Performance & structure	Truck Mass Rating	C	-	-	Each +10% Mass Rating costs 20% Top Speed (max +20%)	Maximum Metal
+Performance & structure	Additional Range	C	-	lose 10% per step	Each step adds 33% range	Maximum Metal
+Performance & structure	Shortened Range	C	-	gain 10% per step	Each step cuts range by 33%	Maximum Metal
+Armor	Composite Armor	R	400% of base cost	0	+25% SP; halves the penetration of shaped charges (HEAT rockets and missiles)	Maximum Metal
+Armor	IR Baffling	P	10% of base cost (25% for AVs and jets)	0	Scatters heat signature: harder to spot and lock with IR and thermographs	Maximum Metal
+Armor	Reactive Armor	P	1% of base cost	0	Vs. a rocket or missile hit, roll 1D10: 2-10 halves its penetration (-1 per 2 HE/shaped hits taken). Recharge after a fight at the same price	Maximum Metal
+Armor	Stealth	R	1,000% of base cost	1/8 of spaces	Shaped to absorb and deflect radar; mostly for aircraft	Maximum Metal
+Armor	Puncture-proof Tires	P	1 SDP per tire	0	Shrug off fire, spikes and small arms: tires get 1/2 the vehicle's SDP and SP instead of 1/3	Chromebook 3
+Armor	Bulletproof Glass	C	200/side	0	Swap the windows on one side for SP 15 glass	Chromebook 3
+Environment	Amphibious Modification	P	50% of base cost	2	Floats and swims at 1/10 speed; over 15 tons it snorkels along the bottom (5 m deep max)	Maximum Metal
+Environment	Crash Control Systems	E	250/person	0	Airbags and restraints: SP 40 against crash and collision damage	Maximum Metal
+Environment	Damage Control	P	100% of SDP cost	1/10 of spaces	When a system is damaged, roll 1D10: 6-10 it keeps working. Includes fire-fighting	Maximum Metal
+Environment	Ejection Seats	C	1000/seat	0	Rocket seat throws one crewmember 100 m up, then a parachute opens	Maximum Metal
+Environment	Ejection Seat w/o chute	C	750/seat	0	The "unwanted guest" seat: same rocket, no parachute	Maximum Metal
+Environment	Civilian Environment Control	E	500	0	Controls heat, humidity, but no filters or gas protection	Solo of Fortune 2
+Environment	Environment Control	E	2500	1	Air tight plus filtration	Maximum Metal
+Environment	Fire Extinguisher	C	500	1	Prevents vehicle catching on fire	Maximum Metal
+Environment	External Foam Cannon	C	1000	2	30 shots, 50m range	Maximum Metal
+Environment	External Water Cannon	C	750	5	30 shots, 50m range, BOD 15+ to stand	Maximum Metal
+Environment	Life Support System	C	500 per 4 man-hours	1 per 4 man-hours	4 man hours, air and water tight	Maximum Metal
+Environment	Wet Bar	E	500	1		Maximum Metal
+Environment	Fold-Down Bed	E	250	1	2 people, 1/2 space +100 eb per person	Maximum Metal
+Environment	Jacuzzi	E	2,500	3	Holds 2 people	Maximum Metal
+Environment	Seat Massager	E	200	0		Maximum Metal
+Environment	Mini-Galley	E	1,000	2		Maximum Metal
+Environment	Toilet	E	500	1		Chromebook 4
+Environment	Shower	E	500	2		Chromebook 4
+Communications	Cellular Phone	E	500	0	Regular cellphone with longer range (20km)	Maximum Metal
+Communications	Laser Communicator	P	7,000	0	Line of sight untappable communication	Maximum Metal
+Communications	Radio	E	200	0	80km	Maximum Metal
+Communications	Long Range Radio	E	1,000	0	500km	Maximum Metal
+Communications	Military Radio	P	2,500	0	500km, only jammed on a 1D10 roll of 4-10	Maximum Metal
+Communications	Satellite Uplink	C	5,000	1	Can uplink directly to a commo satellite	Maximum Metal
+Communications	Scrambler	C	500	0	Allows coded communication	Maximum Metal
+Communications	Computer Decoder	P	500	0	Provides scrambler combination 20% of time	Maximum Metal
+Communications	Loudspeaker	E	250	0	Mounted externally, 5 SDP	Solo of Fortune 2
+Communications	Armored Loudspeaker	E	400	0	Mounted externally, 20 SDP	Solo of Fortune 2
+Electronics	"AI" Robotic Control	R	1,000,000	1	1D10+15+Modifiers	Maximum Metal
+Electronics	Auto-Pilot	C	250	0	Drive/Pilot roll 1D10+5	Maximum Metal
+Electronics	Cybernetic Linkage	C	40% of SDP cost	0	+2 to control and combat rolls, -1 per extra action	Maximum Metal
+Electronics	ECM 100m	P	500,000	1	Jams radio and radar in range: civilian gear always, military on 1D10 4-10 each turn; radar-guided missiles +15 Difficulty to hit	Maximum Metal
+Electronics	ECM 500m	P	1,000,000	1	As ECM 100m, out to 500 m	Maximum Metal
+Electronics	ECM 1,000m	R	2,000,000	2	As ECM 100m, out to 1 km	Maximum Metal
+Electronics	ECM 10,000m	R	5,000,000	5	As ECM 100m, out to 10 km	Maximum Metal
+Electronics	ECM 100km	R	15 million	10	As ECM 100m, out to 100 km	Maximum Metal
+Electronics	ECM 250km	R	50 million	20	As ECM 100m, out to 250 km	Maximum Metal
+Electronics	ECCM	P	100,000	1	On 1D10 4-10, ignores jamming against your own target	Maximum Metal
+Electronics	Stereo/Entertainment System	E	500	0	A good sound system	Maximum Metal
+Electronics	Stereo Plus	E	1000	0	Audiophile sound system (+500eb over basic)	Maximum Metal
+Electronics	Video Player & Screen	E	+150	0		Maximum Metal
+Electronics	Holosystem	E	+750	0		Maximum Metal
+Electronics	VR Holosystem	E	10,000	1	'Changes' the inside of the vehicle	Maximum Metal
+Electronics	Civilian Navigation System	C	250	0	80% accurate in "uncivilized" off-road areas	Chromebook 3
+Electronics	Military Navigation System	C	1,000	0	Nav computer and satellite uplink	Maximum Metal
+Electronics	Simple Security System	E	200	0	1m-touch, siren/remote beeper. (15+ Elec.Security)	Maximum Metal
+Electronics	Shocker Security System	E	500	1	Plus stun to 6D6 shock damage. (20/25+ Elec.Security)	Maximum Metal
+Electronics	Shooter Security System	P	1000	0	Attacks with vehicle weaponry (20+ Elec.Security)	Maximum Metal
+Electronics	Searchlight	C	300	0	External searchlight. Small target, 5SDP. 200m	Maximum Metal
+Electronics	Armored Searchlight	C	500	0	External searchlight. 10SP and 10SDP. 200m	Maximum Metal
+Electronics	Halogen Headlights	C	150	0	Same effect as spots except mounted straight forward	Maximum Metal
+Electronics	Mini-Comp	E	1000	0	Equal to EBM "PCX" w/30 MU	Chromebook 3
+Electronics	External Vidcam	P	500	0	Wide-angle video camera. 245 hours of recording	Chromebook 3
+Electronics	Winch System	C	1500	1	100m cable and winch that can pull up to 15 tons, 30SDP	Chromebook 3
+Electronics	Chute	P	2000	1	Deceleration of 75mph. Skill roll of 15+ to control	Chromebook 3
+Electronics	Ram	P	1000	1	Adds one point of Penetration to ramming attacks	Chromebook 3
+Electronics	Homing Beacon/Tracer	P	500	0	5km. Jammed by ECM, roll 1D10/turn 3-10 signal lost	Chromebook 3
+Sensors & detectors	Image Enhancement	C	2500	0	+2 Awareness/Notice	Maximum Metal
+Sensors & detectors	Infra-Red Sensors	C	1000	0	Treat as Thermograph at -3	Maximum Metal
+Sensors & detectors	Active IR Sensors	C	1500	0	Includes IR spotlight and headlights	Maximum Metal
+Sensors & detectors	Laser Detector	P	1000	0	Detect lasers 90% of the time	Maximum Metal
+Sensors & detectors	Light Amplification	C	500	0	Negates darkness modifiers and polarizing dampers	Maximum Metal
+Sensors & detectors	Magnetometer	P	3,000	1	Detects large masses of metal within 200m	Maximum Metal
+Sensors & detectors	Microwave Detector	P	5,000	0	Detects focused microwaves 90% of the time	Maximum Metal
+Sensors & detectors	Radar	C	1,000	0	10km range	Maximum Metal
+Sensors & detectors	Military Radar	P	10,000	0	50km range	Maximum Metal
+Sensors & detectors	Look-Down Radar	R	10,000	0	Detects aircraft less than 200m above the ground	Maximum Metal
+Sensors & detectors	Radar ID	R	100,000	0	After 2 turns the computer identifies target	Maximum Metal
+Sensors & detectors	Terrain-Following Radar	C	1000	0	Allows detection of obstacles in darkness/by autopilot	Maximum Metal
+Sensors & detectors	Radar Detector	E	50	0	Detects civilian 90%, military 10%. 150% radar range	Maximum Metal
+Sensors & detectors	Military Radar Detector	P	5,000	0	Detects civilian 100%, military 50%	Maximum Metal
+Sensors & detectors	Sonics	P	2,000	1	50m (500m underwater). Listen to conversations at 200m	Maximum Metal
+Sensors & detectors	Telescopic Optics	C	500	0	Televisual scanning at -1 Awareness/800m	Maximum Metal
+Sensors & detectors	Thermal Imaging	P	2,000	0	Negate darkness penalties. See through walls at 10m	Maximum Metal
+Sensors & detectors	Gas Spectrometer	R	1000	0	Identifies airborne chemicals, Chemistry +5	Chromebook 3
+Sensors & detectors	Radiation Detector	P	250	0	95% reliability, 25m range	Chromebook 3
+Countermeasure dispensers	Anti-Laser Aerosol	P	1,000	1	Gas cloud that blocks lasers 90% of the time; 30 uses (reloads 100eb each)	Maximum Metal
+Countermeasure dispensers	Chaff	P	1,000	1	Decoys radar-guided missiles 70% of the time; 20 bundles (reloads 250eb each)	Maximum Metal
+Countermeasure dispensers	Flares	P	1,000	1	Decoys heat-seeking missiles; 20 flares (reloads 100eb each)	Maximum Metal
+Countermeasure dispensers	Smoke	C	500	1	Smokescreen: 30 uses (reloads 10eb each). -3 to hit through it, +10 to Notice rolls; thermographs see through	Maximum Metal
+Countermeasure dispensers	Smoke Launchers	C	250	0	Smoke mortar fires one round 50-100 m	Maximum Metal
+Active countermeasures	Active Gatling AMS	R	30,000	1	Detects with radar 90%, 4-10 missile destroyed	Maximum Metal
+Active countermeasures	Active Gatling AMS (sonar)	R	35,000	1	Detects with sonar and radar	Maximum Metal
+Active countermeasures	Active Explosive AMS	R	15,000	0	Detects 90%, destroys 90%, 5D6 over 4m	Maximum Metal
+Active countermeasures	Anti-Personnel Charges	P	1,000	0	20 fragmentation grenade charges around the hull	Maximum Metal
+Fire control	Autoloader	C	50% of the gun's cost	1/4 of the gun's	Robot loader for big guns: crew drops to 1, open-mount guns can be worked from inside	Maximum Metal
+Fire control	Computer Sights +1	C	2,500	0	Must be installed on separate weapons	Maximum Metal
+Fire control	Computer Sights +2	C	5,000	0		Maximum Metal
+Fire control	Computer Sights +3	P	10,000	0		Maximum Metal
+Fire control	Computer Sights +4	P	15,000	0		Maximum Metal
+Fire control	Computer Sights +5	P	25,000	0		Maximum Metal
+Fire control	Weapon Stabilization	P	50% gun	+50%	+2 to hit when in motion	Maximum Metal
+Fire control	Visual Rangefinder	C	3,000	0	+1 to hit with all weapons except missiles	Maximum Metal
+Fire control	Radar Rangefinder	P	10,000	0	+2 to hit with all weapons except missiles	Maximum Metal
+Fire control	Laser Rangefinder	P	12,000	0	+2 to hit with all weapons except missiles	Maximum Metal
+Fire control	Microwave Rangefinder	P	15,000	0	+2 to hit with all weapons except missiles	Maximum Metal
+Fire control	Multi-target	P	50,000	0	Can fire radar or active missiles at 10 targets	Maximum Metal
+Fire control	Remote Targeting	P	1200	0	Real-time link for use with a forward observer	Maximum Metal
+Fire control	Robotic Weapons Control	P	25,000 per weapon	0	1D10+10+WA	Maximum Metal
+Fire control	Firing Port	C	100	0	Anything upto a LMG, -3 WA. -4 to hit port.	Chromebook 3
+Personal gear (carried)	Artillery Computer	P	1,500	0	+10 to Artillery attacks	Maximum Metal
+Personal gear (carried)	Personal Painting Laser	P	1,000	0	Guides laser seeking missiles	Maximum Metal
+Weapon mounts	Jury-rigged Mount	E	almost nothing	full	1-space weapon max, WA -2, fires one way, weapon exposed	Maximum Metal
+Weapon mounts	Pintle Mount	C	500	0	Gunner swivels it; 1-space weapon max, full WA, arc limited by the vehicle, gunner exposed	Maximum Metal
+Weapon mounts	Fixed Mount	P	10% of weapon cost	weapon's full spaces	Any size, behind armor, fires straight ahead only, WA -1	Maximum Metal
+Weapon mounts	Articulated Mount	P	25% of weapon cost	0	Up to 2-space weapon, behind armor, swivels to one side, full WA	Maximum Metal
+Weapon mounts	Open Mount - 1 direction	P	5% of weapon cost	1/10 of weapon's	Any size, outside the armor, one direction, WA -1. Hits can damage the weapon	Maximum Metal
+Weapon mounts	Open Mount - rotate	P	50% of weapon cost	1/10 of weapon's	Any size, outside the armor, rotates with full WA. Hits can damage the weapon	Maximum Metal
+Weapon mounts	Turret	P	as much as the weapon	half the weapon's	360° armored mount, full WA. Weapons in turrets can't exceed 1/3 of the vehicle's spaces	Maximum Metal
+Weapon mounts	High-Angle Traverse	P	doubles turret or mount cost	0	Lets a turret or rotating open mount fire at aircraft with no penalty	Maximum Metal

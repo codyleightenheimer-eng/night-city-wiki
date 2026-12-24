@@ -1,0 +1,46 @@
+category	name	type	speed	crew	passengers	maneuver	sp	sdp	cost	note	source
+Wheeled	Arasaka Kuma Land Rover	Car	90 mph	1	3	0	20	50	28,000eb	Open: SP protects riders only 25% of the time; pintle gunner gets none.	Maximum Metal
+Wheeled	HMMWV "Hummer"	Pickup	100 mph	1	5	0	10	60	30,000eb	Off-road; roof-hatch pintle mount.	Maximum Metal
+Wheeled	Darkwarrior Assault Motorcycle	Cycle	100 mph	1	0	+1	5	35	13,350eb	Two 5.56mm MGs fixed forward.	Maximum Metal
+Wheeled	2 1/2-Ton Truck	Truck	80 mph	1	1	-4	10	75	60,000eb	Hauls 2,500 kg; amphibious.	Maximum Metal
+Wheeled	Arasaka Combat 10	IFV	80 mph	2	10	-2	50	250	865,000eb	Errata: add a turret with a 7.62mm minigun (2 mags) and a 40mm cannon (30 rounds); cargo drops to 0. The errata says "raise the cost to 100,000eb", which is less than the printed price, so the GM sets the final cost.	Maximum Metal
+Wheeled	Paneurope Gladiator Armored Car	IFV	60 mph	3	0	-2	80	200	1.1 million eb	Stabilized 75mm cannon, 7.62mm and 12.7mm MGs.	Maximum Metal
+Wheeled	Yakurichi-Ural BTR-15 APC	APC	80 mph	2	8	0	40	100	310,000eb	14.5mm MG and 30mm cannon in turret; amphibious.	Maximum Metal
+Wheeled	Arasaka Riot 8	APC	120 mph	2	8	-2	30	200	575,000eb	Errata: carries 8 passengers (the book leaves it blank).	Maximum Metal
+Wheeled	Militech Commando	Car	80 mph	2	2	-3	20	80	60,000eb	Amphibious, off-road.	Maximum Metal
+Wheeled	Peterbilt 2000	Truck	100 mph	1	1	-4	20	100	110,000eb	Tractor; trailer hauls 36,000 kg.	Maximum Metal
+Wheeled	GMI Wolverine	APC	110 mph	3	0	-2	35	75	360,000eb	Amphibious.	Maximum Metal
+Wheeled	BMW 2020 Urban Patrol Vehicle	Car	100 mph	2	4	-1	30	75	90,000eb	Turreted 1-space weapon (minigun, 40mm auto-GL or water cannon).	Maximum Metal
+Hovers	Navy M-40 GEV	Hover	180 mph	4	0	-1	50	100	1.89 million eb	30mm autocannon, two 40mm auto-GLs, 4 Hellfire missiles.	Maximum Metal
+Hovers	GEB Duster	Hover	150 mph	1	3	-1	10	25	85,000eb	Pintle mount.	Maximum Metal
+Hovers	GMI Hovertruck	Hover	100 mph	2	12	-2	20	100	220,000eb	Pintle 40mm auto-GL over the cab.	Maximum Metal
+Hovers	Militech A-20 ACAV	Hover	200 mph	3	0	0	50	100	730,000eb	25mm cannon and Light ATGM in a stabilized turret.	Maximum Metal
+Helicopters	Bell UH-9	Heavy helicopter	165 mph	2	20	-1	40	200	2.45 million eb	Turreted 25mm autocannon; wings carry 16 spaces of pods.	Maximum Metal
+Helicopters	Bell F-152 Autogyro	Light helicopter	195 mph	1	0	+1	0	40	145,000eb	One light weapon in a forward open mount.	Maximum Metal
+Helicopters	Bell Evil-Eye 19	Medium helicopter	180 mph	2	2	+1	20	65	550,000eb	Turreted 5.56mm minigun plus 12 spaces of pods.	Maximum Metal
+Helicopters	Bell AH-99 Gunship	Heavy helicopter	180 mph	2	0	-2	40	100	2.3 million eb	Stabilized 30mm autocannon, 40mm auto-GL, painting laser, 8 spaces of pods.	Maximum Metal
+Helicopters	SM-Dragon	Heavy helicopter	120 mph	2	30	-2	80	300	8.3 million eb	Two turreted 12.7mm miniguns plus 12 spaces of pods.	Maximum Metal
+Helicopters	Bell Huey Cop-Chopper	Medium helicopter	150 mph	2	4	-2	20	80	420,000eb	Turreted 7.62mm minigun or 40mm auto-GL.	Maximum Metal
+Aerodynes	AV-6 Combat Aerodyne	AV	495 mph	2	10	+1	40	100	850,000eb		Maximum Metal
+Aerodynes	AV-3 Aerocop	AV	350 mph	2	3	+1	20	50	90,000eb	Can drive on the ground: 150 mph, Maneuver 0.	Maximum Metal
+Aerodynes	AV-4	AV	350 mph	1 or 2	6	0	40	100	600,000eb	Two turreted 7.62mm miniguns.	Maximum Metal
+Aerodynes	AV-8 Assault Aerodyne	AV	495 mph	2	0	+1	40	120	2.4 million eb	Stabilized 30mm autocannon and 40mm auto-GL, two AAMs, 8 pod spaces.	Maximum Metal
+Aerodynes	AV-9 Multi-Purpose Aerodyne	AV	405 mph	2	2	0	45	180	1.75 million eb	Swappable mission pod. Errata: mass is 3,400 kg, not 3,400 tons.	Maximum Metal
+Aerodynes	Boeing Cityhawk UAAV	AV	360 mph	2	0	+2	40	85	920,000eb	Two 7.62mm miniguns, two missiles. Errata: mass is 3,400 kg, not 3,400 tons.	Maximum Metal
+Aerodynes	EEC Airjeep	AV	150 mph	1	5	0	15	50	25,000eb	Open: riders count as in cover only 50% of the time.	Maximum Metal
+Aerodynes	Mi-50	AV	225 mph	1	6	0	45	110	650,000eb	Two 7.62mm door guns; with doors open, armor counts 75% of the time.	Maximum Metal
+Aerodynes	Militech AVX-9C Viper	AV	540 mph	2	0	+2	60	125	2.76 million eb		Maximum Metal
+Tilt-wings	Lockheed-Cessna Pinto	Osprey	450 mph	2	2	+2	20	150	2.4 million eb		Maximum Metal
+Tilt-wings	Bell-Boeing Falcon-B	Osprey	315 mph	1	9	0	20	100	600,000eb		Maximum Metal
+Tilt-wings	Bell-Boeing V-22B Osprey	Osprey	315 mph	2	20	0	0	200	650,000eb		Maximum Metal
+Airplanes & airships	Lockheed C-200 Universe	Large jet	600 mph	3	100	-4	0	200	6.1 million eb	Carries 100 passengers or 42 tons of cargo.	Maximum Metal
+Airplanes & airships	MacDonald-Douglass F-33 Wasp	Small jet	1,200 mph	1	1	+3	20	100	4.6 million eb	20mm Gatling, 6 spaces of pods.	Maximum Metal
+Airplanes & airships	A-01 Blitz	Medium airplane	560 mph	1	0	-1	60	160	3.7 million eb	30mm Gatling, 40 spaces of pods.	Maximum Metal
+Airplanes & airships	Dayton Overlord Airship	Airship	80 mph	10	2	+5	20	1000	100.6 million eb	Flying ECM platform, carries 50 tons.	Maximum Metal
+Tanks & AFVs	U.S. M-11 MBT	MBT	60 mph	3	0	+2	225	360	16.4 million eb	Stabilized LATG and 2cm rail gun, 30mm autocannon, Hellfires.	Maximum Metal
+Tanks & AFVs	U.S. M-20 Superheavy	MBT	40 mph	3	0	+2	375	600	23.5 million eb		Maximum Metal
+Tanks & AFVs	U.S. M-75 Light Battle Tank	MBT	80 mph	2	0	+2	60	140	1.4 million eb		Maximum Metal
+Tanks & AFVs	Militech Behemoth APC	APC	60 mph	2	10	+2	40	120	480,000eb		Maximum Metal
+Tanks & AFVs	U.S. Army M-15 Infantry Fighting Vehicle	IFV	80 mph	2	8	+2	100	200	1.6 million eb		Maximum Metal
+Tanks & AFVs	U.S. M-50 Tank Hunter	IFV	80 mph	2	0	+2	40	140	1 million eb	Errata: turreted 25mm autocannon, painting laser and 5 Hellfires, plus a heavy ATGM launcher with 19 missiles (the book leaves the weapons out).	Maximum Metal
+Tanks & AFVs	Militech MT-4 MBT	MBT	60 mph	4	0	+2	160	250	9 million eb		Maximum Metal

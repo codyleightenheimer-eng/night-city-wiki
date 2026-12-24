@@ -1,0 +1,245 @@
+category	name	str	mu	cost	function	source
+Intrusion	Dwarf	3	3	230	Stronger version of Worm	Brainware Blowout
+Intrusion	Grubb	1	3	210	Weaker version of Worm	Brainware Blowout
+Intrusion	Hammer	4	1	400	2D6 to Data Wall STR, alerts programs within 10 spaces	Core
+Intrusion	Jackhammer	2	2	360	1D6 to Data Wall STR	Core
+Intrusion	Jap Water Torture	3	4	260	Min of 2 turns, each additional turn adds +1 STR (max 7)	Brainware Blowout
+Intrusion	Pile Driver	8	4	800	4D6 to Data Wall STR, alerts progs in 30 spaces, & Netwatch	Chromebook 3
+Intrusion	Portal	2	6	750	Opens door in Data Wall, takes 3 turns, no alert	Rache Bartmoss' Guide to the Net
+Intrusion	Ramming Piston	10	3	900	5D6 to Data Wall STR, "audible" to anything within 50 spaces	Brainware Blowout
+Intrusion	Sledgehammer	6	2	600	3D6 to Data Wall STR, alerts programs within 15 spaces	Chromebook 3
+Intrusion	Termite	1	2	160	1D6 to Data Wall STR	Chromebook 1
+Intrusion	Worm	2	5	660	Opens Data Wall in 2 turns, no alert	Core
+Decryption	Codecracker	3	2	380	Opens Code Gates	Core
+Decryption	Cyfermaster	6	3	700	Stronger version of Raffles	Brainware Blowout
+Decryption	Dupre	1-8	4	900	Opens Code Gates & File Locks	Chromebook 3
+Decryption	Raffles	5	3	560	Opens Code Gates & File Locks	Core
+Decryption	Tinweasel	3	4	300	Sneaky decryptor	Brainware Blowout
+Decryption	Wizard's Book	4/6	2	400	Opens Code Gates & File Locks	Core
+Detection & alarm	Bloodhound	3	5	700	Detects entry, traces, alerts master	Core
+Detection & alarm	Bulldog	6	6	660	Detects entry, alerts master, disconnects intruder	Chromebook 1
+Detection & alarm	Canis Major/Minor	4	5	610	Detect entry, alerts owner	Brainware Blowout
+Detection & alarm	Cry Baby	4	4	430	"Tags", adds 4 to traces when copied	Chromebook 3
+Detection & alarm	Clairvoyance	4	4	720	SeeYa 3.0, detects and IDs Icons (+invisibles) within 2 subgrids	Chromebook 3
+Detection & alarm	Data Raven	5	6	1000	Detects entry, traces, alerts master whenever target appears	Brainware Blowout
+Detection & alarm	Fang	4	6	1300	Detects entry, traces, disconnects target until destroyed	Brainware Blowout
+Detection & alarm	Fang 2.0	5	6	1600	Detects entry, traces, disconnects target until destroyed	Brainware Blowout
+Detection & alarm	Fetch 4.01.1	3	5	700	Detects entry, traces, alerts master	Brainware Blowout
+Detection & alarm	Guard-Dog	4	5	720	Invisible; detects entry, alerts master	Chromebook 1
+Detection & alarm	Hidden Virtue	3	1	280	Detects "real" things in VR	Core
+Detection & alarm	Hunter	5	5	900	Detects entry, traces, alerts master	Brainware Blowout
+Detection & alarm	Mouse	5	5	350	Creeps into forts and makes a record of what's inside	Brainware Blowout
+Detection & alarm	Netspace Inverter	3/5	4	540	Travels through a fort at 2 subgrids/turn IDing programs and files	Brainware Blowout
+Detection & alarm	Pit Bull	2	6	780	Detects entry, traces, disconnects target until destroyed	Core
+Detection & alarm	Rex	3	6	1000	Detects entry, traces, disconnects target until destroyed	Brainware Blowout
+Detection & alarm	See Ya	3	1	280	Detects Invisible Icons	Core
+Detection & alarm	Shadow	4	3	540	Degrades evasion programs	Chromebook 3
+Detection & alarm	Smarteye	3	4	620	Detects progs within 10 spaces, IDs attack progs	Chromebook 1
+Detection & alarm	Speedtrap	4	4	600	Detects attack programs within 10 spaces	Core
+Detection & alarm	Watchdog	4	5	610	Detects entry, alerts owner	Core
+Anti-system	Asp	4	2	800	Kills cyberdeck interface	Brainware Blowout
+Anti-system	Cascade	7	4	900	Erases 2D6 MU of random memory	Chromebook 3
+Anti-system	Cascade II	3	2	800	20% chance that program changes. Decks chose new prog/turn	Brainware Blowout
+Anti-system	Clown	3	5	1130	Disrupts data transmission, progs are -1 STR, 'runners -1 Initiative	Brainware Blowout
+Anti-system	DecKRASH	4	2	600	Crashes 'deck for 1D6 turns	Core
+Anti-system	Flatline	3	2	570	Kills cyberdeck interface	Core
+Anti-system	Fragmentation Storm	4	3	1000	Kills system RAM	Brainware Blowout
+Anti-system	HellBurner	6	5	1000	Destroys target CPU	Chromebook 3
+Anti-system	Krash	3	2	570	Crashes closest CPU for 1D6+1 turns	Core
+Anti-system	Murphy	3	2	600	Causes system to randomly activate programs	Core
+Anti-system	Pi in the Face	5	4	800	Makes CPU calculate Pi	Chromebook 3
+Anti-system	Poison Flatline	2	2	540	Kills system RAM	Core
+Evasion & stealth	Black Mask	1-5	3-4	200/STR	Makes your Icon look like something/one else	Rache Bartmoss' Guide to the Net
+Evasion & stealth	Cloak	5	2	2000	Powerful variant of Invisibility	Brainware Blowout
+Evasion & stealth	Domino	5	3	1500	Makes your Icon look like one common to the locale	Brainware Blowout
+Evasion & stealth	George	4	1	300	Adds 4 to Trace Difficulty	Chromebook 3
+Evasion & stealth	Invisibility	3	1	300	Makes cybersignal invisible	Core
+Evasion & stealth	Open-Ended Mileage	4	5	330	Adds another LDL to make traces harder when activated	Brainware Blowout
+Evasion & stealth	Rabbit	5/1	2	360	Draws off "Dog" programs, +2 Initiative when released	Brainware Blowout
+Evasion & stealth	Replicator	3/4	2	320	Confuses attacking ICE with millions of false signals	Core
+Evasion & stealth	Signpost	4	1	300	Adds 4 to Trace Difficulty	Brainware Blowout
+Evasion & stealth	Spore	7	7	2320	AI suicide-replication, sends multiple copies into Net to reproduce	Rache Bartmoss' Guide to the Net
+Evasion & stealth	Stealth	4	3	480	Mutes cybersignal, making detection harder	Core
+Evasion & stealth	Superballs	3	4	500	Distracts targets, causing -3 Initiative	Chromebook 4
+Evasion & stealth	Vewy Vewy Quiet	4	2	400	Concentrates on avoiding detection	Brainware Blowout
+Protection	Armor	4	2	170	Reduces attacks from Stun, Hellbolt, Zombie, etc by 3 points	Core
+Protection	DeckShield One	6	2	320	Adds +3 to deck's Data Walls	Chromebook 4
+Protection	Flak	4/2	2	180	Creates static Wall to blind attackers; STR 2 vs Dog programs	Core
+Protection	Force Shield	4	2	160	Stops attacks against 'runner	Core
+Protection	Joan of Arc	3	2	190	Remains "active" and takes damage meant for current program	Brainware Blowout
+Protection	OutJack	2	4	150	Jacks 'runner out of Net if he's taken Critical damage	Chromebook 3
+Protection	Reflector	5	2	160	Reflects Stun, Hellbolt, Knockout attacks	Core
+Protection	Shield	3	1	150	Stops attacks to 'runner	Core
+Anti-program (Anti-IC)	Aardvark	4	3	1000	Detects and destroys Worms	Core
+Anti-program (Anti-IC)	Banpei	1	5	1280	1D6 to program STR	Brainware Blowout
+Anti-program (Anti-IC)	Black Dahlia	7	7	2000	Interactive, super-realistic Killer. 2D6 damage	Brainware Blowout
+Anti-program (Anti-IC)	Bunnies	4	3	440	Overloads Vampyres	Chromebook 1
+Anti-program (Anti-IC)	Chameleon	4	6	1650	Killer IV with active Disguise	Rache Bartmoss' Guide to the Net
+Anti-program (Anti-IC)	Codeslinger	4	3	2500	Killer written to fit less MU. 1D6 damage	Brainware Blowout
+Anti-program (Anti-IC)	D'Arc Knight	3	5	1360	1D6 to program STR	Brainware Blowout
+Anti-program (Anti-IC)	Data Naga	6	5	1480	1D6 to program STR	Brainware Blowout
+Anti-program (Anti-IC)	Dogcatcher	10	7	1176	Chases and destroys tracing "Dogs"	Chromebook 3
+Anti-program (Anti-IC)	Dragon	4	3	960	Attacks and derezzes Demons	Core
+Anti-program (Anti-IC)	Dropp	4	4	800	1D6 damage, and jacks the 'runner out of the system	Brainware Blowout
+Anti-program (Anti-IC)	Eradicator	8/5	7	1600	Acts as Killer V, destroys AI Spores	Rache Bartmoss' Guide to the Net
+Anti-program (Anti-IC)	Exorcist	4	3	600	Removes effects of Possession	Chromebook 3
+Anti-program (Anti-IC)	Hydra	3	3	920	Attacks and derezzes Demons	Core
+Anti-program (Anti-IC)	Ice Pick Willie	2	5	1320	1D6 to program STR	Brainware Blowout
+Anti-program (Anti-IC)	Killer II	2	5	1320	1D6 to any program STR	Core
+Anti-program (Anti-IC)	Killer IV	4	5	1400	1D6 to any program STR	Core
+Anti-program (Anti-IC)	Killer VI	6	5	1480	1D6 to any program STR	Core
+Anti-program (Anti-IC)	Loony Goon	1	4	900	1D6 damage. Strength 0 to defend against other Killers	Brainware Blowout
+Anti-program (Anti-IC)	Manticore	2	3	880	Attacks and derezzes Demons	Core
+Anti-program (Anti-IC)	Mirror	5	4	1200	Rebounds Hellbolts	Chromebook 4
+Anti-program (Anti-IC)	Ninja	5	5	1520	Invisible Killer	Chromebook 4
+Anti-personnel (Black ICE)	Ball and Chain	3	3	5000	Slows 'runners movement to 1 square for 1D6+3 turns	Chromebook 3
+Anti-personnel (Black ICE)	Bolter Cluster	4	4	8000	Powerful Hellbolt that does 4D6 damage	Brainware Blowout
+Anti-personnel (Black ICE)	Brainwipe	3	4	6500	Reduces INT by 1D6/turn, killing 'runner	Core
+Anti-personnel (Black ICE)	Cerebus	6	8	9500	Pit Bull that shoots Hellbolts	Rache Bartmoss' Guide to the Net
+Anti-personnel (Black ICE)	Cinderella	6	4	9000	High-powered Firestarter	Brainware Blowout
+Anti-personnel (Black ICE)	Code Corpse	5	4	7500	Reduces INT by 1D6/turn, making 'runner mindless	Brainware Blowout
+Anti-personnel (Black ICE)	Cortical Scrub	3	4	6500	Reduces INT by 1D6/turn, killing 'runner	Brainware Blowout
+Anti-personnel (Black ICE)	Data Darts	3	4	5500	Hellbolt variant that does 3D6 damage	Brainware Blowout
+Anti-personnel (Black ICE)	Fatal Attractor	7	7	10750	Attractively disguised Hellhound	Chromebook 1
+Anti-personnel (Black ICE)	Firestarter	4	4	6250	Power surge electrocutes 'runner	Core
+Anti-personnel (Black ICE)	Glue	5	4	6500	Locks 'runner in place for 1D10 turns	Core
+Anti-personnel (Black ICE)	Hellbolt	4	4	6750	1D10 physical damage to 'runner	Core
+Anti-personnel (Black ICE)	Hellhound	6	6	10,000	Tracks target, waits, causes heart attack (2D10)	Core
+Anti-personnel (Black ICE)	Homewrecker	5	4	8000	High-powered Firestarter	Brainware Blowout
+Anti-personnel (Black ICE)	Jack Attack	3	3	6000	'Runner can't log off for 1D6 turns	Core
+Anti-personnel (Black ICE)	King Trail	3	2	3500	Leaves glowing trail behind 'runner for 3D6 turns	Rache Bartmoss' Guide to the Net
+Anti-personnel (Black ICE)	Knockout	4	3	6250	Causes coma for 1D6 hours	Core
+Anti-personnel (Black ICE)	Liche	4	4	7250	Erases 'runners memory and over-writes personality	Core
+Anti-personnel (Black ICE)	Mastiff	5	6	12000	Tracks & tags target, does 1D6 damage and reduces INT 1D6	Brainware Blowout
+Anti-personnel (Black ICE)	Neural Blade	3	4	6750	1D6 physical damage to target	Brainware Blowout
+Anti-personnel (Black ICE)	Pepe Le Pue	6	5	7750	Reduces 'runners INT and REF for 1D6+1 turns	Rache Bartmoss' Guide to the Net
+Anti-personnel (Black ICE)	Psychodrome	4(5)	11	14000	Unconscious for 1D6 hours, scares victim	Chromebook 1
+Anti-personnel (Black ICE)	Red-Out	5	4	6750	Paralyses 'runner for 1D6 turns	Chromebook 4
+Anti-personnel (Black ICE)	Shock.r	4	5	6300	Freezes 'runner for 1D6 turns	Brainware Blowout
+Anti-personnel (Black ICE)	Spazz	4	3	6250	Halves 'runners REF for 1D6 turns	Core
+Anti-personnel (Black ICE)	Stationery	4	6	10000	Prevents 'runner from moving for 5 turns	Chromebook 3
+Anti-personnel (Black ICE)	Stun	3	3	6000	Freezes 'runner for 1D6 turns	Core
+Anti-personnel (Black ICE)	Sword	3	4	6250	1D6 physical damage to target	Core
+Anti-personnel (Black ICE)	The Audio Virus	5	5	8000	Reduces INT and REF until 'runner destroys program	Chromebook 4
+Anti-personnel (Black ICE)	Threat	5	6	7000	Makes 'runner so nervous he jacks out	Chromebook 3
+Anti-personnel (Black ICE)	TKO 2.0	4	3	6250	Causes coma for 1D6 hours	Brainware Blowout
+Anti-personnel (Black ICE)	Werewolf	6	6	13,000	Invisible Hellhound	Rache Bartmoss' Guide to the Net
+Anti-personnel (Black ICE)	Zombie	5	4	7500	Reduces INT 1D6/turn, making 'runner mindless	Core
+Multi-purpose	A Picture's Worth	2	6	1200	Hides data within VRs	Chromebook 4
+Multi-purpose	Al Boon	1D6	7	3600	Goes through Gates, does 1D6 damage to Walls & programs	Brainware Blowout
+Multi-purpose	Black Sky	5	8	4480	Hides 'runner in a cloud which attacks programs with "lightning"	Chromebook 3
+Multi-purpose	Blink	5	7	1500	1D6 damage to Walls and programs, goes through Gates. 50% rel	Brainware Blowout
+Multi-purpose	Dummy	1	2	450	Fake, disguisable program	Chromebook 3
+Multi-purpose	Evil Twin	8	7	2700	Combination Shield/Krash	Chromebook 3
+Multi-purpose	IGOR	4	7	4800	On-line flunky	Chromebook 4
+Multi-purpose	Lightning Bug	2	6	1540	6 "bugs" that kill ICE before it can attack	Rache Bartmoss' Guide to the Net
+Multi-purpose	Omnivore	3	8	18500	Derezzes programs, fries CPUs, temporarily reduces INT by 2D6	Chromebook 3
+Multi-purpose	Scribe	6	8	not sold	Stops and disassembles programs for copying. Program roll 47+	Chromebook 4
+Multi-purpose	Wolfpack	6	8	15200	Does 1D6 damage to ICE/Demon STR, 1D10 damage to 'runners	Chromebook 3
+Controllers	Crystal Ball	4	1	140	Operates video cameras, remote sensors, etc	Core
+Controllers	Dee-2	3	1	130	Operates robots, cleaning machines, autofactories, etc	Core
+Controllers	Genie	5	1	150	Operates doors, elevators	Core
+Controllers	Hotwire	3	1	130	Operates remote vehicles	Core
+Controllers	Knevil	4	3	220	Limited AI vehicle controller, no safeguards	Chromebook 3
+Controllers	News At	8	4	1	140        Allows access to Data Terms & Screamsheets via the Net	Core
+Controllers	Open Sesame	3	1	130	Weaker program to operate doors, elevators	Core
+Controllers	Phone Home	5/2	1	150	Can place/receive calls while in the Net, can intercept at STR 2	Core
+Controllers	Rockerbit	4	2	200	Limited AI microphone/voxbox controller, broadcast at preset time	Chromebook 3
+Controllers	Soundmachine	4	1	140	Controls mikes, speakers, vocoders, etc	Core
+Controllers	Terminator	4	2	260	Control terminals	Chromebook 3
+Controllers	Viddy Master	4	1	140	Allows control of videoboards	Core
+Controllers	WAD Controller	2	1	150	Difficulty 10-35 to patch into signal	Chromebook 3
+Utilities	Alias	6	2	160	Replaces file name with false one	Core
+Utilities	Backup	4	1	140	Used to copy programs	Core
+Utilities	Baedeker's Net Map	2	1	130	Routes calls public 2 or 3 dataterm numbers. +3 System Know	Brainware Blowout
+Utilities	Bakdoor	3	2	600+	Routes link through at least one private system	Brainware Blowout
+Utilities	Breadcrumbs	4	4	290	Finds new LDL link routes (legally), 1 round per uplink or LDL	Rache Bartmoss' Guide to the Net
+Utilities	Cartographer	6	3	200	STR vs CPU INT/2 for map of data fort, must be run inside the fort	Chromebook 3
+Utilities	Databaser	8	2	180	Stores up to 10,000 pages per file	Core
+Utilities	Dolphin Programs	3	5	310	Clean Pacifica of junk data	Rache Bartmoss' Guide to the Net
+Utilities	ElectroLock	7	2	170	Locks files at STR 3	Core
+Utilities	Expert Schedule An	4	3	250+	Skims files at 1MU per turn. Shelf life of a month	Brainware Blowout
+Utilities	Filelocker	4	1	140	Locks files with code word, equal to STR 5 Code Gate	Core
+Utilities	File Packer	4	1	140	1/2 MU size, 2 turns to unpack	Core
+Utilities	Flare Gun	2	2	300	Message travels 3 spaces per turn for 2D6 turns	Chromebook 3
+Utilities	Flip Switch 2.0	10	0	225	Flip Switch controller, -5 Net Initiative when active	Chromebook 3
+Utilities	Flip Switch 3.0	10	0	250	Flip Switch glogo controller, 3 settings	Brainware Blowout
+Utilities	GateMaster	5	1	150	Anti-virus, detects & destroys Virizz & Viral 15	Core
+Utilities	Guest Book	4	2	200	Detects 'runners within 2 squares, treat as STR 3 Code Gate	Chromebook 4
+Utilities	Instant Replay	8	2	180	Records 'runners trip	Core
+Utilities	Microtech AI Interface	2	4	330	Pseudo-AI that scans files looking for keywords	Brainware Blowout
+Utilities	Multinetter	10	20	2000	Allows multiple 'runners to run through one computer	Chromebook 3
+Utilities	Multi-Tasker	5	6	1140	Extra actions on mainframes	Rache Bartmoss' Guide to the Net
+Utilities	Mystery Box	5	4	300	Searches for and copies programs from files	Brainware Blowout
+Utilities	NetMap	4	1	150	Major region locator map, +2 to System Knowledge	Core
+Utilities	Newsgroup Filter	4	4	200	Goes out and skims news and interest groups for specified info	Brainware Blowout
+Utilities	Padlock	4	2	160	Access code needed to log onto deck	Core
+Utilities	Re-Rezz	3	1	130	Recompiles damaged programs and files	Core
+Utilities	R&D Protocol Files	4	3	250+	Skims R&D files at 1MU per turn. Shelf life of two weeks	Brainware Blowout
+Utilities	Shredder Uplink	5	3	250	Reconstructs files in the Trash buffer	Brainware Blowout
+Utilities	Translator	2000	4	2	240        Takes pictures to make virtual objects	Chromebook 4
+Utilities	Zetatech Installer	1	1	300	Compresses programs to half size but reduces Speed by 1	Brainware Blowout
+Demons (program carriers)	Afreet II	3	4	1160	Carries 3 programs	Core
+Demons (program carriers)	Balron II	5	5	1240	Carries 4 programs	Core
+Demons (program carriers)	Imp II	3	3	1000	Carries 2 programs	Core
+Demons (program carriers)	Succubus II	4	4	1200	Carries 4 programs	Core
+Demons (program carriers)	Thug	3	6	10440	Permanent subroutines, 1D6 damage to programs and 'runners	Chromebook 3
+Demons (program carriers)	Vampyre II	6	7	2300	Can absorb up to 6 programs	Chromebook 1
+Daemons	Boardwalk	3	7	1080	Records messages and conversation in admin/budget database	Brainware Blowout
+Daemons	Cockroach	5	7	1600	Eats files, turns them into more cockroaches	Brainware Blowout
+Daemons	Cream Pie	7	7	1715	Carries 3 programs (Poison Flatline, Killer IV, & Murphy)	Brainware Blowout
+Daemons	Deep Thought	3	7	1080	Records messages and conversation in research database	Brainware Blowout
+Daemons	Eavesdropper	3	6	1365	Carries Databaser. Records messages and conversation in system	Brainware Blowout
+Daemons	Fait Accompli	3	7	570	Subtly messes up project files	Brainware Blowout
+Daemons	False Echo	2	6	380	Triggers false system alerts	Brainware Blowout
+Daemons	Gremlins	4	7	7000	Produces more gremlins and randomly shoots off programs	Brainware Blowout
+Daemons	I Spy	3	6	400+	Commercial version of Eavesdropper	Brainware Blowout
+Daemons	Incubator	2	6	760	Reproduces other programs	Brainware Blowout
+Daemons	Pattel's Virus	6	7	2200	Weakens 1 type of ICE	Brainware Blowout
+Daemons	Skivviss	4	7	1320	Inflates project costs, so that they get cancelled	Brainware Blowout
+Ambushes	Chimera	5	4	100,000	Invisible anti-demon. If undetected it gets a free turn to act	Brainware Blowout
+Systemware	Cloak	6	5/cpu	4000/cpu	Cloaks an entire data fort. Neutralizes 1 INT/CPU	Rache Bartmoss' Guide to the Net
+Systemware	Dazzler	5	14	14800	Disguised VR "cell" with trace, diff 15-25 Interface roll to detect	Chromebook 3
+Systemware	Monitor	4	7	950	Roving internal Net security	Rache Bartmoss' Guide to the Net
+Systemware	Panzer	8	7	20000	Monitor that does 1D6 damage to 'runners and programs	Brainware Blowout
+Systemware	Pocket VR	4	13	13000	Disguised VR "cell" with trace, diff 15-25 Interface roll to detect	Brainware Blowout
+Systemware	Too Many Doors	3	3	1000	Gives 'runner a choice of doors, disconnected if wrong one chosen	Brainware Blowout
+Data Walls	Data Wall	1-10	-	1000/level	Basic Data Wall. STR = CPUs+0 to +9 (max 10)	Core
+Data Walls	Data Wall 2.0	+1	-	1000	Flashy Data Wall. STR = CPUs+1	Brainware Blowout
+Data Walls	Wall of Static	+2	-	2000	Flashy Data Wall. STR = CPUs+2	Brainware Blowout
+Data Walls	Crystal Wall	+3	-	3000	Flashy Data Wall. STR = CPUs+3	Brainware Blowout
+Data Walls	Fire Wall	+4	-	4000	Flashy Data Wall. STR = CPUs+4	Brainware Blowout
+Data Walls	Reinforced Wall	+4	-	4000	Flashy Data Wall. STR = CPUs+4	Brainware Blowout
+Data Walls	Rock is Strong	+5	-	5000	Flashy Data Wall. STR = CPUs+5	Brainware Blowout
+Upgraded Data Walls	Anti-Program Wall	1-5	-	4800+	Attacks Intrusion programs as Killer, +160eb/STR	Rache Bartmoss' Guide to the Net
+Upgraded Data Walls	Anti-Personnel Wall	1-5	-	30000+	Attacks 'runners, 2-3 Stun, 4 Spazz, 5 Hellbolt, +1000eb/STR	Rache Bartmoss' Guide to the Net
+Upgraded Data Walls	Laser Wire	+2/2	-	34000	1D6 damage to 'runner (STR 2), goes inert after 3 rounds	Brainware Blowout
+Upgraded Data Walls	Razor Wire	+3/3	-	36000	2D6 damage to 'runner (STR 3), goes inert after 3 rounds	Brainware Blowout
+Upgraded Data Walls	Shotgun Wire	+5/5	-	40000	2D6 damage to 'runner (STR 5), goes inert after 3 rounds	Brainware Blowout
+Upgraded Data Walls	Wall of Ice	+6/6	-	44000	4D6 damage to 'runner (STR 6), goes inert after 3 rounds	Brainware Blowout
+Upgraded Data Walls	Superior Net Barrier	+1	-	300,000	Tighter coding makes them stronger, difference easily noted	Brainware Blowout
+Code Gates	Code Gates	1-10	-	1000/level	Basic Code Gates. Many variations exist (Brainware Blowout)	Core
+Code Gates	Cortical Scanner	5	-	20000	Uses a brainwave ID scanner. 3 Interface rolls needs to pass	Brainware Blowout
+Code Gates	Endless Corridor	4	4	8000	Requires two passwords. +3 diff to crack second password	Brainware Blowout
+Code Gates	Encryp Breakthrough	+1	-	250,000	Tighter coding makes them stronger, difference easily noted	Brainware Blowout
+Code Gates	Haunting Inquisition	8/6	8	80000	If you fail to get past it launches Psychodrome (STR 6)	Brainware Blowout
+Code Gates	Mazer	7	-	7000	Code Gate variant	Brainware Blowout
+Code Gates	Nerve Labyrinth	6/4	NA	50000	If you fail to get past it does 4D6 damage to the 'runner (STR 4)	Brainware Blowout
+Code Gates	Shrouded Gate	1-10	4	3000+	Makes a Code Gate invisible. +1000eb/1 STR	Rache Bartmoss' Guide to the Net
+Code Gates	Tutor	3/5	NA	50000	Easy to crack, but tags 'runner so that ICE can break link (STR 5)	Brainware Blowout
+Transportation	Trailer Hitch	1	3	300	Adds 20% extra MU, Speed -1	Rache Bartmoss' Guide to the Net
+Transportation	18 Wheeler	1	4	500	Doubles remaining memory (MU-4), Speed=1	Rache Bartmoss' Guide to the Net
+Rache Bartmoss's specials	Memorial ICEbreaker	6	2	1500	Hold 4 programs like a Demon, but each program has full strength	Brainware Blowout
+Rache Bartmoss's specials	Bone	4	4	270	Attracts "Dog" programs from all over	Rache Bartmoss' Guide to the Net
+Rache Bartmoss's specials	Pirate Uplink	5	7	not sold	Alerts LDLs to presence of illegal calls	Rache Bartmoss' Guide to the Net
+Rache Bartmoss's specials	Rache's SeeYa	6	2	not sold	Prog 15+. IDs Icon as either prog, 'runner, or AI	Rache Bartmoss' Guide to the Net
+Rache Bartmoss's specials	Rice Burner	2+	NA	not sold	+1 to Net movement, but halves deck MU	Rache Bartmoss' Guide to the Net
+Rache Bartmoss's specials	SideWalker	3	3	not sold	Allows you to walk on the sides of the Olympia sidewalks	Rache Bartmoss' Guide to the Net
+Specials	Lunch Money™	3	7	145000	Compiler (assassin to kill it), 1D6 physical damage to the 'runner	Brainware Blowout
+Data fortress construction	Antiquated Routines	NA	NA	50000	Circa 2013 interface. All 'runner Initiative rolls at -2	Brainware Blowout
+Data fortress construction	Bizarre Encryption	NA	NA	10000	All system data is encrypted (STR 10 Gate), 1-2 hrs to decode	Brainware Blowout
+Data fortress construction	Blood Cat	10/5	NA	300,000	INT 6 pseudo-AI, STR 5 attacks vs 'runners and programs	Brainware Blowout
+Data fortress construction	Tesseract Construction	NA	NA	100,000	Escher style data fort, -3 to 'runner Initiative until use to it	Brainware Blowout
+ICE upgrades	Black ICE QA	+2	NA	250,000	Money poured into programmers for optimizing its Black ICE (+2)	Brainware Blowout
+Ambushes	Trap!	4x3	NA	200,000	3 Asp programs hidden in a file or node that attack if undetected	Brainware Blowout
+ICE upgrades	Security Optimization	+1	NA	250,000	All ICE upgraded to the latest version (+1 STR)	Brainware Blowout

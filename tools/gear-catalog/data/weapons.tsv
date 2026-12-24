@@ -15,12 +15,12 @@ Melee	Entrenching Tool	MEL	0	L	C	2D6	NA	NA	NA	1m	50eb	Neo Tribes	Folding shovel;
 Melee	Excalibur Nightstick (basic)	MEL	0	J	P	2D6+3	NA	NA	VR	1m	80eb	Protect & Serve	Police baton with a built-in taser (Stun, 8 charges) and mace sprayer (6 doses).
 Melee	IMI "Chainknife"	MEL	0	J	P	2D6+1	NA	NA	VR	1m	120eb	Chromebook 2	Powered saw-knife; halves armor SP and wears it down.
 Melee	Kendachi M-33 Powersword	MEL	0	L	R	4D6	NA	NA	VR	1m	860eb	Chromebook 1	Vibrating monoblade.
-Melee	Kendachi Mono-Two	MEL	+1	J/N	P/R	2D6/4D6	NA	NA	VR	1m	650/700eb	Chromebook 1	Knife that extends to sword length.
-Melee	Kendachi MonoKatana	MEL	+1	N	R	4D6	NA	NA	VR	1m	600eb	Core	Monoblade: armor counts at half.
-Melee	Kendachi Monoknife	MEL	+1	P	P	2D6	NA	NA	VR	1m	200eb	Core	Monoblade: armor counts at half.
-Melee	Kendachi Monosword Cane	MEL	+1	L	P	3D6	NA	NA	VR	1m	255eb	Solo of Fortune 2	
-Melee	Kendachi Monowhip	MEL	0	J	P	2D6	NA	NA	ST	1-3m	350eb	Chromebook 2	
-Melee	Kendachi Monowire	MEL	-	-	P	3D6	NA	NA	-	-	60eb/meter	Chromebook 2	Trap wire; armor counts at one third.
+Melee	Kendachi Mono-Two	MEL	+1	J/N	P/R	2D6/4D6	NA	NA	VR	1m	650/700eb	Chromebook 1	Knife that extends to sword length. Monoblade: soft armor counts at 1/3 SP, hard armor at 2/3.
+Melee	Kendachi MonoKatana	MEL	+1	N	R	4D6	NA	NA	VR	1m	600eb	Core	Monoblade: soft armor counts at 1/3 SP, hard armor at 2/3.
+Melee	Kendachi Monoknife	MEL	+1	P	P	2D6	NA	NA	VR	1m	200eb	Core	Monoblade: soft armor counts at 1/3 SP, hard armor at 2/3.
+Melee	Kendachi Monosword Cane	MEL	+1	L	P	3D6	NA	NA	VR	1m	255eb	Solo of Fortune 2	Monoblade: soft armor counts at 1/3 SP, hard armor at 2/3.
+Melee	Kendachi Monowhip	MEL	0	J	P	2D6	NA	NA	ST	1-3m	350eb	Chromebook 2	Monoblade: soft armor counts at 1/3 SP, hard armor at 2/3.
+Melee	Kendachi Monowire	MEL	-	-	P	3D6	NA	NA	-	-	60eb/meter	Chromebook 2	Trap or garrote wire. Monoblade: soft armor counts at 1/3 SP, hard armor at 2/3.
 Melee	Mystic Technologies Nunchaku/Blade	MEL	0	L	P	as nunchaku/sword	NA	NA	ST	1m	200eb	Solo of Fortune 2	Staff with an extending blade.
 Melee	Mystic Technologies Spring Knife	MEL	0	P	C	1D6	NA	NA	ST	5m	125eb	Chromebook 2	Blade can be fired.
 Melee	Nomad Smartwhip	MEL	0	J	C	1D6+2+STR	NA	NA	ST	1-3m	600eb	Neo Tribes	Needs interface plugs and a machine link.
@@ -87,7 +87,7 @@ Medium handguns	Colt Alpha-Omega Competition Pistol	P	+2	J	C	2D6+2 or 2D6+3	10	2
 Medium handguns	Colt Enforcement 10 Sidearm	P	+1	J	C	2D6+3 (10mm)	14	2	VR	50m	550eb (+550eb smartchipped)	Corpbook 3	
 Medium handguns	Dai Lung Streetmaster	P	0	J	E	2D6+3 (10mm)	12	2	UR	50m	200eb	Core	
 Medium handguns	FN Browning "3-Spot" Machine Pistol	P	+1	J	C	2D6+3 (10mm)	24	3	ST	50m	425eb	Rough Guide UK	
-Medium handguns	Fashion Gun 93	P	0	P	E	2D6+1 (9mm)	7	2	UR	25m	35-40eb	Solo of Fortune	
+Medium handguns	Fashion Gun 9	P	0	P	E	2D6+1 (9mm)	7	2	UR	25m	35-40eb	Solo of Fortune	Blackhand's spells it "Fashion Gun 93".
 Medium handguns	Federated Arms X-9mm	P	0	J	E	2D6+1 (9mm)	12	2	ST	50m	300eb	Core	Common Solo sidearm.
 Medium handguns	Glock Thirty Machine Pistol	P	+2	J	C	2D6+3 (10mm)	20/30	1/3	VR	50m	705eb	Chromebook 1	
 Medium handguns	Goncz-Taurus Pistol	P	0	J	E	2D6+1 (9mm)	15	2	ST	50m	200-275eb	Chromebook 1	Select-fire version: SMG -1, 15/30 shots, ROF 2/10, 300-400eb.
@@ -104,7 +104,7 @@ Medium handguns	Sci Fi Starrior 4	P	0	J	E	2D6+1 (9mm)	12	2	UR	50m	60eb	Solo of F
 Medium handguns	Stein & Wasserman "Tri-Star" Revolver	P	0	J	C	Varies (.410ga)	6	2	ST	50m	275eb	Chromebook 2	
 Medium handguns	Sternmeyer P-41 Autoloading Pistol	P	0	J	C	2D6+3 (10mm)	12	2	VR	50m	425eb	Corpbook 1	
 Medium handguns	Stolbovoy St-2 Pistol	P	0	J	C/R	2D6+3 (10mm)	14	2	VR	50m	450eb (850eb smartchipped)	Corpbook 3	
-Medium handguns	Surprising Stranger	P	0	P	E	2D6+3 (10mm)	4	2	ST	25m	15-50eb	Solo of Fortune	Holdout gun.
+Medium handguns	Surprising Stranger	P	0	P	E	2D6+3 (10mm)	4	2	ST	25m	15-50eb	Solo of Fortune	Blackhand's (1995, newest) value; the older Solo of Fortune errata says 2D6+2.
 Medium handguns	Teen Dreem	P	-1	J	E	2D6+1 (9mm)	10	2/10	UR	50m	36eb	Solo of Fortune	Can melt on full auto.
 Medium handguns	Texas Arms Model-351 Gyrojet Pistol	P	0	J	C/P	2D6+1 (9mm gyro)	8	2	UR	50m	420eb	Deep Space	
 Medium handguns	Towa Manufacturing Type-13 Police Pistol	P	+2	J	P	2D6+3 (10mm)	12	2	VR	50m	500eb	Pacific Rim	
@@ -147,7 +147,7 @@ Submachineguns	Beretta 1010 Machine Pistol	SMG	-2	J	C	2D6+3 (10mm)	30	15	ST	100m
 Submachineguns	Beretta M-24 Advanced Submachine Gun	SMG	+2	L	P	2D6+1 (9mm)	50	25	VR	200m	350eb (1250eb smartchipped)	Corpbook 2	
 Submachineguns	Heckler & Koch MP-2013	SMG	+1	J	C	2D6+3 (10mm)	35	32	ST	200m	450eb	Core	Built-in silencer.
 Submachineguns	IMI "Gamdaii"	SMG	+2	N	E	2D6+3 (10mm)	35	25	VR	200m	950eb	Solo of Fortune 2	
-Submachineguns	Malorian Arms Sub-Flechette Gun	SMG	+2	J	C	1D6x1D6	10/30	3/35	VR	200m	795eb	Chromebook 1	
+Submachineguns	Malorian Arms Sub-Flechette Gun	SMG	+2	J	C	1D6x1D6	10/30	3/35	VR	200m	795eb	Chromebook 1	Each hit: roll 1D6 penetrators, each 1D6 damage, armor counts at 1/4, all to one location.
 Submachineguns	Militech 10 Submachine Gun	SMG	+1	J	E	2D6+3 (10mm) or 2D6+2 (.45)	30	20	ST	200m	455eb	Chromebook 1	
 Submachineguns	Militech Viper Submachinegun	SMG	0	J	P	2D6+3 (10mm)	40	30	VR	200m	600eb	Corpbook 2	
 Submachineguns	Mustang Arms ARS-5SC Submachinegun	SMG	+1	J	C	2D6+3 (10mm)	40	3/40	VR	100m	600eb (1200eb smartchipped)	Corpbook 3	
@@ -157,7 +157,7 @@ Submachineguns	CCMMC Tuzi-7	SMG	-2	J	P	3D6 (11mm)	30	15	ST	100m	125eb	Pacific Ri
 Submachineguns	Chadran Arms City Reaper	SMG	0	L	P	3D6 (11mm)	40	20	VR	200m	950eb	Interface Magazine	Over-under with a 12ga shotgun (4D6, 10 shots).
 Submachineguns	Heckler & Koch MPK-11	SMG	0	L	C	4D6+1 (12mm)	30	20	ST	200m	700eb	Core	Converts to carbine or grenade-launcher mount.
 Submachineguns	Heckler & Koch MPK-2020	SMG	+2	L	P	4D6+1 (12mm)	60	30	ST	200m	750eb	Rough Guide UK	Built-in laser sight.
-Submachineguns	Ingram MAC 14	SMG	-2	L	E	4D6+1 (12mm)	40	10	ST	200m	650eb	Core	
+Submachineguns	Ingram MAC 14	SMG	-2	L	E	4D6+1 (12mm)	40	10	ST	200m	650eb	Core	Blackhand's (1995, newest) clip size; the core book says 20.
 Submachineguns	Sternmeyer SMG-21	SMG	-1	L	E	3D6 (11mm)	30	3/15	VR	200m	500eb	Core	
 Shotguns	Arasaka WCAA "Rapid Assault Shot 12"	SHT	-1	N	C	4D6 (12ga/00)	20	2/10	ST	50m	900eb	Core	Arasaka's auto-shotgun.
 Shotguns	CCMMC Qi-15	SHT	-2	N	P	4D6 (12ga/00)	15	2/10	ST	50m	150eb	Pacific Rim	
@@ -179,7 +179,7 @@ Assault rifles	Arasaka WAA Bullpup Assault Weapon	RIF	+1	N	C	5D6 (5.56mm)	15/30	
 Assault rifles	CCMMC Jinhua M-9	RIF	0	N	P	6D6+2 (7.62mm)	35	1/25	ST	400m	125eb	Pacific Rim	
 Assault rifles	Chadran Arms Jungle Reaper	RIF	+1	N	P	5D6 (5.56mm)	60	20	VR	400m	1550eb	Interface Magazine	Over-under with a 25mm grenade launcher.
 Assault rifles	Colt M-18 Assault Weapon	RIF	+1	N	C	5D6 (5.56mm)	35	3/30	VR	400m	750eb	Corpbook 3	
-Assault rifles	Darra-Polytechnic M-9 Assault Rifle	RIF	0/-1	N/L	P	4D6+2 (5.5mm)	40	2/25	ST	200m	300eb	Chromebook 1	
+Assault rifles	Darra-Polytechnic M-9 Assault Rifle	RIF	0/-1	N/L	P	4D6+2 (5.5mm)	40	2/25	ST	200m	300eb	Chromebook 1	Hollow-point ammo 45eb per 100, sold only on the Pacific Rim.
 Assault rifles	FN-RAL Heavy Assault Rifle	RIF	-1	N	C	6D6+2 (7.62mm)	30	3/30	VR	400m	600eb	Core	Standard NATO rifle.
 Assault rifles	Federated Arms Light Assault 15	RIF	0	N	C	5D6+3 (7mm)	30	3/25	VR	400m	400eb (700eb smartchipped)	Chromebook 1	+1 WA on 3-round bursts.
 Assault rifles	Fabrica de Armes M-2012	RIF	+2	N	P	5D6+3 (6.5mm)	30	1/4	VR	400m	1400eb	Solo of Fortune	
@@ -195,7 +195,7 @@ Assault rifles	Towa Manufacturing Type-20 Advanced Infantry Combat Weapon	RIF	+2
 Assault rifles	Towa Manufacturing Type-99 Assault Rifle	RIF	+1	N	P	5D6 (5.56mm)	35	3/30	ST	400m	1500eb	Pacific Rim	
 Sniper rifles	Arasaka WSSA Sniper System	RIF	+5	N	P	6D6 (3.5mm)	40	2	VR	600m	2400eb	Solo of Fortune 2	WA includes smartchipping.
 Sniper rifles	Barrett M-90 Sniper Rifle	RIF	+3	N	R	6D10 (12.7mm)	10	1	VR	1000m	1500eb	Home of the Brave	
-Sniper rifles	Barrett-Arasaka Light 20mm	HVY	0	N	R	4D10 (20mm)	10	1	VR	450m	2000eb	Core	Cyberpsycho hunter's favorite; damages armor 2 SP per hit.
+Sniper rifles	Barrett-Arasaka Light 20mm	HVY	0	N	R	4D10AP (20mm)	10	1	VR	450m	2000eb	Core	Cyberpsycho hunter's favorite; damages armor 2 SP per hit.
 Sniper rifles	FR-F6	RIF	+3	N	P	6D6+2 (7.62mm)	10	2	ST	500m	1100eb	Eurosource	
 Sniper rifles	Nomad 15mm "Long Rifle"	RIF	+1	N	P	7D10 (15mm)	9	1	ST	900m	3000eb	Neo Tribes	
 Sniper rifles	Remington Gyro-Sniper Rifle	RIF	+2	N	P	7D6AP (18mm gyrojet)	6	1	ST	600m	1000eb	Protect & Serve	
@@ -211,7 +211,7 @@ Other rifles	Nomad .357 Magnum Lever-Action Carbine	RIF	+2	L	C	2D6+3 (.357)	9	2	
 Other rifles	Nomad .44 Magnum Lever-Action Rifle	RIF	+1	L	C	4D6+2 (.44)	8	2	VR	200m	650eb	Neo Tribes	
 Other rifles	Nomad 7.62mm Bolt-Action Rifle	RIF	+2	N	C	6D6+2 (7.62mm)	6	1	VR	400m	500eb	Neo Tribes	
 Other rifles	Polymer One-Shot Cannon	RIF	-2	L	C	4D6+2 (13mm)	1	1	UR	100m	90eb	Chromebook 2	
-Other rifles	Stein & Wasserman Model F "Cyborg Assault" Weapon System	RIF	0	L	P	Varies (13mm)	8	1	VR	100m	1650eb	Chromebook 1	Psycho-squad favorite; loads mixed ammo.
+Other rifles	Stein & Wasserman Model F "Cyborg Assault" Weapon System	RIF	0	L	P	Varies (13mm)	8	1	VR	100m	1650eb	Chromebook 1	HEP and API rounds about 45eb per dozen, acid shells 20eb per dozen.
 Other rifles	Tsunami Arms Ramjet Rifle	RIF	+4	N	P	Varies (8.5mm ramjet)	9	3	VR	800m	1230eb	Chromebook 2	
 Machineguns	Constitution Arms Cyclone Squad Support Weapon	HVY	+1	N	P	6D6+2 (7.62mm)	100	35	VR	500m	1200eb	Protect & Serve	
 Machineguns	Constitution Arms Deluge Crowd Control Weapon	HVY	0	N	P	1-2 pts + drug	400	35	ST	60m	800eb	Protect & Serve	
@@ -238,7 +238,7 @@ Heavy weapons	M-212 Grenade Launcher	HVY	+1	N	P	Varies (40mm)	8	2	VR	200m	500eb	
 Heavy weapons	Militech "Cowboy" U-55 Grenade Launcher	HVY	0	N	P	Varies (25mm)	12	3	ST	150m	900eb	Corpbook 2	
 Heavy weapons	Militech AM-3 "Anti-Matter Rifle"	HVY	0/+1	N	R	9D10 (30mm)	5	1	ST	1600m	6000eb	Chromebook 2	
 Heavy weapons	Militech Hotshot L-ATGM	HVY	+2	N	P	12D10AP (HEAT)	1	1	VR	500m	2500eb	Home of the Brave	4m burst radius.
-Heavy weapons	Militech Mini-Grenade Launcher (pump)	HVY	-1	L	C	Varies (25mm/10ga)	4	2	ST	150m	255eb	Chromebook 1	Drum model: WA 0, N, 16 shots, 475eb.
+Heavy weapons	Militech Mini-Grenade Launcher (pump)	HVY	-1	L	C	Varies (25mm/10ga)	4	2	ST	150m	255eb	Chromebook 1	Drum model: WA 0, N, 16 shots, 475eb. Mini-grenades 30eb each, HEP 40eb.
 Heavy weapons	Militech RPG-A Grenade Launcher	HVY	-2	N	R	6D10	1	1	VR	750m	1500eb	Core	Shoulder-fired rocket grenade.
 Heavy weapons	Militech Scorpion 16 Surface-to-Air Missile	HVY	-1	N	P	7D10	1	1	VR	500m	1000eb	Core	6m burst radius.
 Heavy weapons	Militech Urban Missile Launcher	HVY	+2	L	P	4D6 (missile)	12	2	ST	200m	900eb	Chromebook 2	
@@ -276,6 +276,171 @@ Mines & explosives	Antipersonnel Mine	HVY	0	J	P	4D10	1	1	VR	N/A	350eb	Core
 Mines & explosives	Antitank Mine	HVY	0	L	P	6D10AP	1	1	VR	N/A	400eb	Home of the Brave	
 Mines & explosives	C-6 "Flatfire" Plastic Explosive	HVY	0	P	P	8D10 per kg	1	1	VR	N/A	100eb per kg	Core	Timer, tripwire or signal; 5m base blast radius.
 Mines & explosives	Claymore Mine	HVY	0	L	P	4D10	1	1	ST	N/A	500eb	Home of the Brave	
-Mines & explosives	FEN Dz 25 "Det Card"	HVY	0	P	P	HE	1	1	ST	N/A	120eb	Chromebook 1	
+Mines & explosives	FEN Dz 25 "Det Card"	HVY	0	P	P	1D10, 0.25m radius	1	1	ST	N/A	120eb	Chromebook 1	Snap in half; explodes 20 seconds later. Blackhand's (1995, newest) value; the older Chromebook errata says 3D6 over 3 m.
 Mines & explosives	Militech PDU-3 Multi-Purpose Perimeter Defense Unit	HVY	0	P	P	2D6+5	1	1	ST	N/A	150eb	Chromebook 2	
 Mines & explosives	Explosives Field Kit	-	-	-	-	-	-	-	-	-	1500eb	Blackhand's	
+Light handguns	H&K P-11	P	0	J	P	4D6+1 (6mmRkt)	5	1	VR	50m	700eb	Eurosource	
+Medium handguns	Calico Assault Pistol	P	0/-1	L	C	2D6+1 (9mm)	50/100	2	VR	50m	450eb	Neo Tribes	
+Medium handguns	Beretta Plas 9 Fashion	P	-1	P	P	2D6+1 (9mm)	10	1	ST	50m	200eb	Rough Guide UK	
+Medium handguns	FN High Power	P	+1	J	C	2D6+1 (9mm)	14	2	VR	50m	150eb	Rough Guide UK	
+Medium handguns	.357Mag Revolver	P	0	J	C	2D6+3 (.357 Mag)	6	2	VR	50m	250eb	Neo Tribes	
+Medium handguns	.357Mag Autoloader	P	0	J	C	2D6+3 (.357 Mag)	8	2	VR	50m	300eb	Neo Tribes	
+Very heavy handguns	.44 Mag Revolver	P	0	J	P	4D6 (.44)	6	1	VR	50m	375eb	Neo Tribes	
+Very heavy handguns	Royal Enfield Spitfire Doubletap	P	+1	J	R	4D6+1 (12mm)	12	2	VR	50m	700eb	Rough Guide UK	
+Very heavy handguns	Nova Arms "Bronson"	P	+1	J	P	5D6 (.41ET)	6	2	VR	80m	1199eb	Solo of Fortune 2	
+Submachineguns	L2A3 Sterling	SMG	0	L	C	2D6+1 (9mm)	10/34	20	VR	200m	200eb	Rough Guide UK	
+Submachineguns	Calico Submachinegun	SMG	0	L	C	2D6+1 (9mm)	50/100	3/20	ST	200m	750eb	Neo Tribes	
+Submachineguns	H&K MPK-20	SMG	+2	L	P	4D6+1 (12mm)	60	30	ST	200m	775eb	Rough Guide UK	
+Shotguns	H&K CAWS 11	SHT	+1	N	R	4D6 (12ga)	30	10	ST	50m	800eb	Rough Guide UK	
+Shotguns	"Whippet" Scattergun	SHT	-3	J	P	4D6 (12ga)	2	2	VR	15m	200eb	Neo Tribes	
+Shotguns	Double Barrel Shotgun	SHT	0	N	C	4D6 (12ga)	2	2	VR	50m	200eb	Rough Guide UK	
+Shotguns	Sawn-off Shotgun	SHT	-1	J	C	4D6 (12ga)	2	2	VR	10m	100eb	Rough Guide UK	
+Assault rifles	L85A1	RIF	+1	N	C	5D6 (5.56)	30	20	VR	500m	500eb	Rough Guide UK	
+Assault rifles	SA-80	RIF	+2	N	P	5D6 (5.56)	30	20	VR	400m	600eb	Eurosource	
+Assault rifles	Fed Arms Light 15	RIF	0	N	C	5D6+3 (7mm)	30	3/25	VR	400m	400eb+	Chromebook 1	
+Sniper rifles	WA 2001 Sniper Rifle	RIF	+3	N	R	6D6+2 (7.62)	10	1	VR	1000m	900eb	Rough Guide UK	
+Other rifles	Nomad .357 Mag Auto	RIF	0/1	L	C	2D6+3 (.357)	30	2/3	VR	100m	400eb	Neo Tribes	
+Other rifles	Calico 9mm Rifle	RIF	+1	L/N	C	2D6+1 (9mm)	50/100	2	VR	400m	650eb	Neo Tribes	
+Machineguns	Arasaka "Crowd Control"	HVY	0	N	E	1D3+1 (1D3 hits)	500	50	ST	200m	1000eb	Live & Direct	
+Machineguns	FN-MAG Machine gun	HVY	0	N	R	6D6+2 (7.62)	100/250	30	VR	1000m	1500eb	Rough Guide UK	
+Machineguns	12.7mm (.50) Machinegun	HVY	0	N	P	6D10 (12.7)	100	10	VR	600m	2000eb	Maximum Metal	
+Heavy weapons	12.7mm (.50) Gatling	HVY	0	N	R	6D10 (12.7) (B18)	1000	100	ST	500m	6000eb	Maximum Metal	
+Heavy weapons	30mm Gatling	HVY	0	N	R	6D10AP (30 DPU)	1200	30	VR	600m	25,000eb	Maximum Metal	
+Heavy weapons	LATG 37mm	HVY	+3	N	R	6D10AP (37 DPU)	10	1	VR	800m	10,000eb	Maximum Metal	
+Heavy weapons	20-25mm Autocannon	HVY	0	N	R	8D10 (20-25) (B14)	100	10	VR	500m	3000eb	Maximum Metal	
+Heavy weapons	Vulcan 20mm Gatling	HVY	0	N	R	8D10 (20)	1000	100	VR	500m	6000eb	Maximum Metal	
+Heavy weapons	27-30mm Autocannon	HVY	0	N	R	9D10 (27-30) (B16)	100	10	VR	600m	4000eb	Maximum Metal	
+Heavy weapons	30mm ET Gatling	HVY	0	N	R	9D10AP (30 ET)	1200	30	VR	900m	37,500eb	Solo of Fortune 2	
+Heavy weapons	LATG ET 37mm	HVY	+3	N	R	9D10AP (37 ET)	10	1	VR	1200m	15,000eb	Solo of Fortune 2	
+Heavy weapons	Militech RPG-B	HVY	-2	N	R	9D10 HEAT, 4m	1	1	VR	500m	1500eb	Maximum Metal	
+Grenades	DCR HE/Smoke RG	HVY	-1	N	P	HE/Smoke	1	0.5	VR	150m	50eb	Chromebook 1	
+Grenades	DCR HEAT Rifle G	HVY	0	N	P	HEAT	1	0.5	ST	150m	100eb	Chromebook 1	
+Mines & explosives	Thermite-In-A-Tube	HVY	0	P	P	4D4 per turn for 3 turns	1	1	.	0.5m	30eb	Chromebook 4	
+Mines & explosives	Blasting Cap	HVY	0	P	P	2D10	1	1	VR	1m	5eb	Listen Up	
+Mines & explosives	Detcord	HVY	0	P	P	6D10	1	1	VR	1m	100eb per metre	Listen Up	
+Mines & explosives	Remote Vehicle Mine	HVY	-2	L	P	4D10 HEAT, 2m	1	1	VR	200m	600eb	Home of the Brave	
+Mines & explosives	Guncotton	HVY	0	P	P	3D10 per kilo	1	1	ST	3m	10eb per kg	Listen Up	
+Mines & explosives	TNT	HVY	0	P	P	4D10 per kilo	1	1	ST	3m	30eb per kg	Listen Up	
+Mines & explosives	Nitrogen Tri-iodide	HVY	0	P	P	5D10 per kilo	1	1	UR	3m	2eb per kg	Listen Up	
+Mines & explosives	Plastique	HVY	0	P	P	7D10 per kilo	1	1	VR	4m	75eb per kg	Listen Up	
+Mines & explosives	Nitroglycerine	HVY	0	P	P	3D10 per 1/4 kilo	1	1	UR	3m	24eb per kg	Listen Up	
+Mines & explosives	BOM Wire Obstacle	HVY	-1	N	P	-	1	1	VR	5m	100eb	Maximum Metal	
+Mines & explosives	BPL Plastic Obstacle	HVY	0	N	C	-	1	1	VR	10m	10eb	Maximum Metal	
+Mines & explosives	BSP Smoke Pellets	HVY	+3	N	P	5 min cloud	see note	1	VR	50m	300eb	Maximum Metal	Vehicle dispenser (1x50 charges, 1d6 per use).
+Mines & explosives	BSP Paint Pellets	HVY	+3	N	P	varies	see note	1	VR	50m	300eb	Maximum Metal	Vehicle dispenser (1x50 charges, 1d6 per use).
+Mines & explosives	BSP Pyrotechnic Pack	HVY	+3	N	P	20% chance 1D6	see note	1	VR	50m	300eb	Maximum Metal	Vehicle dispenser (1x50 charges, 1d6 per use).
+Mines & explosives	BSP Rubber Pellets	HVY	+3	N	P	1D10 stun	see note	1	VR	50m	300eb	Maximum Metal	Vehicle dispenser (1x50 charges, 1d6 per use).
+Mines & explosives	BSP Phosphorous	HVY	+3	N	P	1D6x3	see note	1	VR	50m	300eb	Maximum Metal	Vehicle dispenser (1x50 charges, 1d6 per use).
+Mines & explosives	BIM Minelet Volley	HVY	+3	N	P	4D6 (1)	see note	1	VR	50m	1000eb	Maximum Metal	Vehicle dispenser (1x50 charges, 1d6 per use).
+Mines & explosives	BSP Delayed Minelets	HVY	+3	N	P	4D6 (1)	see note	1	VR	50m	300eb	Maximum Metal	Vehicle dispenser (1x50 charges, 1d6 per use).
+Mines & explosives	BFC-3 Fletch Cloud	HVY	+9	N	P	1D10AP (1)	see note	1	VR	30m	300eb	Maximum Metal	Vehicle dispenser (1x288 charges, 4d6 per use).
+Mines & explosives	BFCWA Cloud	HVY	+5	N	P	2D10AP (2)	see note	1	VR	30m	300eb	Maximum Metal	Vehicle dispenser (1x144 charges, 2d6 per use).
+Mines & explosives	BFC-2 Fletch Cloud	HVY	+6	N	P	2D10AP (2)	see note	1	VR	25m	300eb	Maximum Metal	Vehicle dispenser (1x144 charges, 3d6 per use).
+Mines & explosives	Ripple Fletch Pack	HVY	+4	N	P	3D10AP (3)	see note	1	VR	15m	500eb	Maximum Metal	Vehicle dispenser (6x24 charges, 2d6 per use).
+Mines & explosives	BFC-4 Fletch Cloud	HVY	+3	N	P	4D10AP (4)	see note	1	VR	20m	1200eb	Maximum Metal	Vehicle dispenser (1x72 charges, 1d6 per use).
+Heavy weapons	Rheinmetall EMG-83	HVY	+2	N	R	5D10+10AP (B11)	100	1	ST	1200m	17,500eb	Maximum Metal	
+Heavy weapons	Rheinmetall EMG-84	HVY	+1	N	R	5D10+10AP (B21)	500	10	UR	1000m	25,000eb	Maximum Metal	
+Heavy weapons	1cm Rail Cannon	HVY	+2	N	R	10D10AP (10mm g)	50	2	ST	1000m	750,000eb	Maximum Metal	
+Heavy weapons	2cm Rail Cannon	HVY	+1	N	R	16D10AP (20mm g)	50	1	ST	1500m	1,500,000eb	Maximum Metal	
+Heavy weapons	3cm Rail Cannon	HVY	0	N	R	20D10AP (30mm g)	50	1/2	UR	1500m	3,000,000eb	Maximum Metal	
+Heavy weapons	4cm Rail Cannon	HVY	0	N	R	28D10AP (40mm)	50	1/2	UR	1500m	6,000,000eb	Solo of Fortune 2	
+Heavy weapons	U-barrel Micromissile	HVY	+1	L	P	4D6 (micromissile)	1	1	ST	200m	200eb	Chromebook 2	
+Heavy weapons	LAW III	HVY	-2	L	P	4D10 HEAT, 2m	1	1	VR	200m	300eb	Maximum Metal	
+Heavy weapons	Scorpion 16 SAM	HVY	-1	N	P	7D10, 6m	1	1	VR	500m	1000eb	Maximum Metal	
+Heavy weapons	Scorpion Battery	HVY	-1/12	N	P	7D10, 6m	8	2	VR	500m	1000eb	Maximum Metal	
+Heavy weapons	HLAW	HVY	-2	N	P	11D10 HEAT, 4m	1	1	VR	200m	800eb	Maximum Metal	
+Heavy weapons	Milan-C LATGM (1 shot)	HVY	+2	N	P	12D10 HEAT, 4m	1	1	VR	1000m	3000eb	Maximum Metal	
+Heavy weapons	Militech Hotshot LATGM	HVY	+2	N	P	12D10 HEAT, 4m	1	1	VR	1000m	2500eb	Maximum Metal	
+Heavy weapons	Vehicle-Mounted SAM	HVY	guided	N	P	15D10, 10m	1	1	VR	5000m	10,000eb	Maximum Metal	Guided: rolls its own to-hit.
+Heavy weapons	Homing AAMRAM	HVY	guided	N	P	17D10, 12m	1	1	VR	80km	250,000eb	Maximum Metal	Guided: rolls its own to-hit.
+Heavy weapons	Militech Anvil-2 HATGM	HVY	+2	N	P	18D10 HEAT, 4m	1	1	VR	3000m	10,000eb	Maximum Metal	
+Heavy weapons	Hellfire Laser-Guided	HVY	Var.	N	P	20D10 HEAT, 4m	1	1	VR	3000m	10,000eb	Maximum Metal	
+Heavy weapons	E-Harpoon	HVY	+1	N	R	Pen 20 & Special	1	1	ST	500m	not listed	Maximum Metal	
+Heavy weapons	2" Rocket launcher	HVY	-2	N	P	6D10, 3m	1	1	VR	500m	200eb	Maximum Metal	Rockets 100eb each.
+Heavy weapons	2.75" Rocket launcher	HVY	-2	N	P	8D10, 6m	1	1	VR	500m	500eb	Maximum Metal	Rockets 200eb each.
+Heavy weapons	3.5" Rocket launcher	HVY	-2	N	P	9D10, 8m	1	1	VR	600m	750eb	Maximum Metal	Rockets 400eb each.
+Vehicle & support weapons	75mm Recoilless	HVY	0	N	R/P	8D10HEAT, 2m	1	1	VR	500m	15,000eb	Maximum Metal	
+Vehicle & support weapons	75mm Cannon	HVY	Var.	N	R	Var. (75mm)	10	2	VR	750m	75,000eb	Maximum Metal	
+Vehicle & support weapons	75mm Low Velocity	HVY	0	N	P	Var. (75mm)	10	1	VR	600m	100,000eb	Solo of Fortune 2	
+Vehicle & support weapons	75mm ET Cannon	HVY	+1	N	R	10D10AP (10)	10	2	VR	1000m	115,000eb	Solo of Fortune 2	
+Vehicle & support weapons	90mm Cannon	HVY	0	N	R	Var. (90mm)	1	1	VR	750m	150,000eb	Maximum Metal	
+Vehicle & support weapons	105mm Recoilless	HVY	0	N	R/P	10D10HEAT, 2m	1	1	VR	800m	30,000eb	Maximum Metal	
+Vehicle & support weapons	105mm Cannon	HVY	0	N	R	Var. (105mm)	1	1	VR	1000m	250,000eb	Maximum Metal	
+Vehicle & support weapons	105mm ET Cannon	HVY	+1	N	R	15D10AP (15)	1	1	VR	1500m	375,000eb	Solo of Fortune 2	
+Vehicle & support weapons	120mm Cannon	HVY	0	N	R	Var. (120mm)	1	1	VR	1250m	500,000eb	Maximum Metal	
+Vehicle & support weapons	120mm ET Cannon	HVY	0	N	R	19D10AP (19)	1	1	VR	1900m	750,000eb	Solo of Fortune 2	
+Vehicle & support weapons	140mm Cannon	HVY	0	N	R	Var. (140mm)	1	1	VR	1500m	1,000,000eb	Maximum Metal	
+Vehicle & support weapons	140mm ET Cannon	HVY	0	N	R	24D10AP (24)	1	1	VR	2250m	1,500,000eb	Solo of Fortune 2	
+Vehicle & support weapons	80mm Mortar	HVY	0	N	P	9D10, 6m	1	1	VR	3500m	1500eb	Maximum Metal	
+Vehicle & support weapons	120mm Mortar	HVY	0	N	P	13D10, 6m	1	1	VR	6000m	5000eb	Maximum Metal	
+Vehicle & support weapons	105mm Howitzer	HVY	+1	N	P	11D10, 6m	1	1	VR	17km	100,000eb	Maximum Metal	
+Vehicle & support weapons	150mm Howitzer	HVY	+1	N	P	13D10, 6m	1	1	VR	24km	150,000eb	Maximum Metal	
+Vehicle & support weapons	200mm Howitzer	HVY	0	N	P	28D10, 8m	1	1/2	VR	20km	250,000eb	Maximum Metal	
+Vehicle & support weapons	5" Rocket launcher	HVY	-2	N	P	13D10, 15m	1	1	VR	2000m	500eb	Maximum Metal	Rockets 1000eb each.
+Vehicle & support weapons	230mm Rocket launcher	HVY	0	N	P	4D10HEAT, 45m	12	12	VR	28km	175,000eb	Maximum Metal	Rockets 2500eb each.
+Exotic weapons	Kendachi Flamer v2	EX	0	N	P	3D6x2/1D6x1	8	1	ST	8m	990eb	Maximum Metal	
+Exotic weapons	Militech Stun Knuks	EX	0	P	C	Stun -2	6	1	ST	1m	100eb	Chromebook 4	
+Exotic weapons	Pursuit Taser Webgun	RIF	0	N	C	Entangle, Stun -2	1	1	ST	25m	350eb	Chromebook 2	
+Exotic weapons	Pursuit Det-Webgun	RIF	0	N	C	Entangle, 40AP	1	1	ST	25m	450eb	Chromebook 2	
+Exotic weapons	Shock Touch Gloves	EX	0	P	C	Stun	4	1	ST	1m	120eb	Chromebook 4	
+Exotic weapons	U-barrel Sharpwire Net	EX	+2	N	P	Net	1	1	ST	10m	430eb	Chromebook 2	
+Exotic weapons	Gauss Field Projector	HVY	+2	N	R	Mag. Field	10	1	NA	ST	10000eb	Chromebook 2	
+Melee	Steel Bayonet	MEL	-2	J	C	1D6/3D6	NA	NA	VR	1m	15eb	Home of the Brave	
+Melee	SPM-2 Battleglove	MEL	-1	N	P	2D6/3D6	NA	NA	VR	1m	970eb	Pacific Rim	Used with punch attacks.
+Melee	Excalibur Taserstick	MEL	0	J	P	2D6+3/Stun	8	1	ST	1m	80eb	Protect & Serve	
+Melee	Excalibur Macestick	MEL	0	J	P	2D6+3/Mace	6	1	ST	1m	80eb	Protect & Serve	
+Martial arts weapons	Bagn Nakhs	MEL	+2	P	P	1D6/3	NA	NA	-	1m	15eb	Pacific Rim	Used with punch attacks.
+Martial arts weapons	Hyo	MEL	-2	P	C	1D6/3AP	Ref/2	NA	-	Throw	5eb	Pacific Rim	
+Martial arts weapons	Teko	MEL	0	J	C	1D6/2	NA	NA	-	1m	25eb	Pacific Rim	Used with punch attacks.
+Martial arts weapons	Tetsubishi	MEL	-1	P	C	1D6/2	NA	NA	-	Throw	3-6eb	Pacific Rim	Used with cast attacks.
+Martial arts weapons	Juji-Shuriken	MEL	0	P	C	1D6/2	NA	NA	-	Throw	2-3eb	Pacific Rim	
+Martial arts weapons	Bo-Shuriken	MEL	0	P	C	1D6	NA	NA	-	Throw	4-7eb	Pacific Rim	
+Martial arts weapons	Spiked Cestus	MEL	0	P	P	1D6	NA	NA	-	1m	20eb	Pacific Rim	Used with punch attacks.
+Martial arts weapons	Ba Zhan Shuang (dagger)	MEL	0	L	C	1D6	NA	NA	-	1m	45eb	Pacific Rim	
+Martial arts weapons	Ashiko	MEL	0	J	C	1D6	NA	NA	-	1m	28eb	Pacific Rim	Used with kick attacks.
+Martial arts weapons	Tessen (metal fan)	MEL	0	J	C	1D6+2	NA	NA	-	1m	60eb	Pacific Rim	
+Martial arts weapons	Spiked Boots	MEL	0	N	C	1D6+2	NA	NA	-	1m	20eb	Pacific Rim	Used with kick attacks.
+Martial arts weapons	Leg & Knee Spikes	MEL	0	N	C	1D6+3	NA	NA	-	1m	10-25eb	Pacific Rim	Used with kick attacks.
+Martial arts weapons	Ri Yue Hu Xing Jian	MEL	-1	J	P	1D6+3/1D6/2	NA	NA	-	1m	25eb	Pacific Rim	
+Martial arts weapons	Hambo (100cm stick)	MEL	+1	L	C	2D6	NA	NA	-	1m	30eb	Pacific Rim	
+Martial arts weapons	Jitte	MEL	0	L	C	2D6	NA	NA	-	1m	30eb	Pacific Rim	
+Martial arts weapons	Zhi Dao (thin sword)	MEL	0	L	C	2D6	NA	NA	-	1m	100-200eb	Pacific Rim	
+Martial arts weapons	Kusari-gama (sickle)	MEL	-1	L	C	2D6/3D6	NA	NA	-	2m	100eb	Pacific Rim	
+Martial arts weapons	Wu Cha (thin spear)	MEL	-1	N	P	2D6, 3D6	NA	NA	-	2m	100eb	Pacific Rim	
+Martial arts weapons	Sai	MEL	0	J	C	2D6+2	NA	NA	-	1m	20eb	Pacific Rim	
+Martial arts weapons	Manrikigusari	MEL	0	J	P	2D6+3	NA	NA	-	1m	30eb	Pacific Rim	
+Martial arts weapons	Fang Tian Ji (spear)	MEL	0	N	P	3D6	NA	NA	-	2m	95eb	Pacific Rim	
+Martial arts weapons	Kukri	MEL	0	L	P	3D6	NA	NA	-	1m	50-150eb	Pacific Rim	
+Martial arts weapons	Jiu Jie Bian	MEL	-2	L	C	3D6	NA	NA	-	2m	120eb	Pacific Rim	
+Martial arts weapons	Liu Chi Bang/Bo/6ft Stick	MEL	+1	L	C	3D6+2	NA	NA	-	2m	40eb	Pacific Rim	
+Martial arts weapons	San Jie Gun	MEL	0	N	C	3D6+2	NA	NA	-	2m	50eb	Pacific Rim	
+Martial arts weapons	3/6	MEL	0	N	C	3D6+2	NA	NA	VR	2/3m	150eb	Pacific Rim	
+Martial arts weapons	Qing Long Dao/Scimitar	MEL	-2	N	P	3D6+3	NA	NA	-	1m	250eb	Pacific Rim	
+'Borg weapons	Climber Claws	MEL	+1	N	C	1D10+Fist/Kick	NA	2	VR	1.5m	1000eb	Maximum Metal	
+'Borg weapons	2 Handed Pointed	MEL	0	N	C	3D6AP+Fist	NA	1	50%	5m	225eb	Maximum Metal	
+'Borg weapons	1 Handed Blunt	MEL	0	N	E	4D6+Fist	NA	1	15%	2m	200eb	Maximum Metal	
+'Borg weapons	1 Handed Blade	MEL	+1	N	E	4D6+Fist	NA	1	10%	2m	550eb	Maximum Metal	
+'Borg weapons	Mono PA Sword	MEL	+1	N	R	4D6 (mono)+Fist	NA	1	30%	2m	2000eb	Maximum Metal	
+'Borg weapons	2 Handed Blade	MEL	-1	N	C	6D6+Fist	NA	1	10%	3m	1000eb	Maximum Metal	
+'Borg weapons	2 Handed Blunt	MEL	-1	N	E	6D6+Fist	NA	1	15%	3m	500eb	Maximum Metal	
+'Borg weapons	Large Power Saw	MEL	-2	N	P	8D6 (1/3SP)	NA	1	VR	2m	1250eb	Maximum Metal	
+'Borg weapons	10-Gauge Pistol	P	-2	L	P	5D6 (10ga) (B15)	9	2	ST	30m	1200eb	Solo of Fortune 2	
+Exotic weapons	Dainamax Grapplefist	P	-1	-	-	1D6+2/2D6+2 crush 1	1	ST	NA	50m	1050eb	Pacific Rim	
+Light handguns	Colt .38 Detective	P	+1	J	C	1D6+2 (.38)	6	1	VR	50m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Medium handguns	C.O.P. .357 Derringer	P	0	P	C	2D6+3 (.357)	4	2	VR	50m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Medium handguns	S&W Combat Magnum	P	+1	J	C	2D6+3 (.357)	6	2	VR	50m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Medium handguns	Colt .45 "Peacemaker"	P	0	J	R	2D6+2 (.45)	6	1	VR	50m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Very heavy handguns	Llama Commanche	P	0	J	C	4D6 (.44)	6	1	ST	50m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Submachineguns	UZI	SMG	+2	J	C	2D6+1 (9mm)	30	20	VR	150m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Submachineguns	Vz61 Skorpion	SMG	+2	J	P	1D6 (.25)	20	25	VR	150m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Submachineguns	Ingram MAC 10	SMG	-1	J	C	2D6+2 (.45)	30	5	UR	150m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Submachineguns	H&K MP5 / MP5K	SMG	+1	J	C	2D6+1 (9mm)	30	20	ST	150m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Submachineguns	Thompson M1	SMG	+2	N	C	2D6+2 (.45)	30	20	VR	150m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Submachineguns	Bushmaster	SMG	0	J	R	4D6 (5.56)	30	20	ST	150m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Shotguns	CAWS	SHT	0	N	R	4D6 (00)	10	10	ST	50m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Assault rifles	FN-FAL	RIF	0	N	E	6D6+2 (7.62)	20	21	VR	400m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Assault rifles	AK-47 / AKM	RIF	0	N	E	5D6 (7.62)	30	20	VR	400m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Assault rifles	M-16A / M-16A2	RIF	+2	N	C	4D6 (5.56)	30	25	UR	400m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Assault rifles	Steyr AUG	RIF	+2	N	C	4D6 (5.56)	30	20	VR	400m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Other rifles	Winchester M70	RIF	+3	N	C	5D6+1 (.30-06)	5	1	VR	400m	about half a new equivalent	Core	20th-century gun; core gives no fixed price (pawnshop or black market).
+Vehicle & support weapons	Arasaka Combat 10 40mm cannon	HVY	0	N	R	8D6 (40mm HE)	10	1	ST	–	10,000eb	Maximum Metal	Special gun made for the Combat 10 (from the Maximum Metal errata).
