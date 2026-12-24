@@ -1,4 +1,4 @@
-category	name	cost	source
+category	name	cost	source	note
 Electronics & misc	Advanced Communications Suitcase	8000eb (800eb options)	Chromebook 1
 Electronics & misc	Alarm Removal Kit	290eb	Chromebook 1
 Electronics & misc	Auto Punchout	330eb	Chromebook 1
@@ -367,3 +367,5 @@ Entertainment	Rush multi-player adaptor	100eb	Chromebook 2
 Entertainment	Telectronics Video Wall	3500eb	Chromebook 2
 Entertainment	SegAtari Virtual Villains	150eb	Chromebook 2
 Entertainment	Scholar Home Learning System	750eb	Chromebook 2
+Lifestyle	REO Meatwagon account	250eb per month	House rule
+Lifestyle	REO Meatwagon pickup	50eb per minute	House rule	Arrives in 1D6+2 minutes; 1-2 on 1D10 and a Trauma Team shows up too, shooting
