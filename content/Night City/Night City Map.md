@@ -1,6 +1,8 @@
 ---
 title: Night City Map
 publish: true
+aliases:
+  - /Night City Map
 ---
 ## Central Night City
 

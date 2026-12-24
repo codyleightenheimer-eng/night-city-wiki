@@ -46,9 +46,15 @@ configuration:
 plugins:
   - source: "@quartz-community/obsidian-plugin-ttrpg-tools-maps"
     enabled: true
+  # Old page addresses redirect through `aliases`; keep them out of the Properties box.
+  - source: "@quartz-community/note-properties"
+    enabled: true
+    options:
+      excludedProperties:
+        - aliases
   - source: "@quartz-community/footer"
     enabled: true
     options:
       links:
-        Night City Map: https://codyleightenheimer-eng.github.io/night-city-wiki/night-city-map
+        Night City Map: https://codyleightenheimer-eng.github.io/night-city-wiki/night-city/night-city-map
         Gear Catalog: https://codyleightenheimer-eng.github.io/night-city-wiki/gear-catalog/

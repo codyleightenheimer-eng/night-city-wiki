@@ -1,5 +1,7 @@
 ---
 publish: true
+aliases:
+  - /Net 54 Bulletins
 ---
 # Net 54 bulletins
 

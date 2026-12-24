@@ -1,5 +1,7 @@
 ---
 publish: true
+aliases:
+  - /People We Know
 ---
 # People we know
 

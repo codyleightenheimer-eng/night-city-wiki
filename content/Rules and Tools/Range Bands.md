@@ -1,6 +1,8 @@
 ---
 title: Range Bands
 publish: true
+aliases:
+  - /Range Bands
 ---
 
 House rule for this campaign: gunfights use range bands instead of metres. The GM tells you which band a target is in, and you never measure.

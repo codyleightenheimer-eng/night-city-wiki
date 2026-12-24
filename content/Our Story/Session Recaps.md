@@ -1,5 +1,7 @@
 ---
 publish: true
+aliases:
+  - /Session Recaps
 ---
 # Session recaps
 

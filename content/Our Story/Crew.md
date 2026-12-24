@@ -1,5 +1,7 @@
 ---
 publish: true
+aliases:
+  - /Crew
 ---
 # The crew
 
