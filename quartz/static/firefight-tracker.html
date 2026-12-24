@@ -95,6 +95,18 @@ section{margin-bottom:22px}
 .result .tot{font-family:'Anton';font-size:28px;line-height:1.1}
 .result .tot span{color:var(--red)}
 
+/* attack */
+.bands{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+@media(max-width:520px){.bands{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.bands button{padding:4px 2px;font-size:14px;line-height:1.15;text-transform:none}
+.bands button b{display:block;font-family:'Anton';font-weight:400;font-size:20px}
+.on,.on:hover{background:var(--ink)!important;color:var(--paper)!important}
+.need{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin-top:10px;padding:6px 10px;background:var(--yel);color:#0b0b0d;border-left:6px solid var(--red)}
+.need b{font-family:'Anton';font-weight:400;font-size:26px;line-height:1.1}
+.mods{columns:2 230px;margin-top:4px}
+.mods label{break-inside:avoid}
+.mods i{font-style:normal;font-family:'Share Tech Mono';margin-left:auto;padding-right:14px}
+
 /* saves */
 #saves:empty{display:none}
 .save{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:center;border:2px solid var(--red);border-left-width:8px;background:var(--card);padding:8px 10px;margin-bottom:8px}
@@ -188,6 +200,7 @@ details summary{cursor:pointer;font-family:'Oswald';font-weight:700;text-transfo
 
 <div>
   <div id="saves"></div>
+  <section id="atk"></section>
   <section id="sel"></section>
   <section>
     <h2>Combat log <em><button class="sm" id="b-copy" style="background:transparent;color:inherit;border-color:currentColor">Copy log</button></em></h2>
@@ -195,12 +208,16 @@ details summary{cursor:pointer;font-family:'Oswald';font-weight:700;text-transfo
   </section>
   <section>
     <details class="panel" style="border-top:2px solid var(--ink)">
-      <summary>Rules this tracker uses (core rulebook pp.97–105)</summary>
+      <summary>Rules this tracker uses (core rulebook pp.97–112)</summary>
       <ul class="ref">
         <li>Initiative: 1D10 + REF + boosts (Combat Sense, Kerenzikov +1/+2, Sandevistan +3). Fast draw +3 init, −3 to hit. Ties go to the higher REF.</li>
+        <li>To hit: REF + skill + WA + 1D10 + modifiers, equal to or over the number for your weapon's reach and the target's range band (our range band house rule). Natural 10: roll again and add. Natural 1: fumble.</li>
+        <li>3-round burst: +3 when you need 20 or less, 1D6÷2 rounds hit (at least 1). Full auto: +1 per 10 rounds at Close, −1 per 10 farther out, one round hits per point over the number.</li>
+        <li>Suppressive fire: anyone in the zone rolls Athletics + REF + 1D10 against rounds ÷ zone width in metres, or takes 1D6 rounds.</li>
+        <li>Engaged (point blank): maximum damage. Each extra action in a turn is −3.</li>
         <li>Hit location 1D10: 1 head, 2–4 torso, 5 right arm, 6 left arm, 7–8 right leg, 9–0 left leg.</li>
         <li>Damage − armor SP (cover combined by the proportional rule). Head hits double what got through. Then − BTM. Anything past armor does at least 1.</li>
-        <li>AP: armor at half SP and the damage that gets through is halved. Edged weapons vs soft armor: half SP.</li>
+        <li>AP: armor at half SP and the damage that gets through is halved. AP rockets, and slugs against hard armor: half SP, damage not halved. Edged weapons vs soft armor: half SP. Mono blades: a third of soft SP, two thirds of hard.</li>
         <li>More than 8 points to a limb in one hit: limb is gone, Death save at Mortal 0. To the head: dead.</li>
         <li>Stun save every time damage is taken: 1D10 ≤ BOD − wound level penalty. Fail = out; roll again each turn to come back.</li>
         <li>At Mortal 0 or worse: Death save each turn, 1D10 ≤ BOD − Mortal level. Only stabilization stops the rolls.</li>
@@ -223,18 +240,33 @@ const PRESETS=[
   {n:'Corp guard',ref:7,bod:7,mod:0,sp:[14,18,18,0]},
   {n:'Cyber psycho',ref:10,bod:11,mod:3,sp:[10,20,20,10]},
   {n:'Bystander',ref:4,bod:4,mod:0,sp:[0,0,0,0]}];
+const BANDS=['Engaged','Close','Medium','Far','Long','Extreme'];
+const REACH={Holdout:[10,20,25,30,0,0],Short:[10,15,20,25,0,0],Mid:[10,15,15,20,25,0],Long:[10,15,15,15,20,25],Heavy:[10,15,15,15,15,20]};
+const REACHTXT={Holdout:'Holdout (30 m or less)',Short:'Short: pistol, shotgun',Mid:'Mid: SMG, bow',Long:'Long: rifle',Heavy:'Heavy (over 700 m)'};
+const CAL=[['5mm','1d6'],['6mm','1d6+1'],['9mm','2d6+1'],['10mm','2d6+3'],['11mm','3d6'],['12mm','4d6+1'],['00 shot','4d6'],['5.56','5d6'],['7.62','6d6+2'],['20mm','4d10']];
+const AMMO={n:['Normal',1,0],ap:['AP round (or slug vs soft armor)',1/2,1],apx:['AP rocket (or slug vs hard armor)',1/2,0],edge:['Edged vs soft armor',1/2,0],ms:['Mono blade vs soft armor',1/3,0],mh:['Mono blade vs hard armor',2/3,0]};
+const MODE={one:'Single shots',burst:'3-round burst',full:'Full auto',sup:'Suppressive'};
+// [key, label, value, needs aiming or a scope]
+const MODS=[['still','Target not moving',4],['m11','Moving target, REF 11–12',-3],['m13','Moving target, REF 13–14',-4],['m15','Moving target, REF 15+',-5],['sil','Target silhouetted',2],
+  ['big','Large target (vehicle)',4],['small','Small target',-4],['tiny','Tiny target',-6],['amb','Ambush',5],['ric','Ricochet or indirect fire',-5],['blind','Blinded by light or dust',-3],
+  ['turn','Turning to face target',-2],['two','Using two weapons',-3],['run','Firing while running',-3],['hip','Rifle or shotgun from the hip',-2],['tur','Turret mounted',2],['veh','On a vehicle, no turret',-4],
+  ['laser','Laser sight',1],['tscope','Targeting scope',1,1],['tele','Telescopic sight (+1 at 20, +2 at 30)',0,1],['smart','Smartgun or smartgoggles',2]];
+const FUM=['','','','','','Drops the weapon.','Weapon goes off, or hits something harmless.','Weapon jams for a turn.','Wounds themselves: use Resolve a hit on them.','Hits someone on their own side.','Hits someone on their own side.'];
 const KEY='fnff-tracker-v1';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const d10=()=>1+Math.floor(Math.random()*10);
 const uid=()=>Math.random().toString(36).slice(2,9);
 
-let S,undo=[],selId=null,hit={loc:'torso',dmg:'3d6',ap:false,edged:false,cover:0,last:null};
+let S,undo=[],selId=null,hit={loc:'torso',dmg:'3d6',ammo:'n',cover:0,last:null};
+let A={by:null,on:null,band:1,mods:{},aim:0,extra:0,called:'',cover:0,die:'',width:2,ath:0,open:false,last:null};
+const gun=()=>({skill:5,wa:0,reach:'Short',dmg:'2d6+1',ammo:'n',mode:'one',shots:1,rounds:10,rel:''});
 
 function sampleState(){
   const mk=(name,side,ref,bod,mod,sp,dmg=0)=>({id:uid(),name,side,ref,bod,mod,fast:false,sp:{head:sp[0],torso:sp[1],rarm:sp[2],larm:sp[2],rleg:sp[3],lleg:sp[3]},dmg,status:'ok',stable:false,init:null,roll:null,lost:[]});
   const c=[mk('Vex','pc',9,7,2,[0,18,18,0]),mk('Patch','pc',6,6,0,[0,14,14,0],3),mk('Jinx','pc',7,5,0,[0,10,10,0]),
     mk('Booster 1','npc',7,7,1,[0,14,14,0]),mk('Booster 2','npc',7,7,1,[0,14,14,0]),mk('Booster boss','npc',8,8,2,[10,18,18,0])];
+  c[0].w={...gun(),skill:7,wa:1,reach:'Long',dmg:'5d6',mode:'full',rounds:20,rel:'5'};c[5].w={...gun(),skill:6,reach:'Mid',mode:'burst',rel:'5'};
   return {c,round:1,cur:null,acted:[],log:[],saves:[],opt:{reroll:true,party:false,staged:true},sample:true};
 }
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
@@ -274,7 +306,7 @@ function rollInit(){
   S.sample=false;
 }
 function startTurn(c){
-  S.cur=c.id;selId=c.id;
+  S.cur=c.id;selId=c.id;setBy(c.id);
   if(c.status==='stunned')addSave(c,'recover');
   if(mortal(c)&&!c.stable&&c.status!=='dead')addSave(c,'death');
 }
@@ -303,39 +335,115 @@ function setDmg(c,d,why){
   if(c.dmg>=40&&c.status!=='dead'){c.status='dead';log(`${c.name} takes 40 damage. Dead.`)}
   if(why)log(why);
 }
+function maxDice(expr){const m=String(expr).replace(/\s/g,'').toLowerCase().match(/^(\d*)d(\d+)([+-]\d+)?$/);if(!m)return null;const x=Math.min(+(m[1]||1),30)*+m[2]+ +(m[3]||0);return {total:x,text:`${expr} at maximum = ${x}`}}
+// One round landing on c. Changes armor, wounds and saves; the caller snapshots, logs and renders.
+function land(c,o){
+  let steps=[],k=o.loc,locRoll=null;const dr=o.dr;
+  if(k==='roll'){const r=rollLoc();k=r.k;locRoll=r.r}
+  const L=LOCS.find(l=>l.k===k),am=AMMO[o.ammo]||AMMO.n;
+  steps.push(`${locRoll?`Location roll ${locRoll}: `:''}${L.n}. Damage ${dr.text}.`);
+  let sp=c.sp[k]||0;
+  if(am[1]<1){const h=Math.floor(sp*am[1]+1e-9);steps.push(`${am[0]}: armor SP ${sp} counts as ${h}.`);sp=h}
+  const cov=+o.cover||0;let stop=sp;
+  if(cov>0){stop=prop(sp,cov);steps.push(`Cover SP ${cov} with armor ${sp} (proportional): stops ${stop}.`)}
+  else steps.push(`Armor stops ${stop}.`);
+  let through=dr.total-stop,final=0;const ev=[];
+  if(through<=0){steps.push(`Nothing gets through. No damage, no stun save.`)}
+  else{
+    if(am[2]){const h=Math.floor(through/2);steps.push(`AP: ${through} through, halved to ${h}.`);through=h}
+    if(k==='head'){steps.push(`Head hit doubles it: ${through} × 2 = ${through*2}.`);through*=2}
+    const b=btm(c.bod);final=Math.max(1,through-b);
+    steps.push(`BTM −${b} (BOD ${c.bod}): ${final} damage${through-b<1?' (minimum 1)':''}.`);
+    if(S.opt.staged&&(c.sp[k]||0)>0){c.sp[k]--;steps.push(`Staged penetration: ${L.n} armor drops to SP ${c.sp[k]}.`)}
+    setDmg(c,c.dmg+final);
+    if(final>8&&k!=='torso'&&c.status!=='dead'){
+      if(k==='head'){c.status='dead';steps.push(`More than 8 to the head: killed outright.`);ev.push(`${c.name}: head wound over 8. Dead.`)}
+      else{c.lost.includes(k)||c.lost.push(k);steps.push(`More than 8 to a limb: ${L.n.toLowerCase()} severed or crushed. Death save at Mortal 0 now.`);ev.push(`${c.name} loses the ${L.n.toLowerCase()}.`);addSave(c,'death','Limb loss',0)}
+    }
+    if(c.status!=='dead')addSave(c,'stun','Took damage');
+    else S.saves=S.saves.filter(s=>s.cid!==c.id);
+  }
+  return {steps,final,L,k,stop,total:dr.total,ev};
+}
 function resolveHit(){
   const c=byId(selId);if(!c)return;
   const dr=dice(hit.dmg);if(!dr){hit.last={err:'Damage must be a number or dice like 3d6+1.'};renderSel();return}
   snap();
-  let steps=[],locRoll=null,k=hit.loc;
-  if(k==='roll'){const r=rollLoc();k=r.k;locRoll=r.r}
-  const L=LOCS.find(l=>l.k===k);
-  steps.push(`${locRoll?`Location roll ${locRoll}: `:''}${L.n}. Damage ${dr.text}.`);
-  let sp=c.sp[k]||0;
-  if(hit.ap||hit.edged){const h=Math.floor(sp/2);steps.push(`${hit.ap?'AP round':'Edged vs soft armor'}: armor SP ${sp} counts as ${h}.`);sp=h}
-  const cov=+hit.cover||0;let stop=sp;
-  if(cov>0){stop=prop(sp,cov);steps.push(`Cover SP ${cov} with armor ${sp} (proportional): stops ${stop}.`)}
-  else steps.push(`Armor stops ${stop}.`);
-  let through=dr.total-stop,final=0,staged=false;
-  if(through<=0){steps.push(`Nothing gets through. No damage, no stun save.`)}
-  else{
-    if(hit.ap){const h=Math.floor(through/2);steps.push(`AP: ${through} through, halved to ${h}.`);through=h}
-    if(k==='head'){steps.push(`Head hit doubles it: ${through} × 2 = ${through*2}.`);through*=2}
-    const b=btm(c.bod);final=Math.max(1,through-b);
-    steps.push(`BTM −${b} (BOD ${c.bod}): ${final} damage${through-b<1?' (minimum 1)':''}.`);
-    if(S.opt.staged&&(c.sp[k]||0)>0){c.sp[k]--;staged=true;steps.push(`Staged penetration: ${L.n} armor drops to SP ${c.sp[k]}.`)}
-  }
-  const name=c.name;
-  if(final>0){
-    setDmg(c,c.dmg+final,`${name} hit in the ${L.n.toLowerCase()} for ${final} (${dr.total} rolled). Now ${c.dmg}/40, ${LV[lvl(c.dmg)]||'unhurt'}.`);
-    if(final>8&&k!=='torso'&&c.status!=='dead'){
-      if(k==='head'){c.status='dead';steps.push(`More than 8 to the head: killed outright.`);log(`${name}: head wound over 8. Dead.`)}
-      else{c.lost.includes(k)||c.lost.push(k);steps.push(`More than 8 to a limb: ${L.n.toLowerCase()} severed or crushed. Death save at Mortal 0 now.`);log(`${name} loses the ${L.n.toLowerCase()}.`);addSave(c,'death','Limb loss',0)}
-    }
-    if(c.status!=='dead')addSave(c,'stun','Took damage');
-  } else log(`${name} hit in the ${L.n.toLowerCase()}, stopped by armor (${dr.total} vs SP ${stop}).`);
-  hit.last={steps,final,name,loc:L.n};
+  const r=land(c,{loc:hit.loc,dr,ammo:hit.ammo,cover:hit.cover}),ln=r.L.n.toLowerCase();
+  log(r.final?`${c.name} hit in the ${ln} for ${r.final} (${r.total} rolled). Now ${c.dmg}/40, ${LV[lvl(c.dmg)]||'unhurt'}.`:`${c.name} hit in the ${ln}, stopped by armor (${r.total} vs SP ${r.stop}).`);
+  r.ev.forEach(log);
+  hit.last={steps:r.steps,final:r.final,name:c.name,loc:r.L.n};
   S.sample=false;save();render();
+}
+
+// ---- attacks ----
+function setBy(id){A.by=id;A.mods={};A.aim=0;A.extra=0;A.called='';A.die='';A.last=null;const c=byId(id),o=byId(A.on);
+  if(c&&(!o||o.status==='dead'||o.side===c.side))A.on=(order().find(x=>x.side!==c.side&&x.status!=='dead')||{}).id||null}
+const wpn=c=>{const g=Object.assign(gun(),c.w||{});c.w=g;return g};
+// Everything about the attack before the die: number needed, die needed, modifiers used.
+function plan(){
+  const c=byId(A.by);if(!c)return null;const w=wpn(c),dv=REACH[w.reach][A.band];
+  const auto=w.mode==='full',noAim=auto||c.fast,list=[];
+  const add=(n,v)=>{if(v)list.push([n,v])};
+  for(const [k,n,v,aimy] of MODS){if(!A.mods[k]||(aimy&&noAim))continue;add(n,k==='tele'?(dv===20?1:dv===30?2:0):v)}
+  if(!noAim)add(`Aiming ${A.aim} round${A.aim===1?'':'s'}`,A.aim);
+  if(A.called)add('Aimed at a location',-4);
+  if(c.fast)add('Fast draw',-3);
+  if(A.extra)add('Extra actions',-3*A.extra);
+  if(w.mode==='burst'&&dv&&dv<=20)add('3-round burst',3);
+  if(auto){const n=Math.floor(w.rounds/10);add(`Full auto, ${w.rounds} rounds`,dv<=15?n:-n)}
+  const mod=list.reduce((a,x)=>a+x[1],0),base=effRef(c)+w.skill+w.wa;
+  return {c,w,dv,list,mod,base,need:dv-base-mod,noAim};
+}
+// Chance on 1D10: a natural 1 always misses, a natural 10 adds a second 1D10.
+const chance=n=>n<=2?90:n<=10?(11-n)*10:Math.max(0,21-n);
+function atkDie(given){if(given!=null)return {v:given,t:String(given),one:given===1};const r=d10();if(r===10){const x=d10();return {v:10+x,t:`10 + ${x}`,one:false}}return {v:r,t:String(r),one:r===1}}
+function fumble(w,name){const r=d10();
+  if(w.rel){const jam=r<=+w.rel;return `Natural 1. Reliability roll ${r}: ${jam?`the weapon jams. Turns to clear: ${1+Math.floor(Math.random()*6)}`:'no jam, just a miss'}.`}
+  return `Natural 1. Fumble roll ${r}: ${r<=4?'just a miss.':FUM[r]}`}
+function volley(on,n,p,steps){
+  const w=p.w,pb=A.band===0,by=[];let sum=0,got=0;
+  for(let i=0;i<n;i++){
+    if(on.status==='dead'){steps.push(`${on.name} is dead. No need to roll the last ${n-i}.`);break}
+    const dr=(pb&&w.mode!=='sup'&&maxDice(w.dmg))||dice(w.dmg);
+    const r=land(on,{loc:w.mode!=='sup'&&A.called||'roll',dr,ammo:w.ammo,cover:A.cover});
+    steps.push(`Round ${i+1}: `+r.steps.join(' '));sum+=r.final;got++;by.push([r.L.n.toLowerCase(),r.final]);r.ev.forEach(x=>by.push(x));
+  }
+  return {sum,got,by};
+}
+function attack(){
+  const p=plan(),on=byId(A.on);const bad=m=>{A.last={err:m};renderAtk()};
+  if(!p)return bad('Pick who is attacking.');if(!on)return bad('Pick a target.');
+  const w=p.w;if(!dice(w.dmg))return bad('Damage must be a number or dice like 3d6+1.');
+  const given=String(A.die).split(/[^0-9]+/).filter(Boolean).map(Number).filter(x=>x>0);
+  const steps=[];let hits=0,head='';
+  if(w.mode==='sup'){
+    snap();const sv=Math.floor(w.rounds/Math.max(2,A.width)),d=atkDie(given[0]),tot=effRef(on)+A.ath+d.v;
+    steps.push(`${on.name} rolls Athletics ${A.ath} + REF ${effRef(on)} + ${d.t} = ${tot} vs ${sv} (${w.rounds} rounds ÷ ${Math.max(2,A.width)} m).`);
+    if(tot>=sv)steps.push('Made it through untouched.');else{hits=Math.min(w.rounds,1+Math.floor(Math.random()*6));steps.push(`Caught: 1D6 rounds hit = ${hits}.`)}
+    head=`${p.c.name} suppresses, ${on.name}`;
+  }else{
+    if(!p.dv)return bad('Out of range for that weapon.');
+    if(on.id===p.c.id)return bad('Attacker and target are the same person.');
+    snap();const n=w.mode==='one'?w.shots:1;
+    for(let i=0;i<n;i++){
+      const d=atkDie(given[i]),tot=p.base+p.mod+d.v;let h=0;
+      const pre=n>1?`Shot ${i+1}: `:'',D=n>1?'die':'Die';
+      if(d.one){steps.push(pre+fumble(w));if(w.rel||n>1){if(i<n-1)steps.push('The rest of the shots are lost.')}break}
+      if(tot<p.dv){steps.push(`${pre}${D} ${d.t}, total ${tot} vs ${p.dv}. Miss.`);continue}
+      if(w.mode==='burst'){const x=1+Math.floor(Math.random()*6);h=Math.max(1,Math.floor(x/2));steps.push(`Die ${d.t}, total ${tot} vs ${p.dv}. Hit. 1D6÷2 (${x}): ${h} round${h===1?'':'s'}.`)}
+      else if(w.mode==='full'){h=Math.min(w.rounds,tot-p.dv);steps.push(`Die ${d.t}, total ${tot} vs ${p.dv}. ${h?`${tot-p.dv} over: ${h} round${h===1?'':'s'} hit${h<tot-p.dv?' (all that were fired)':''}.`:'Exactly the number, so no rounds over it hit.'}`)}
+      else{h=1;steps.push(`${pre}${D} ${d.t}, total ${tot} vs ${p.dv}. Hit.`)}
+      hits+=h;
+    }
+    head=`${p.c.name} fires at ${on.name}`;
+  }
+  const r=hits?volley(on,hits,p,steps):{sum:0,got:0,by:[]};
+  const parts=r.by.filter(Array.isArray).map(x=>`${x[0]} ${x[1]}`).join(', ');
+  log(`${head}: ${hits?`${r.got} hit${r.got===1?'':'s'} (${parts}). ${r.sum} damage, now ${on.dmg}/40.`:w.mode==='sup'?'not hit.':'no hits.'}`);
+  r.by.filter(x=>typeof x==='string').forEach(log);
+  if(hits){selId=on.id;hit.last=null}
+  A.die='';A.aim=0;A.last={steps,hits,sum:r.sum,name:on.name};S.sample=false;save();render();
 }
 function rollSave(sid,forced){
   const s=S.saves.find(x=>x.id===sid);if(!s)return;const c=byId(s.cid);
@@ -395,6 +503,55 @@ function renderSaves(){
     return `<div class="save"><div><div class="t">${esc(c.name)}: ${lbl} · roll <span>${t<=0?'impossible':`${t} or less`}</span></div><div class="w">${esc(w)}</div></div>
       <div class="row"><button class="hot" data-sv="${s.id}">Roll 1D10</button><button class="sm" data-pass="${s.id}">Pass</button><button class="sm" data-fail="${s.id}">Fail</button></div></div>`}).join('');
 }
+const sgn=v=>(v<0?'−':'+')+Math.abs(v);
+function needHtml(){
+  const p=plan();if(!p)return '';const w=p.w;
+  if(w.mode==='sup'){const on=byId(A.on),sv=Math.floor(w.rounds/Math.max(2,A.width));return `<b>Save ${sv}</b><span>${w.rounds} rounds ÷ ${Math.max(2,A.width)} m. ${on?(x=>x>20?`${esc(on.name)} can't make it.`:x>10?`${esc(on.name)} needs a 10, then ${x-10} or more.`:`${esc(on.name)} needs ${Math.max(1,x)} or more on 1D10.`)(sv-effRef(on)-A.ath):''}</span>`}
+  if(!p.dv)return `<b>Out of range</b><span>${w.reach} weapons don't reach ${BANDS[A.band]}.</span>`;
+  const n=p.need,on=n<=2?'2 or more':n<=10?`${n} or more`:n<=20?`10, then ${Math.max(1,n-10)} or more`:'Impossible';
+  return `<b>${n>20?on:'Roll '+on}</b><span>${chance(n)}% · REF ${effRef(p.c)} + skill ${w.skill} ${sgn(w.wa)} WA ${sgn(p.mod)} mods = ${p.base+p.mod} vs ${p.dv}</span>`+
+    (p.list.length?`<span style="flex-basis:100%">${p.list.map(x=>`${esc(x[0])} ${sgn(x[1])}`).join(' · ')}</span>`:'');
+}
+function renderAtk(){
+  const el=$('atk');if(!byId(A.by))A.by=byId(S.cur)?S.cur:(order()[0]||{}).id||null;
+  const c=byId(A.by);if(!c||S.c.length<2){el.innerHTML='';return}
+  if(!byId(A.on)||A.on===A.by){const o=order().filter(x=>x.id!==c.id);A.on=(o.find(x=>x.side!==c.side&&x.status!=='dead')||o[0]).id}
+  const w=wpn(c),opt=(v,l,s)=>`<option value="${esc(v)}" ${v==s?'selected':''}>${esc(l)}</option>`,num=(id,l,v,min,max,tip)=>`<div><label for="${id}" ${tip?`title="${tip}"`:''}>${l}</label><input id="${id}" type="number" inputmode="numeric" min="${min}" max="${max}" value="${v}"></div>`;
+  const who=(s,me)=>order().filter(x=>x.id!==me).map(x=>opt(x.id,x.name+(x.status==='dead'?' (dead)':''),s)).join('');
+  const sup=w.mode==='sup',noAim=w.mode==='full'||c.fast,cnt=Object.values(A.mods).filter(Boolean).length+(A.aim?1:0)+(A.extra?1:0)+(A.called?1:0);
+  const cal=CAL.find(x=>x[1]===String(w.dmg).toLowerCase().replace(/\s/g,''));
+  const r=A.last,res=r?(r.err?`<div class="result">${esc(r.err)}</div>`:`<div class="result"><div class="tot">${r.hits?`${r.hits} hit${r.hits===1?'':'s'}: <span>${r.sum}</span> damage to ${esc(r.name)}`:sup?`${esc(r.name)} not hit`:'No hits'}</div><ol>${r.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>`):'';
+  el.innerHTML=`<h2>Attack <em>guns, burst and full auto</em></h2><div class="panel">
+    <div class="grid" style="grid-template-columns:1fr 1fr"><div><label for="k-by">Attacker</label><select id="k-by">${who(A.by)}</select></div><div><label for="k-on">Target</label><select id="k-on">${who(A.on,A.by)}</select></div></div>
+    <h3>Range to target</h3>
+    <div class="bands">${BANDS.map((b,i)=>`<button type="button" data-band="${i}" class="${A.band===i?'on':''}" ${sup?'disabled':''}>${b}<b>${REACH[w.reach][i]||'–'}</b></button>`).join('')}</div>
+    <h3>Weapon <span style="font-weight:500;color:var(--mute);text-transform:none">remembered for ${esc(c.name)}</span></h3>
+    <div class="row">${Object.entries(MODE).map(([k,n])=>`<button type="button" class="sm ${w.mode===k?'on':''}" data-mode="${k}">${n}</button>`).join('')}</div>
+    <div class="grid" style="margin-top:8px">
+      ${sup?'':num('k-skill','Skill',w.skill,0,20,'Handgun, Rifle, SMG and so on')+num('k-wa','WA',w.wa,-10,10,'Weapon accuracy')}
+      ${w.mode==='one'?num('k-shots','Shots',w.shots,1,10,'Up to the weapon\'s ROF. Each shot rolls on its own.'):w.mode==='burst'?'':num('k-rounds','Rounds fired',w.rounds,1,200)}
+      ${sup?num('k-width','Zone width (m)',A.width,2,50,'At least 2 m')+num('k-ath','Target\'s Athletics',A.ath,0,20):''}
+      ${sup?'':`<div style="grid-column:span 2"><label for="k-reach">Reach</label><select id="k-reach">${Object.entries(REACHTXT).map(([k,l])=>opt(k,l,w.reach)).join('')}</select></div>`}
+      <div><label for="k-cal">Caliber</label><select id="k-cal">${opt('','Other',cal?cal[1]:'')}${CAL.map(x=>opt(x[1],x[0],cal?cal[1]:'')).join('')}</select></div>
+      <div><label for="k-dmg">Damage</label><input id="k-dmg" value="${esc(w.dmg)}" autocomplete="off"></div>
+      <div style="grid-column:span 2"><label for="k-ammo">Ammo</label><select id="k-ammo">${['n','ap','apx'].map(k=>opt(k,AMMO[k][0],w.ammo)).join('')}</select></div>
+      ${sup?'':`<div style="grid-column:span 2"><label for="k-rel">On a natural 1</label><select id="k-rel">${opt('','Fumble table (not an autoweapon)',w.rel)}${opt('3','Autoweapon: very reliable',w.rel)}${opt('5','Autoweapon: standard',w.rel)}${opt('8','Autoweapon: unreliable',w.rel)}</select></div>`}
+      ${num('k-cov','Target\'s cover SP',A.cover,0,100)}
+    </div>
+    ${c.side==='npc'?'<div class="row" style="margin-top:8px"><button type="button" class="sm" data-copyw="1">Give this weapon to all NPCs with this name</button></div>':''}
+    ${sup?'':`<details id="k-mods" ${A.open?'open':''} style="margin-top:6px"><summary>Modifiers${cnt?` (${cnt} on)`:''}</summary>
+      <div class="grid"><div><label for="k-aim">Aiming, rounds</label><select id="k-aim" ${noAim?'disabled':''}>${[0,1,2,3].map(i=>opt(i,i?`${i} (+${i})`:'None',noAim?0:A.aim)).join('')}</select></div>
+      <div><label for="k-extra">Extra actions</label><select id="k-extra">${[0,1,2,3].map(i=>opt(i,i?`${i} (−${3*i})`:'None',A.extra)).join('')}</select></div>
+      <div style="grid-column:span 2"><label for="k-called">Aimed at (−4)</label><select id="k-called">${opt('','Nowhere special: roll location',A.called)}${LOCS.map(l=>opt(l.k,l.n,A.called)).join('')}</select></div></div>
+      ${noAim?`<p class="note">${w.mode==='full'?'Full auto':'Fast draw'}: no aiming or scopes.</p>`:''}
+      <div class="mods">${MODS.map(([k,n,v,s])=>`<label class="ck"><input type="checkbox" data-mod="${k}" ${A.mods[k]&&!(s&&noAim)?'checked':''} ${s&&noAim?'disabled':''}> ${n}<i>${v?sgn(v):''}</i></label>`).join('')}</div></details>`}
+    <div class="need" id="k-need">${needHtml()}</div>
+    <div class="row" style="margin-top:8px;align-items:flex-end"><button class="hot" id="k-go" type="button">${sup?'Roll their save':'Roll attack and apply hits'}</button>
+      <div style="flex:1 1 150px"><label for="k-die">Or type the die you rolled</label><input id="k-die" value="${esc(A.die)}" autocomplete="off" placeholder="7, or 7 4 for two shots"></div></div>
+    ${A.band===0&&!sup?'<p class="note">Engaged: hits do maximum damage.</p>':''}
+    <p class="note">A 10 rolled at the table: roll again and type the total. Undo takes back the whole attack. Knives and fists: use Resolve a hit below.</p>
+    ${res}</div>`;
+}
 function renderSel(){
   const c=byId(selId),el=$('sel');
   if(!c){el.innerHTML='<h2>Resolve a hit</h2><div class="panel"><p class="note">Pick someone in the turn order to resolve hits and mark wounds.</p></div>';return}
@@ -416,7 +573,7 @@ function renderSel(){
       <div><label for="h-cov">Cover SP</label><input id="h-cov" type="number" min="0" inputmode="numeric" value="${hit.cover||0}"></div>
     </div>
     <div class="row" style="margin-top:4px">${['1d6','2d6','3d6','4d6','5d6','6d6+2'].map(d=>`<button type="button" class="sm" data-dq="${d}">${d.toUpperCase()}</button>`).join('')}</div>
-    <div class="row"><label class="ck"><input type="checkbox" id="h-ap" ${hit.ap?'checked':''}> AP round</label><label class="ck"><input type="checkbox" id="h-edged" ${hit.edged?'checked':''}> Edged vs soft armor</label></div>
+    <div style="margin-top:6px"><label for="h-ammo">Ammo or blade</label><select id="h-ammo">${Object.entries(AMMO).map(([k,x])=>`<option value="${k}" ${hit.ammo===k?'selected':''}>${x[0]}</option>`).join('')}</select></div>
     <div class="row" style="margin-top:4px"><button class="hot" id="b-hit" type="button">Apply hit</button></div>
     ${res}
     <h3>Wound track · ${c.dmg}/40</h3>
@@ -442,7 +599,7 @@ function render(){
   $('b-undo').disabled=!undo.length;
   $('o-reroll').checked=S.opt.reroll;$('o-party').checked=S.opt.party;$('o-staged').checked=S.opt.staged;
   $('sample-note').style.display=S.sample?'':'none';
-  renderOrder();renderSaves();renderSel();
+  renderOrder();renderSaves();renderAtk();renderSel();
   $('log').innerHTML=S.log.length?S.log.map(e=>`<li><span>R${e.r}</span> ${esc(e.t)}</li>`).join(''):'<li>Nothing yet.</li>';
 }
 
@@ -451,7 +608,7 @@ try{if(window.top!==window.self)$('wiki-link').hidden=true}catch(e){$('wiki-link
 $('b-next').onclick=next;
 $('b-roll').onclick=()=>{snap();rollInit();save();render()};
 $('b-undo').onclick=doUndo;
-function doUndo(){if(!undo.length)return;S=JSON.parse(undo.pop());if(!byId(selId))selId=null;hit.last=null;save();render()}
+function doUndo(){if(!undo.length)return;S=JSON.parse(undo.pop());if(!byId(selId))selId=null;hit.last=null;A.last=null;save();render()}
 $('b-endnpc').onclick=()=>{snap();const n=S.c.filter(c=>c.side==='npc').length;S.c=S.c.filter(c=>c.side==='pc');S.saves=S.saves.filter(s=>byId(s.cid));S.c.forEach(c=>{c.init=null;c.roll=null;c.fast=false;if(c.status==='stunned')c.status='ok'});S.round=1;S.cur=null;S.acted=[];log(`Fight over. ${n} NPC${n===1?'':'s'} removed; PC wounds kept.`);S.sample=false;save();render()};
 $('b-clear').onclick=()=>{snap();S.c=[];S.saves=[];S.round=1;S.cur=null;S.acted=[];S.log=[];S.sample=false;selId=null;hit.last=null;save();render()};
 $('b-heal').onclick=()=>{snap();S.c.forEach(c=>{c.init=null;c.roll=null});S.round=1;S.cur=null;S.acted=[];log('Initiative cleared, back to round 1.');save();render()};
@@ -472,6 +629,32 @@ $('order').addEventListener('click',e=>{
 $('order').addEventListener('change',e=>{const id=e.target.dataset.init;if(!id)return;snap();const c=byId(id);const v=e.target.value.trim();c.init=v===''?null:+v;c.roll=null;log(`${c.name} initiative set to ${v||'none'}.`);save();render()});
 $('saves').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   if(b.dataset.sv)rollSave(b.dataset.sv);else if(b.dataset.pass)rollSave(b.dataset.pass,'pass');else if(b.dataset.fail)rollSave(b.dataset.fail,'fail')});
+
+const atk=$('atk'),clampN=(t,lo,hi)=>Math.max(lo,Math.min(hi,Math.round(+t.value)||0));
+const NUMS={'k-skill':['skill',0,20],'k-wa':['wa',-10,10],'k-shots':['shots',1,10],'k-rounds':['rounds',1,200]};
+atk.addEventListener('click',e=>{
+  if(e.target.closest('summary')){A.open=!$('k-mods').open;return}
+  const b=e.target.closest('button');if(!b)return;const c=byId(A.by);if(!c)return;
+  if(b.id==='k-go'){attack();return}
+  if(b.dataset.band)A.band=+b.dataset.band;else if(b.dataset.mode)wpn(c).mode=b.dataset.mode;
+  else if(b.dataset.copyw){snap();const base=n=>n.replace(/\s*\d+$/,''),m=S.c.filter(x=>x.side==='npc'&&x.id!==c.id&&base(x.name)===base(c.name));m.forEach(x=>x.w={...wpn(c)});log(`${c.name}'s weapon copied to ${m.length} other${m.length===1?'':'s'}.`);save();render();return}
+  else return;
+  A.last=null;save();renderAtk();
+});
+atk.addEventListener('input',e=>{const t=e.target,c=byId(A.by);if(!c)return;const w=wpn(c);
+  if(NUMS[t.id]){const [k,lo,hi]=NUMS[t.id];w[k]=clampN(t,lo,hi)}
+  else if(t.id==='k-dmg'){w.dmg=t.value;$('k-cal').value=(CAL.find(x=>x[1]===t.value.toLowerCase().replace(/\s/g,''))||['',''])[1]}
+  else if(t.id==='k-die')A.die=t.value;
+  else if(t.id==='k-cov')A.cover=clampN(t,0,100);else if(t.id==='k-width')A.width=clampN(t,2,50);else if(t.id==='k-ath')A.ath=clampN(t,0,20);else return;
+  save();$('k-need').innerHTML=needHtml()});
+atk.addEventListener('change',e=>{const t=e.target,c=byId(A.by);if(!c||t.type==='number'||t.id==='k-dmg'||t.id==='k-die')return;const w=wpn(c);
+  if(t.id==='k-by'){const on=A.on;setBy(t.value);if(on&&on!==t.value)A.on=A.on||on}else if(t.id==='k-on')A.on=t.value;
+  else if(t.id==='k-reach')w.reach=t.value;else if(t.id==='k-ammo')w.ammo=t.value;else if(t.id==='k-rel')w.rel=t.value;
+  else if(t.id==='k-cal'){if(t.value)w.dmg=t.value}
+  else if(t.id==='k-aim')A.aim=+t.value;else if(t.id==='k-extra')A.extra=+t.value;else if(t.id==='k-called')A.called=t.value;
+  else if(t.dataset.mod)A.mods[t.dataset.mod]=t.checked;else return;
+  A.last=null;save();const id=t.id,m=t.dataset.mod;renderAtk();(id?$(id):atk.querySelector(`[data-mod="${m}"]`))?.focus()});
+atk.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('input:not([type=checkbox])')){e.preventDefault();attack()}});
 
 const sel=$('sel');
 sel.addEventListener('click',e=>{
@@ -496,7 +679,7 @@ sel.addEventListener('input',e=>{const t=e.target;if(t.id==='h-dmg')hit.dmg=t.va
 sel.addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.target.id==='h-dmg'||e.target.id==='h-cov')){e.preventDefault();resolveHit()}});
 sel.addEventListener('change',e=>{
   const t=e.target,c=byId(selId);if(!c)return;
-  if(t.id==='h-ap'){hit.ap=t.checked;return}if(t.id==='h-edged'){hit.edged=t.checked;return}
+  if(t.id==='h-ammo'){hit.ammo=t.value;return}
   if(t.id==='h-dmg'||t.id==='h-cov')return;
   snap();
   if(t.id==='e-name')c.name=t.value.trim()||c.name;
@@ -507,7 +690,7 @@ sel.addEventListener('change',e=>{
   else if(t.dataset.sp)c.sp[t.dataset.sp]=Math.max(0,+t.value||0);
   else if(t.id==='e-fast'){c.fast=t.checked;if(c.init!=null&&c.roll!=null)c.init=c.roll+effRef(c)+(+c.mod||0)+(c.fast?3:0)}
   else{undo.pop();return}
-  save();renderOrder();renderSaves();$('who').textContent=byId(S.cur)?`${byId(S.cur).name} is up`:$('who').textContent;
+  save();renderOrder();renderSaves();renderAtk();$('who').textContent=byId(S.cur)?`${byId(S.cur).name} is up`:$('who').textContent;
   if(t.dataset.sp||t.id==='e-bod'){const keep=t.id;renderSel();$(keep)?.focus()}
 });
 addEventListener('keydown',e=>{
