@@ -334,6 +334,14 @@ code {
     text-transform: uppercase;
     letter-spacing: 0.04em;
   }
+  // categories read as red headings, pages as plain links under them
+  .folder-container .folder-title {
+    font-weight: 600;
+    font-size: 1.05rem;
+  }
+  .nav-file-title {
+    font-size: 0.95rem;
+  }
   a.active {
     color: var(--nc-label);
     &::before {
