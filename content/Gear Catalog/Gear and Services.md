@@ -5,7 +5,7 @@ tags:
   - gear
 ---
 
-389 everyday items, tools, electronics, services and living costs.
+390 everyday items, tools, electronics, services and living costs.
 
 - Clothing prices are multiplied by style (see the Fashion notes).
 - Housing and lifestyle costs are per month.
@@ -436,7 +436,8 @@ tags:
 | Data term use | 1eb per minute | Core | – |
 | CredChip account | 20eb per month | Core | – |
 | Health plan | 1,000eb per month | Core | – |
-| Trauma Team account | 500eb per month | Core | – |
+| Trauma Team account | 500eb per month | Core | Paid in advance; offsets the pickup fee |
+| Trauma Team pickup | 100eb per minute | Core | Billed from the call until the hospital; arrives in 1D6+1 minutes |
 | Air travel | 5eb per minute | Core | – |
 | Mag lev chit | 25 cents per station | Core | – |
 | Taxi | 3eb per mile | Core | – |

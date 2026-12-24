@@ -114,7 +114,8 @@ Lifestyle	Pay phone call	50 cents per minute
 Lifestyle	Data term use	1eb per minute	
 Lifestyle	CredChip account	20eb per month	
 Lifestyle	Health plan	1,000eb per month	
-Lifestyle	Trauma Team account	500eb per month	
+Lifestyle	Trauma Team account	500eb per month	Paid in advance; offsets the pickup fee
+Lifestyle	Trauma Team pickup	100eb per minute	Billed from the call until the hospital; arrives in 1D6+1 minutes
 Lifestyle	Air travel	5eb per minute	
 Lifestyle	Mag lev chit	25 cents per station	
 Lifestyle	Taxi	3eb per mile	
