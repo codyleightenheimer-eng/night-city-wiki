@@ -13,6 +13,6 @@ This wiki grows as you play. Everything here is something your characters know.
 - [[Places We've Been]]
 - [[Net 54 Bulletins]]
 - [[Session Recaps]]
-- [[Gear Catalog/index|Gear Catalog]]: weapons, armor, cyberware and gear
+- [[Gear Catalog/index|Gear Catalog]]: weapons, armor, cyberware, netrunning programs, gear and vehicles
 - [[Firefight Tracker]]: initiative and wounds for combat
 - [[Range Bands]]: our house rule for range and movement in gunfights

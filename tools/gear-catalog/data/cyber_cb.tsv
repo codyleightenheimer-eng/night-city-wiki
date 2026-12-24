@@ -1,57 +1,57 @@
 category	name	surgery	cost	hl	effect	source
-Cyberlimbs	Independent Cyberhand	-	750eb	1D6	Hand-only replacement; 1D10 crush, 4 finger options	Chromebook 1
-Cyberoptics	Kiroshi OptiShields	-	300eb	1D6+2	Built-in armored mirrorshades, SP 8; gas-proof, anti-dazzle	Chromebook 1
-Cyberhands & feet	DIGITS Dartgun finger	-	100eb	2	Air dart, 3m	Chromebook 1
-Cyberhands & feet	DIGITS Lockpick finger	-	50eb	0.5	Hidden lockpick	Chromebook 1
-Cyberhands & feet	DIGITS Light Pen finger	-	45eb	0.5	Stylus for screens	Chromebook 1
-Cyberhands & feet	DIGITS Mini Light finger	-	25eb	0.5	25m flashlight beam	Chromebook 1
-Cyberhands & feet	DIGITS Finger Bomb	-	150eb	2	Detach and throw: 2D6+3, 3m; illegal in places	Chromebook 1
-Cyberhands & feet	DIGITS Scissors/Wirecutters	-	50eb	1	Cutters in two fingers	Chromebook 1
-Cyberhands & feet	DIGITS Mace Sprayer finger	-	150eb	2	2 bursts; -4 REF and Awareness for 1D6 rounds	Chromebook 1
-Cyberlimb built-ins	Watch-Man	-	180eb	1	Tiny TV screen in a cyberarm	Chromebook 1
-Cyberhands & feet	Skate Foot	-	440eb	1D6	Fold-out powered skates, about 35 mph	Chromebook 1
-Cyberlimb weapons	Whip	-	475eb per arm	2D6	2.2m tentacle: lash, strangle or grapple	Chromebook 1
-Cyberlimb built-ins	LimbLink	-	100eb	1	Monocle link makes a pop-up gun a smartgun (+1)	Chromebook 1
-Cyberlimb built-ins	Magnetic Feet/Hands	-	60eb per pair	0	Walk on walls in zero-G	Chromebook 1
-Cyberlimb weapons	Gas Jet	-	275eb	1D6+3	6 doses of any gas, 2m range	Chromebook 1
-Cyberhands & feet	Flashbulb	-	250eb	1D6/2	Palm strobe that can stun or paralyze	Chromebook 1
-Neuralware	Wet Drive	-	320eb	1D6	1 MU of locked memory in your head (+175eb per extra MU)	Chromebook 1
-Cyberaudio	Voice Pattern	-	350eb	-	AudioVox option: copy someone's voice	Chromebook 1
-Cyberaudio	Forked Tongue	-	350eb	2	AudioVox option: +1 Persuasion/Seduction	Chromebook 1
-Cyberhands & feet	Mace Hand	-	300eb	3	Weighted club hand on a 1m cable, 2D6+1; -2 REF with that hand	Chromebook 1
-Cyberlimb built-ins	Icer	-	200eb	1D6/2	CO2 extinguisher in the arm; can blind	Chromebook 1
-Cyberhands & feet	Cutting Torch	-	100eb	1D6/2+1	Hand torch, 1D6+2, cuts up to SP 20	Chromebook 1
-Cyberhands & feet	Derringer	-	220eb	1D6	2-shot 5mm pistol in the hand	Chromebook 1
-Implants	Rebreathers	-	700eb	1D6+1	Hold breath 15 minutes; filters some gases	Chromebook 1
-Implants	Decentralized Heart	-	1300eb	1D6+4	+2 Death Saves from torso wounds	Chromebook 1
-Implants	Pacesetter Sport Heart	-	900eb	1D6	Overdrive: +1 MA and BOD for 4 minutes (risky); boosted MA sets the running die	Chromebook 1
-Implants	Pacesetter 2000 Overdrive Heart	-	985eb	1D6	Overdrive: +2 MA and BOD for 2 minutes (risky); boosted MA sets the running die	Chromebook 1
-Implants	T-MAXX Cyberliver	-	450eb	1D6	+4 vs drugs and poisons; filters alcohol	Chromebook 1
-Cyberoptics	TimesSquare Plus	-	500eb	2	Face recognition and database lookup (3 options)	Chromebook 1
-Implants	E-Monitor	-	185eb	1	Air and pressure monitor for space	Chromebook 1
-Cyberaudio	Wearman Mark II	-	200eb	0	Stereo without full cyberaudio	Chromebook 1
-Neuralware	Mag-Duct Spots	-	220eb	1D6/2	Hidden induction plugs; -1 to device control, no cybermodems	Chromebook 1
-Cyberlimb weapons	Tazer Grip	-	180eb	2D6-2	Taser in the fingers	Chromebook 1
-Implants	Gyro-Stabilizer	-	1000eb	1D6	Perfect balance; +1 balance Athletics, helps in zero-G	Chromebook 1
-Cyberoptics	Dodgeball	-	440eb	1	+1 Brawling/Martial Arts/Melee after watching a foe 3 turns	Chromebook 1
-Cyberoptics	Video Cam/Transmitter	-	330eb	1	Live feed of what you see, 1 mile (4 options)	Chromebook 1
-Cyberoptics	Video Imager	-	350eb	2	Watch video inside your eye (2 options)	Chromebook 1
-Cyberoptics	Cyberoptic Teargas Sprayer	-	200eb	2	One-shot gas, blinds 1D6 turns (2 options)	Chromebook 1
-Bioware	Lifesaver Skinweave	-	4,500eb	(1D6/2)+1	Slows dying, +1 healing per day	Chromebook 1
-Bioware	Anti-Plague Nanotech	-	1,750eb	0.5	+3 BOD vs disease and bioweapons	Chromebook 1
-Cyberaudio	Frequency Changer	-	100eb	0	6 channels on a radio splice	Chromebook 1
+Cyberlimbs	Independent Cyberhand	MA	750eb	1D6	Hand-only replacement; 1D10 crush, 4 finger options	Chromebook 1
+Cyberoptics	Kiroshi OptiShields	M	300eb	1D6+2	Built-in armored mirrorshades, SP 8; gas-proof, anti-dazzle	Chromebook 1
+Cyberhands & feet	DIGITS Dartgun finger	N	100eb	2	Air dart, 3m	Chromebook 1
+Cyberhands & feet	DIGITS Lockpick finger	N	50eb	0.5	Hidden lockpick	Chromebook 1
+Cyberhands & feet	DIGITS Light Pen finger	N	45eb	0.5	Stylus for screens	Chromebook 1
+Cyberhands & feet	DIGITS Mini Light finger	N	25eb	0.5	25m flashlight beam	Chromebook 1
+Cyberhands & feet	DIGITS Finger Bomb	N	150eb	2	Detach and throw: 2D6+3, 3m; illegal in places	Chromebook 1
+Cyberhands & feet	DIGITS Scissors/Wirecutters	N	50eb	1	Cutters in two fingers	Chromebook 1
+Cyberhands & feet	DIGITS Mace Sprayer finger	N	150eb	2	2 bursts; -4 REF and Awareness for 1D6 rounds	Chromebook 1
+Cyberlimb built-ins	Watch-Man	N	180eb	1	Tiny TV screen in a cyberarm	Chromebook 1
+Cyberhands & feet	Skate Foot	M	440eb	1D6	Fold-out powered skates, about 35 mph	Chromebook 1
+Cyberlimb weapons	Whip	N	475eb per arm	2D6	2.2m tentacle: lash, strangle or grapple	Chromebook 1
+Cyberlimb built-ins	LimbLink	N	100eb	1	Monocle link makes a pop-up gun a smartgun (+1)	Chromebook 1
+Cyberlimb built-ins	Magnetic Feet/Hands	N	60eb per pair	0	Walk on walls in zero-G	Chromebook 1
+Cyberlimb weapons	Gas Jet	N	275eb	1D6+3	6 doses of any gas, 2m range	Chromebook 1
+Cyberhands & feet	Flashbulb	N	250eb	1D6/2	Palm strobe that can stun or paralyze	Chromebook 1
+Neuralware	Wet Drive	CR	320eb	1D6	1 MU of locked memory in your head (+175eb per extra MU)	Chromebook 1
+Cyberaudio	Voice Pattern	N	350eb	2	AudioVox option: copy someone's voice	Chromebook 1
+Cyberaudio	Forked Tongue	N	350eb	2	AudioVox option: +1 Persuasion/Seduction	Chromebook 1
+Cyberhands & feet	Mace Hand	M	300eb	3	Weighted club hand on a 1m cable, 2D6+1; -2 REF with that hand	Chromebook 1
+Cyberlimb built-ins	Icer	N	200eb	1D6/2	CO2 extinguisher in the arm; can blind	Chromebook 1
+Cyberhands & feet	Cutting Torch	N	100eb	1D6/2+1	Hand torch, 1D6+2, cuts up to SP 20	Chromebook 1
+Cyberhands & feet	Derringer	N	220eb	1D6	2-shot 5mm pistol in the hand	Chromebook 1
+Implants	Rebreathers	MA	700eb	1D6+1	Hold breath 15 minutes; filters some gases	Chromebook 1
+Implants	Decentralized Heart	CR	1300eb	1D6+4	+2 Death Saves from torso wounds	Chromebook 1
+Implants	Pacesetter Sport Heart	CR	900eb	1D6	Overdrive: +1 MA and BOD for 4 minutes (risky); boosted MA sets the running die	Chromebook 1
+Implants	Pacesetter 2000 Overdrive Heart	CR	985eb	1D6	Overdrive: +2 MA and BOD for 2 minutes (risky); boosted MA sets the running die	Chromebook 1
+Implants	T-MAXX Cyberliver	MA	450eb	1D6	+4 vs drugs and poisons; filters alcohol	Chromebook 1
+Cyberoptics	TimesSquare Plus	M	500eb	2	Face recognition and database lookup (3 options)	Chromebook 1
+Implants	E-Monitor	N	185eb	1	Air and pressure monitor for space	Chromebook 1
+Cyberaudio	Wearman Mark II	M	200eb	0	Stereo without full cyberaudio	Chromebook 1
+Neuralware	Mag-Duct Spots	M	220eb	1D6/2	Hidden induction plugs; -1 to device control, no cybermodems	Chromebook 1
+Cyberlimb weapons	Tazer Grip	N	180eb	2D6-2	Taser in the fingers	Chromebook 1
+Implants	Gyro-Stabilizer	MA	1000eb	1D6	Perfect balance; +1 balance Athletics, helps in zero-G	Chromebook 1
+Cyberoptics	Dodgeball	M	440eb	1	+1 Brawling/Martial Arts/Melee after watching a foe 3 turns	Chromebook 1
+Cyberoptics	Video Cam/Transmitter	M	330eb	1	Live feed of what you see, 1 mile (4 options)	Chromebook 1
+Cyberoptics	Video Imager	N	350eb	2	Watch video inside your eye (2 options)	Chromebook 1
+Cyberoptics	Cyberoptic Teargas Sprayer	M	200eb	2	One-shot gas, blinds 1D6 turns (2 options)	Chromebook 1
+Bioware	Lifesaver Skinweave	N	4,500eb	(1D6/2)+1	Slows dying, +1 healing per day	Chromebook 1
+Bioware	Anti-Plague Nanotech	N	1,750eb	0.5	+3 BOD vs disease and bioweapons	Chromebook 1
+Cyberaudio	Frequency Changer	N	100eb	0	6 channels on a radio splice	Chromebook 1
 Cyberlimb weapons	Malorian Arms Sliver Gun (cyberarm)	-	550eb	1D6+2	Built-in sliver gun	Chromebook 1
-Cyberhands & feet	DIGITS Quick Change Mount (finger)	-	150eb	1	Swap Dynalar fingers at the knuckle	Chromebook 2
-Cyberhands & feet	DIGITS Vidcam finger	-	400eb	2	Camera finger feeding a Video Imager; IR, teleoptic or lowlite add-ons	Chromebook 2
-Cyberhands & feet	DIGITS Self-Propelled Grenade finger	-	200eb	2	Fingertip grenade, 7m range, 2D6 in 2m; black market	Chromebook 2
-Cyberhands & feet	DIGITS Air Hypo finger	-	200eb	1	4 drug injections	Chromebook 2
-Cyberhands & feet	DIGITS Tracking Device finger	-	300eb	0.5	Fires 2 tracer bugs, 3km range	Chromebook 2
-Cyberhands & feet	DIGITS Lighter finger	-	25eb	2	Built-in lighter	Chromebook 2
-Cyberoptics	OptiShield options	-	150-500eb	half normal	TimesSquare, teleoptics, lowlite and more fitted into OptiShields	Chromebook 2
-Cyberlimb built-ins	Arm Winch	-	-	-	15m cable winch, pulls 1 ton with lace or a frame	Chromebook 2
-Cyberhands & feet	Anchoring Cyberfeet	-	120eb	3	Spikes anchor you to surfaces up to SP 12 (2 slots)	Chromebook 2
-Cyberlimb built-ins	Quickdraw Armholster	-	200eb	0	Pops a pistol or knife into your hand; +2 Initiative on fast draws	Chromebook 2
-Cyberhands & feet	Tri-Dart Launcher	-	300eb	1D6/2	3 silent knuckle darts, 1D6/2 each, can be drugged	Chromebook 2
+Cyberhands & feet	DIGITS Quick Change Mount (finger)	N	150eb	1	Swap Dynalar fingers at the knuckle	Chromebook 2
+Cyberhands & feet	DIGITS Vidcam finger	N	400eb	2	Camera finger feeding a Video Imager; IR, teleoptic or lowlite add-ons	Chromebook 2
+Cyberhands & feet	DIGITS Self-Propelled Grenade finger	N	200eb	2	Fingertip grenade, 7m range, 2D6 in 2m; black market	Chromebook 2
+Cyberhands & feet	DIGITS Air Hypo finger	N	200eb	1	4 drug injections	Chromebook 2
+Cyberhands & feet	DIGITS Tracking Device finger	N	300eb	0.5	Fires 2 tracer bugs, 3km range	Chromebook 2
+Cyberhands & feet	DIGITS Lighter finger	N	25eb	2	Built-in lighter	Chromebook 2
+Cyberoptics	OptiShield options	N	150-500eb	half normal	TimesSquare, teleoptics, lowlite and more fitted into OptiShields	Chromebook 2
+Cyberlimb built-ins	Arm Winch	N	500eb	1D6+3	15m cable winch, pulls 1 ton with lace or a frame	Chromebook 2
+Cyberhands & feet	Anchoring Cyberfeet	N	120eb	3	Spikes anchor you to surfaces up to SP 12 (2 slots)	Chromebook 2
+Cyberlimb built-ins	Quickdraw Armholster	N	200eb	0	Pops a pistol or knife into your hand; +2 Initiative on fast draws	Chromebook 2
+Cyberhands & feet	Tri-Dart Launcher	N	300eb	1D6/2	3 silent knuckle darts, 1D6/2 each, can be drugged	Chromebook 2
 Fashionware	Kill Display	N	100eb	1	Glowing "KILLS: xxx" readout in the skin	Chromebook 2
 Neuralware	Wetdrive Access Link	M	200eb	1D6/2	Read your Wet Drive without cables	Chromebook 2
 Fashionware	Color Gland Control	M	250eb	1	Change your natural eye color	Chromebook 2
@@ -62,27 +62,27 @@ Implants	Zetatech BodyComp	MA	1,750eb	1D6+4	Implanted computer; needs TimesSquar
 Bioware	Nanooptical Upgrade	N	1,500eb	1D6/2	Rebuilds natural eyes for IR/UV and +2 night vision	Chromebook 2
 Cyberweapons (body)	Retractable Vampires / Sharkgrin	MA	500eb	2D6+2	Retracting fangs	Chromebook 2
 Cyberweapons (body)	Extended Canines	CR	1,000eb	3D6+2	Deeper bite, 1D6/2+1	Chromebook 2
-Body plating	Total Body Plating	-	6,800eb	-	Whole-body SP 20 shell; -3 REF, -1 Stealth	Chromebook 2
-Cyberoptics	Remote Eye	MA	-	3D6 per eye	Eye pops out and keeps watching from a mount, 100m	Chromebook 2
-Bioware	Graduated Skinweave	-	1,000-2,400eb	1D6 to 2D6+2	Whole-body SP 6 to 14	Chromebook 2
-Cyberweapons (body)	Gang Jazzler	-	600eb	-	Gang body weapon (see Chromebook 1, p.42)	Chromebook 1
-Cyberlimbs	SyCust FleshWeave	-	20% of cyberlimb cost + 200eb	0	Living skin woven over a cyberlimb; repairs cost 50% more	Chromebook 3
+Body plating	Total Body Plating	CR x2	6,800eb	8D6	Whole-body SP 20 shell; -3 REF, -1 Stealth	Chromebook 2
+Cyberoptics	Remote Eye	MA	1,500eb	3D6 per eye	Eye pops out and keeps watching from a mount, 100m	Chromebook 2
+Bioware	Graduated Skinweave	N	1,000-2,400eb	1D6 to 2D6+2	Whole-body SP 6 to 14	Chromebook 2
+Cyberweapons (body)	Gang Jazzler	M	600eb	2D6+3	Gang body weapon (see Chromebook 1, p.42)	Chromebook 1
+Cyberlimbs	SyCust FleshWeave	M	20% of cyberlimb cost + 200eb	0	Living skin woven over a cyberlimb; repairs cost 50% more	Chromebook 3
 Cyberhands & feet	DIGITS Cyberfinger Probe Link	N	150eb	0.5	Fingertip interface plug; -1 with vehicles	Chromebook 3
-Cyberhands & feet	DIGITS Parabolic Microphone finger	-	350eb	2	Directional mike, hear as if 20x closer	Chromebook 3
-Cyberhands & feet	DIGITS Flasher finger	-	250eb	1	Strobe bulbs; Difficult REF or -4 blinded for 1 minute	Chromebook 3
-Cyberhands & feet	DIGITS IR/UV Flashlight finger	-	200eb	1	IR and UV beam, 10m	Chromebook 3
-Cyberhands & feet	DIGITS Flare finger	-	200eb	2	Emergency flare, 150m; 1D6/2 as a weapon	Chromebook 3
-Cyberhands & feet	DIGITS Storage Compartment finger	-	75eb	0.5	Tiny hidden compartment	Chromebook 3
-Cyberhands & feet	DIGITS Laser Pointer finger	-	150eb	0.5	20m laser dot; works as a laser sight	Chromebook 3
+Cyberhands & feet	DIGITS Parabolic Microphone finger	N	350eb	2	Directional mike, hear as if 20x closer	Chromebook 3
+Cyberhands & feet	DIGITS Flasher finger	N	250eb	1	Strobe bulbs; Difficult REF or -4 blinded for 1 minute	Chromebook 3
+Cyberhands & feet	DIGITS IR/UV Flashlight finger	N	200eb	1	IR and UV beam, 10m	Chromebook 3
+Cyberhands & feet	DIGITS Flare finger	N	200eb	2	Emergency flare, 150m; 1D6/2 as a weapon	Chromebook 3
+Cyberhands & feet	DIGITS Storage Compartment finger	N	75eb	0.5	Tiny hidden compartment	Chromebook 3
+Cyberhands & feet	DIGITS Laser Pointer finger	N	150eb	0.5	20m laser dot; works as a laser sight	Chromebook 3
 Cyberoptics	Cyclops International "Bug Eye"	MA	750eb each	3D6	Oversized insect eye; holds 6 options; may cost ATTR	Chromebook 3
 Implants	Raven Microcyb Supercompact Braindance Recorder	CR	15,000eb	2D6	Records 2 hours of braindance in your head	Chromebook 3
 Cyberhands & feet	Smartgun 2 SmartPlate Weapons Link	N	300eb	1	Smartgun link through the palm, no cables	Chromebook 3
 Cyberlimbs	Leg Boosters	N	500eb	1D6	+3m leaps, softens falls (pair of cyberlegs, 2 slots); leaps stay in metres	Chromebook 3
-Cyberoptics	Cyberoptic Compass	-	300eb	1	Compass or logcompass on TimesSquare	Chromebook 3
+Cyberoptics	Cyberoptic Compass	N	300eb	1	Compass or logcompass on TimesSquare	Chromebook 3
 Cyberaudio	Mediaware Cellular Phone	MA	500eb	3	Built-in cell phone	Chromebook 3
 Cyberoptics	Kiroshi Laser-Comm Optic	M	425eb	1	Eye-to-eye laser messaging, 20m (all option slots)	Chromebook 3
 Fashionware	LiveWires	M	400eb (200eb as body implant)	2D6	Snaking interface cables that plug themselves in	Chromebook 3
-Cyberlimbs	SuperSized Arms	-	4000-5000eb	-	Huge monster arms: 2D10 crush, 3D6 punch, SP 20, -2 REF actions	Chromebook 3
+Cyberlimbs	SuperSized Arms	CR	4000-5000eb	-	Huge monster arms: 2D10 crush, 3D6 punch, SP 20, -2 REF actions	Chromebook 3
 Cyberweapons (body)	The Bonespike	MA	1000eb	2D6	Hidden forearm bone spike, 1D6+4; black market	Chromebook 3
 Implants	Bodyweight AutoInjector	M	750eb	1D6/2	Holds 5 drug doses; can link to a biomonitor (+200eb)	Chromebook 3
 Neuralware	Bodyweight Pacemaker Coprocessor	N	150eb	2	Restarts your heart; helps against Hellhound	Chromebook 3
@@ -96,8 +96,8 @@ Cyberoptics	Kiroshi "Tricloptics" Third Eye	CR	750eb	3D6	Third cybereye in the f
 Body plating	Dynalar "Endo-Frame" CyberSkeletal Enhancement	CR	12,000eb per section (25,000eb orbital)	2D6+1 per section	+3 BOD for lifting, +1 hand-to-hand damage, EV +1	Chromebook 3
 Cyberlimb weapons	Husqvarna ChainRipp	N	1250eb	2D6+4	Forearm chainsaw, 3D6 AP; chews soft armor (2 slots)	Chromebook 3
 Fashionware	Dermatech Cam-O-Skin	N	850eb	1D6/2	Camouflage skin patterns; -1 to spot you	Chromebook 3
-Body plating	Slamdance Spyke! Furniture	-	400-600eb per area	+1 to +3	Spiked plates add 1D3+1 to 1D6+1 hand-to-hand damage	Chromebook 3
-Cyberlimbs	Wyzard "Romanova" Cyberlegs	CR	5000eb per pair	-	Fashion legs with built-in heels; +1 Wardrobe & Style	Chromebook 3
+Body plating	Slamdance Spyke! Furniture	N	400-600eb per area	+1 to +3	Spiked plates add 1D3+1 to 1D6+1 hand-to-hand damage	Chromebook 3
+Cyberlimbs	Wyzard "Romanova" Cyberlegs	CR	5000eb per pair	4D6	Fashion legs with built-in heels; +1 Wardrobe & Style	Chromebook 3
 Cyberoptics	Wyzard Verbal-Eyes "Windows of the Soul"	M	750eb per optic	3	Eyes show mood pictures; Video Imager or TimesSquare Plus versions cost more	Chromebook 3
 Body plating	Cyberfacial Remount: EvilEye	MA	150eb	1D6	Covers one eye socket, SP 6; -1 ATTR	Chromebook 3
 Body plating	Cyberfacial Remount: Jigsaw	MA	250eb	2D6	One eye and part of the skull, SP 12; -1 ATTR	Chromebook 3
@@ -105,15 +105,15 @@ Body plating	Cyberfacial Remount: TwoFace	CR	350eb	3D6	Half the face and head, S
 Retro cyberware	Kiroshi Model 100 Interface Plugs	MA	1000eb per plug (100eb used)	2D6 each	First-generation plugs; -2 to anything you run through them	Chromebook 3
 Retro cyberware	BioDyne "Enable" Arm	CR	4000eb new (500eb used)	2D6+2	Old, tough cyberarm; -1 REF	Chromebook 3
 Retro cyberware	BioDyne "Enable" Legs	CR	6000eb new (700eb used)	3D6+3 each	Old, tough cyberlegs; -1 REF and MA	Chromebook 3
-Retro cyberware	General Products Exoskeleton Series-A	-	12,000eb	4D6	Strength 18, SP 6; MA fixed at 4, REF max 5	Chromebook 3
-Retro cyberware	General Products Exoskeleton Series-B	-	15,000eb	5D6	Strength 21, SP 8; MA fixed at 4, REF max 5	Chromebook 3
-Retro cyberware	AuraSound "Spectrum" Cyberaudio Implant	-	1500eb new (650eb used)	3D6-2	Replaces the whole ear; +1 audio Awareness, -1 balance	Chromebook 3
-Retro cyberware	Gene-Tek See-It Transparent Skin	-	1000eb per sq m (7000eb whole body)	3D6 per sq m	See-through skin; -1 ATTR per exposed limb	Chromebook 3
-Retro cyberware	Dermatech Mood Skin	-	200eb per sq m (700eb whole body)	1D6 per sq m	Skin color shows your mood; slowly toxic	Chromebook 3
-Retro cyberware	Life Vision "Revelation" Cyberoptic	-	2000eb new (700eb used)	3D6-1 each	Big bulging cybereye; +1 visual Awareness, -1 ATTR	Chromebook 3
-Retro cyberware	Lead's Turn-On Nails	-	25eb per nail (200eb for 10)	1 per pair of limbs	Color-changing nails	Chromebook 3
-Retro cyberware	Lead's Show-Off Nails	-	45eb per nail (425eb for 10)	2 per pair of limbs	Nails that play animated patterns	Chromebook 3
-Cyberlimbs	Dynalar Extra Twist Joint Addition	-	+30% of limb cost (+10% per extra joint)	-	Extra joints: +2 to athletic REF/MA rolls, +2 Grapple and Escape	Chromebook 4
+Retro cyberware	General Products Exoskeleton Series-A	MA	12,000eb	4D6	Strength 18, SP 6; MA fixed at 4, REF max 5	Chromebook 3
+Retro cyberware	General Products Exoskeleton Series-B	MA	15,000eb	5D6	Strength 21, SP 8; MA fixed at 4, REF max 5	Chromebook 3
+Retro cyberware	AuraSound "Spectrum" Cyberaudio Implant	MA	1500eb new (650eb used)	3D6-2	Replaces the whole ear; +1 audio Awareness, -1 balance	Chromebook 3
+Retro cyberware	Gene-Tek See-It Transparent Skin	M	1000eb per sq m (7000eb whole body)	3D6 per sq m	See-through skin; -1 ATTR per exposed limb	Chromebook 3
+Retro cyberware	Dermatech Mood Skin	N	200eb per sq m (700eb whole body)	1D6 per sq m	Skin color shows your mood; slowly toxic	Chromebook 3
+Retro cyberware	Life Vision "Revelation" Cyberoptic	MA	2000eb new (700eb used)	3D6-1 each	Big bulging cybereye; +1 visual Awareness, -1 ATTR	Chromebook 3
+Retro cyberware	Lead's Turn-On Nails	N	25eb per nail (200eb for 10)	1 per pair of limbs	Color-changing nails	Chromebook 3
+Retro cyberware	Lead's Show-Off Nails	N	45eb per nail (425eb for 10)	2 per pair of limbs	Nails that play animated patterns	Chromebook 3
+Cyberlimbs	Dynalar Extra Twist Joint Addition	N	+30% of limb cost (+10% per extra joint)	-	Extra joints: +2 to athletic REF/MA rolls, +2 Grapple and Escape	Chromebook 4
 Cyberhands & feet	DIGITS Flesh Mount	M	100eb	1	Put cyberfingers on a meat hand	Chromebook 4
 Cyberhands & feet	DIGITS One-Shot Special finger	N	250eb	2	Single 5mm round in the fingertip	Chromebook 4
 Cyberhands & feet	DIGITS Ballpoint Finger	N	25eb	0.5	Pen in your fingertip	Chromebook 4
@@ -125,7 +125,7 @@ Cyberlimbs	SyCust Extending Leg Units	N	+400eb to leg cost	+4	Telescoping legs, 
 Cyberlimbs	SyCust Double-Jointed Option	N	1000eb	1D6/2 per set	+1 grapple/hold/choke, +1 escape per limb set	Chromebook 4
 Cyberlimbs	SyCust Locking Joints	N	100eb	0.5	Lock a joint so it can't move or bend	Chromebook 4
 Cyberlimbs	SyCust 360-Degree Rotating Joint	N	120eb	2	Wrist or elbow spins all the way round; +1 to escape bindings	Chromebook 4
-Cyberlimbs	Transov Soviet Cyberware	-	Arm 669eb, leg 875eb, optic 100eb, audio 100eb	as Western, +50% chance of +1D6	Cheap, rugged, fewer options; 5% failure under strain	Chromebook 4
+Cyberlimbs	Transov Soviet Cyberware	M to CR	Arm 669eb, leg 875eb, optic 100eb, audio 100eb	as Western, +50% chance of +1D6	Cheap, rugged, fewer options; 5% failure under strain	Chromebook 4
 Cyberweapons (body)	Dynalar NewTeeth	M	200eb	1D6/2	Ceramic teeth that never break; 1-2 point bite	Chromebook 4
 Cyberweapons (body)	Dynalar PowerJaw	MA	100eb	+1-2 to mouth mods	+2 bite damage	Chromebook 4
 Cyberaudio	Dakai/Cyphire NewThroat	CR	850eb	2D6	Electronic voicebox; holds 3 voice options cheaply	Chromebook 4
@@ -144,12 +144,12 @@ Fashionware	Nu-Tek TVSkin	M	600eb	1D6+4	Turn your skin into a video screen	Chrom
 Neuralware	Militech Cyber-Detection Computer	M	3000eb	1D6+3	Fuses non-visual senses to find hidden targets	Chromebook 4
 Neuralware	Taste Boost	M	100eb	2	Taste poisons and chemicals	Chromebook 4
 Neuralware	Lockdown	N	300eb	1D6	Pinpoints a shooter from gunshot sounds	Chromebook 4
-Chipware	Direct Dataware Shape Recognition Chipware	-	500eb	0	Highlights chosen objects in your vision	Chromebook 4
-Chipware	ChipLok	-	150eb	0	Locks chips in your socket	Chromebook 4
-Chipware	Militech Facedown Chip	-	150eb	0	+1 to facedown rolls	Chromebook 4
-Chipware	Home Chip	-	940eb	0	Forces you home by a set time	Chromebook 4
-Chipware	Speedreading Chip	-	250eb	0	Read in half the time or less (needs a cyberoptic)	Chromebook 4
-Chipware	Dream Suppressant Chip	-	300eb	0	Dreamless sleep; costs EMP over time	Chromebook 4
+Chipware	Direct Dataware Shape Recognition Chipware	–	500eb	0	Highlights chosen objects in your vision	Chromebook 4
+Chipware	ChipLok	–	150eb	0	Locks chips in your socket	Chromebook 4
+Chipware	Militech Facedown Chip	–	150eb	0	+1 to facedown rolls	Chromebook 4
+Chipware	Home Chip	–	940eb	0	Forces you home by a set time	Chromebook 4
+Chipware	Speedreading Chip	–	250eb	0	Read in half the time or less (needs a cyberoptic)	Chromebook 4
+Chipware	Dream Suppressant Chip	–	300eb	0	Dreamless sleep; costs EMP over time	Chromebook 4
 Bioware	OTEC Nitrogen Binders	N	1400eb	1-2	No more "bends" when diving	Chromebook 4
 Bioware	Advanced Muscle and Bone Lace	N	1000/1500/3000eb	1-2 / 1D6/2 / 1D6+1	+1, +2 or +3 Body Type	Chromebook 4
 Bioware	Replitech TuffBone (Alpha)	M	1300eb	1D6/2	+1 Body Type for lifting and damage	Chromebook 4
@@ -169,3 +169,145 @@ Bioware	NAC "QuickClot" Hemofibrinic Nodes	MA	3000eb	1D6	Wounds count one level 
 Bioware	Revolution Genetics Flashlite Implant	M	290eb	1-2	Glowing skin patch, about 1m of light	Chromebook 4
 Bioware	Replitech Toxin Screen	MA	3400eb	1D6/2	Detects swallowed poison (90%) and makes you vomit it	Chromebook 4
 Bioware	T-MAXX Ileocecal Siphon	MA	500eb	1	Go 24-48 hours without water	Chromebook 4
+Implants	T-MAXX 2 Cyberliver	MA	850eb	1D6	As T-MAXX, plus a fluid rerouting system	Chromebook 1
+Cyberware customization	Etched Design	N	20-3000eb	0	-2000eb if done before installation	Chromebook 1
+Cyberware customization	Unusual Colorization	N	25eb/inch2	0	+2000eb if already attached to body	Chromebook 1
+Cyberware customization	Unusual Optic Colorization	N	50eb/Optic	0	+2000eb if already attached to body	Chromebook 1
+Cyberware customization	Limblite	N	750eb	1-2	+Control Chip 700eb/Processor (1D6-1hc) 1000eb	Chromebook 1
+Cyberware customization	Custom Cyberware	N	Cost x4	0	Modified cyberware	Chromebook 1
+Neuralware	Kiroshi Boostmaster	N	650eb	1D6/2	+1 REF on top of existing Kerenzikov or Speedware (needs one first, per errata)	Solo of Fortune
+Neuralware	Subdermal Smartgun Link	M	220eb	1D6/2	Weapon only version of Mag-Duct Spots (+1)	Rough Guide UK
+Neuralware	Braindance Plugs	M	200eb	1D6	Allows connection to Braindance Recorder	Rockerboy
+Implants	Extra Memory	M	175eb	0	+1MU	Chromebook 1
+Implants	Militech Cyberdoc	MA	5,000eb	1D6-1	Counteracts drugs, etc	Corpbook 2
+Implants	BoozeMaster	M	100eb/75	1	+1 to resist alcohol	Pacific Rim
+Bioware	Armour Weave	N	4,000eb	1D6	+1 BODY, SP 18, -1 REF+MA, need MBL,SKW	Chromebook 2
+Bioware	Speed Grafts	MA	750eb	1D6	+2 MA	Chromebook 2
+Bioware	Diet-Mite	N	1,000eb	1D6/2	Screens what you eat passing on what's needed	Listen Up
+Bioware	Erased Fingerprints	N	100eb	0	Fingerprints erased	Wild Side
+Bioware	Altered Fingerprints	N	300eb	0	Fingerprints are altered	Wild Side
+Bioware	Alterable Prints	M	550eb	1	Programmable Nanotech altered prints (20 secs)	Wild Side
+Bioware	Altered Retinas	M	800eb	0.5	Retinas altered	Wild Side
+Bioware	Programmable Retinas	M	1,600eb	1	Project different pre-set patterns (1 min)	Wild Side
+Bioware	Altered DNA	N	3,000eb	0	DNA altered using a tailored retrovirus	Wild Side
+Bioware	Muscle Enhancement	N	1000eb	1D6/3	+1 to BT	Deep Space
+Bioware	Chem Weave	N	2000eb	1D6+3	+4 to Chemical Saves	Deep Space
+Bioware	Thermal Weave	N	1500eb	1D6+3	Increases Heat resistance to 107oF	Deep Space
+Bioware	Vac Weave	MA	5000eb	1D6	Strengthens body against decompression	Deep Space
+Bioware	Rad Weave	N	1500eb	2D6	Provides radiation protection of 1 RSP	Deep Space
+Bioware	Reflex Boost	N	3500eb	1D6+3	+1 to REF	Deep Space
+Bioware	Enhanced Sense	M	1200eb	2 per	Improves one sense	Deep Space
+Cyberoptics	Time/Day Display	N	100eb	1	Time and date, no spaces	Chromebook 2
+Cyberaudio	Fax+ 1000 Alert	N	100eb	0	Alerts user to incoming faxes	Chromebook 3
+Cyberlimbs	Orbital Crystal Cyberarm	CR	7,000eb	2D6	50/60 SDP, 4 option spaces, 1D6 punch	Chromebook 1
+Cyberlimbs	Orbital Crystal Cyberleg	CR	6,000eb	2D6	50/60 SDP, 3 option spaces, 2D6 kick	Chromebook 1
+Cyberlimbs	Cybermatrix "Speeding Bullet" Cyberlegs	CR	2,499eb per pair	2D6	MA becomes 16, leaps up to 10m; pairs only; only one other leg option allowed (errata)	Solo of Fortune
+Cyberlimbs	SovWear Cyberarm	CR	1,000eb	2D6	30/40 SDP, 3D6/6D6 damage, 3 spaces, UR	Solo of Fortune
+Cyberlimbs	SovWear Cyberleg	CR	1,500eb	2D6	30/40 SDP, 6D6 kick, 2 spaces, UR	Solo of Fortune
+Cyberware customization	Cyberhand Coverings	N	100eb	1/2 usual	Same range as listed in for cyberlimbs	Chromebook 1
+Cyberlimb built-ins	Custom Cyberhand	N	900eb	Varies	Varies	Chromebook 2
+Cyberlimb built-ins	Radio-Phone Station	N	2,950eb	2	Runs for 160 hours on a charge (2 spaces)	Chromebook 2
+Cyberlimb built-ins	ECM	N	2,650eb	2	ECM (2 spaces)	Chromebook 2
+Cyberlimb built-ins	Laser Mike	N	400eb	1D6+2	60m range, Human Perception -5	Chromebook 2
+Cyberhands & feet	Microwaldo Bracer	N	800eb	3	+1 to TECH rolls	Chromebook 3
+Full-body conversions	Alpha Class	CR x2	40,000eb	16D6	REF 10, MA 10, BOD 12, SP 25, SDP 20/30/40	Chromebook 2
+Full-body conversions	Aquarius (Sub-Marine)	CR x2	50,000eb	18D6+2	REF 10, MA 10, BOD 15, SP 25, SDP 20/30/40	Chromebook 2
+Full-body conversions	Copernicus (Space-Use)	CR x2	60,000eb	19D6	REF 11, MA 10, BOD 12, SP 25, SDP 20/30/40	Chromebook 2
+Full-body conversions	Eclipse (Covert Ops)	CR x2	65,000eb	21D6+3	REF 13, MA 13, BOD 12, SP 25, SDP 20/30/40	Chromebook 2
+Full-body conversions	Enforcer (Security)	CR x2	55,000eb	21D6-2	REF 12, MA 15, BOD 12, SP 30, SDP 25/35/45	Chromebook 2
+Full-body conversions	Brimstone (Fire-Fighter)	CR x2	47,000eb	19D6	REF 11, MA 10, BOD 14, SP 30, SDP 20/30/40	Chromebook 2
+Full-body conversions	Gemini (Humanoid)	CR x2	55,000eb	16D6+2	REF 10, MA 10, BOD 12, SP 25, SDP 20/30/40	Chromebook 2
+Full-body conversions	Wingman (Pilot)	CR x2	54,000eb	20D6	REF 15, MA 10, BOD 12, SP 25, SDP 20/30/40	Chromebook 2
+Full-body conversions	Samson (Industrial)	CR x2	50,000eb	20D6+1	REF 10, MA 10, BOD 18, SP 25, SDP 20/30/40	Chromebook 2
+Full-body conversions	Dragoon (Military)	CR x2	120,000eb	42D6+3	REF 15, MA 25, BOD 20, SP 40, SDP 40/50/60	Chromebook 2
+Full-body conversions	'Sheol' Hazardous Ops	CR x2	50,000eb	18D6+8	REF 10, MA 10, BOD 18, SP 30, SDP 20/30/40	Chromebook 3
+Full-body conversions	MD Tech 'Kildare' Medical	CR x2	46,000eb	19D6	REF 10, MA 10, BOD 12, SP 25, SDP 20/30/40	Chromebook 3
+Full-body conversions	Adrek 'Burroughs' Mars Ops	CR x2	42,000eb	16D6+4	REF 10, MA 10, BOD 12, SP 35, SDP 20/30/40	Chromebook 3
+Full-body conversions	Militech 'Spyder' Recon	CR x2	118,105eb	39D6	REF 12, MA 20, BOD 12, SP 30, SDP 20/30/40	Chromebook 3
+Full-body conversions	'Wiseman' Cyberspace Command	CR x2	91,381eb	23D6+3*	REF 14, MA 10, BOD 12, SP 25, SDP 20/30/40	Chromebook 3
+Full-body conversion options	Stylization	N	Varies	0	Customization, bonuses to some skills	Chromebook 2
+Full-body conversion options	Increased SP	N	2,000eb/+5	0	Max 40 SP, 10-50lbs weight increase	Chromebook 2
+Full-body conversion options	Increased SDP	N	1,500eb/+5	0	Max +20 SDP, +55lbs/+5 SDP	Chromebook 2
+Full-body conversion options	Increased REF	M	2,000eb/+1	2/+1	Max 15	Chromebook 2
+Full-body conversion options	Increased MA	M	1,500eb/+1	2/+1	Max 25	Chromebook 2
+Full-body conversion options	Increased BODY	M	1,000eb/+1	2/+1	Max 20	Chromebook 2
+Full-body conversion options	Quick Change Mounts	N	200eb	2	Rifles (2), Hvy.Weapons (3) can be mounted	Chromebook 2
+Full-body conversion options	Interchangeable Bipod	CR	20,000eb	18D6	Organs can be moved to different FBRs	Chromebook 2
+Full-body conversion options	Longevity Module	MA	15,000eb	1	Theoretically triples 'borg's lifespan	Chromebook 2
+Full-body conversion options	Eelskin	MA	14,000eb	1D6	1D6 to 2D6+3 Damage	Chromebook 3
+Full-body conversion options	Cyber Steroids	CR	1500eb/+1	6D6	BODx3, +3kg/+1 BOD, runs off power unit below	Chromebook 3
+Full-body conversion options	Back Mounted Power-unit	N	200eb	0	+5% weight, 10hrs, 20eb/recharge	Chromebook 3
+Full-body conversion options	Variable Spectrum Light	N	200eb	.5	No spaces	Chromebook 3
+Full-body conversion options	Enhanced Thermograph	N	200eb	1	Advanced thermograph. 1 space	Chromebook 3
+Full-body conversion options	Blood/IV Supply	N	300eb	1	4 x 1/4 liter containers. 1 space	Chromebook 3
+Body plating	Reactive Body Plating	MA	6,000eb	1D6	Detects laser & smart sights, REF>10 dodge	Solo of Fortune 2
+Body plating	Dummy Facemasks	N	25-500	0	Detachable faceplates	Solo of Fortune 2
+Biosculpting	Minor Facial Modification	M	1,000eb	1D6/2	Alterations to eyes, ears, nose, etc	Chromebook 2
+Biosculpting	Major Facial Modification	M	2,000eb	1D6	Major alterations to features	Chromebook 2
+Biosculpting	Muzzle, Short	M	2,000eb	1D6	Like a bear's or tiger's muzzle	Chromebook 2
+Biosculpting	Muzzle, Long	MA	2,500eb	2D6	Like a dog's or horse's muzzle	Chromebook 2
+Biosculpting	Retractable Claws	M	1,000eb	2D6	1D6* damage	Chromebook 2
+Biosculpting	Short Tail	M	250eb	2	Bunny tail, etc	Chromebook 2
+Biosculpting	Tail	MA	1,500eb	2D6	Mobile but weak, exerts about 3lbs of force	Chromebook 2
+Biosculpting	Stinger Tail	M	3,000eb	3D6	Poison injecting stinger. 1D6*+Mod+drug/toxin	Chromebook 2
+Biosculpting	Digitigrade Legs	CR	4,000eb	6D6	3 joint legs. +1 MA with tail. -2 MA without tail	Chromebook 2
+Biosculpting	Fur/Scales/Skinchange	N	10,000eb	3D6	10% chance of cancer	Chromebook 2
+Biosculpting	Heavy Scales	N	12,000eb	3D6	SP 12. 10% chance of cancer	Chromebook 2
+Biosculpting	Frame Alteration	CR	8,000eb	2D6	25% size change from actual body size	Chromebook 2
+Biosculpting packages	KatNip (feline)	MA (several)	3,400eb	4½D6	Slit-eyes, pointed ears, tail, synthskin, scratchers	Chromebook 2
+Biosculpting packages	Rodent	M (several)	1,400eb	1½D6	Enlarged ears and eyes, button nose, synthskin	Chromebook 2
+Biosculpting packages	Reptile	M (several)	2,000eb	4D6	No ears, long tongue, olfactory, fangs, synthskin	Chromebook 2
+Biosculpting packages	Elf	M	1,000eb	1D6/2	Pointed ears, thin face, upturned eyebrows	Chromebook 2
+Biosculpting packages	Dwarf/Halfling	CR (several)	9,000eb	2½D6	Shorter & stockier frame(MA-2), broader features	Chromebook 2
+Biosculpting packages	Ork/Goblin	CR (several)	10,900eb	6D6	Broad features, longer arms, fangs, synthskin	Chromebook 2
+Biosculpting packages	Troll/Ogre	CR (several)	12,000eb	7D6	Broad features, fangs, taller, grafted muscle, MBL	Chromebook 2
+Biosculpting packages	Fishman	MA (several)	2,000eb	4½D6	Gills, synthskin, webbing, custom contacts	Chromebook 2
+Biosculpting packages	Zark Nartanq Graftable	MA (several)	12,350eb	12½D6+1	Fangs, wolvers, tail, skinweave, MBL, etc	Chromebook 2
+Biosculpting packages	Bear Package	CR (several)	24,500eb	13D6	Muzzle, fangs, claws, fur, taller, grafted muscle	Chromebook 2
+Biosculpting packages	The Superman	CR (several)	19,735eb	13D6	The future of humanity via nano and bioware	Chromebook 2
+Biosculpting packages	BigKatt	CR (several)	21,000eb	19D6	Muzzle, fangs, claws, tail, digitigrade legs, fur	Chromebook 2
+Biosculpting packages	Slight Buggy	MA (several)	3,400eb	6D6	Bug-eyes, attennae, scaly synthskin, cyberoptics	Chromebook 2
+Biosculpting packages	Franz Kafka Bughouse	CR (several)	35,500eb	15D6	as above, + mandibles, exoskeleton, scratchers	Chromebook 2
+Biosculpting packages	Merman	CR (several)	18,900eb	10½D6	Gills, skinchange, fishtail, cust. contacts, sonar	Chromebook 2
+Biosculpting packages	Sharkman	MA (several)	17,700eb	12D6	Gills, sonar, skinweave & change, muzzle, etc	Chromebook 2
+Biosculpting packages	LupaForm Minor Package	M (several)	1,900eb	3½D6	Pointed ears, dog-nose & eyes, fangs, synthskin	Chromebook 2
+Biosculpting packages	LupaForm Major Package	CR (several)	20,000eb	15D6	as above, + muzzle, tail, digitgrade legs, fur	Chromebook 2
+Biosculpting packages	Humanisaurus Rex (dragon)	MA (several)	16,000eb	9D6	Short muzzle, fangs, tail, scales	Chromebook 2
+Biosculpting packages	Playbeing Addition	MA (several)	+3,000	3½D6	Increased ATT, tactile boost, behavior chip, etc	Chromebook 2
+Chipware	M.O. Chips	N	1,200 bm	–	One yes/no answer for INT 15+ roll	Chromebook 1
+Chipware	Courier Chip	N	600eb	–	Imprints data on users brain	Chromebook 1
+Chipware	Security Chips	N	+50/75	–	Eraseable/destroyable chips	Chromebook 1
+Chipware	Digi-Tone ID	N	70eb	–	Used with cyberaudio to recognise phone no	Chromebook 1
+Chipware	Special Operative Chip	N	900eb	–	+1 Language, Geography, and one other skill	Chromebook 1
+Chipware	Poser Impersonation Chip	N	900-1100	–	Specific Know [subject] +2, Perform +1	Chromebook 1
+Chipware	PhotoMemory RAM Chip	N	1600eb	–	INT roll +2 [15+] to get a specific memory	Chromebook 1
+Chipware	Memory Compression	N	+200-400	–	3 skills, skill level +3 total	Chromebook 1
+Chipware	Programmable Chipware	N	50eb	–	Provides basic knowledge of a procedure	Chromebook 1
+Chipware	Mind Games	N	40eb	–	Over 300 games available	Chromebook 1
+Chipware	Business Trip Chip	N	800eb	–	+1 Language, Culture, W/S or Business Law	Chromebook 1
+Chipware	Tourism Chip	N	750eb	–	+1 Language, Culture, General Knowledge	Chromebook 1
+Chipware	Space Chip	N	900eb	–	Space Survival +2, Highrider Culture +1	Chromebook 1
+Chipware	Maximum Lover Chip	N	1300eb	–	+2 Seduction	Chromebook 1
+Chipware	Stress Chip	N	350eb	–	+1 COOL for morale, +1 EMP interaction	Chromebook 1
+Chipware	Adrenaline/Endorphin Surge	N	800eb	–	Ignore Pain/Exhaustion, +1 BOD 3 times in 24hrs	Chromebook 1
+Chipware	Increased Neural Feedback	N	+400	–	1/2 time to "chip in", burns out in 24 hours	Chromebook 1
+Chipware	Ambidexterity Chip	N	800eb	–	Makes user ambidextrous	Chromebook 1
+Chipware	Independent Action Chip	N	250eb	–	Independent action for each arm. Amb+2 optics	Chromebook 1
+Chipware	DeathTrance	N	1000eb	–	1-3 minutes to enter. Medtech 25+ to detect life	Chromebook 1
+Chipware	Redundancy Loop	N	50-75%	–	Will screw up at a crucial moment	Chromebook 1
+Chipware	"Fish N' Chips"	N	85eb	–	Appetite control device	Chromebook 1
+Chipware	Visual Recognition Chips	N	100eb/level	–	INT+chip+1D10+Skill. Tech, Corp, Rocker, etc	Chromebook 1
+Chipware	Police Visual Rec Chip	N	200eb/level	–	Visual ID's on criminals and licenses	Chromebook 1
+Chipware	"SomaWare" Sleep Chip	N	400eb	–	Normal sleep (after 15 uses COOL 15+ to sleep)	Chromebook 3
+Chipware	Navigation/Orientation Chip	N	250eb	–	Requires Phone Splice/Radio Link, accurate to 5m	Chromebook 3
+Chipware	Major City Map	N	110eb	–	Contour map, needs Video Imager/Subd Screen	Chromebook 3
+Chipware	Crypto Chips	N	600 per 2	–	Randomly generated substitution word code	Chromebook 3
+Chipware	Stutter Chipping	N	310eb	–	Won't shoot designated (1 turn) friendlies	Chromebook 3
+Chipware	Weaponmasters MArt Chip	N	270eb/level	–	Arasaka Te, and Thamoc available (max +3)	Chromebook 3
+Chipware	Auditory Recognition Chips	N	150eb/level	–	Require Amp Hearing and Sound Edit (max +2)	Chromebook 3
+Chipware	Behavior chips	N	1,000+	1D6/2	PERSONALITY MODIFIERS	Chromebook 2
+Full-body conversion options	Shielding	MA	2,000eb	6	Electronic (EMP/microwave) shielding for a full-body conversion	Chromebook 2
+Cyberoptics	Kiroshi "Nuke 'Em" UV Optic	N	300eb	1	UV cyberoptic with built-in UV flash; spots tracing powder and radioactive tracers; one eye only. HC per errata	Solo of Fortune
+Cyberlimb weapons	Cybermatrix Hammerhand	N	1,150eb	2D6+1	Hydraulic ram fist, 1D10 damage; reinforced frame mounts a heavy pistol outside the forearm. HC and damage per errata	Solo of Fortune
+Cyberlimb weapons	Buzzsaw	N	2,199eb	2D6+4	Cyberhand pulls back to expose a mono-wire chainsaw, 2D6+2; damages soft armor 2 SP per hit; hidden bicep compartment. HC per errata	Solo of Fortune
+Cyberhands & feet	Dynalar "Give 'Em the Finger" Cyberhand	N	650eb	1D6/2	Cyberhand with four removable fingers: lockpick, mono stiletto, mini light, mini toolkit	Solo of Fortune
