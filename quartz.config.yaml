@@ -46,6 +46,25 @@ configuration:
 plugins:
   - source: "@quartz-community/obsidian-plugin-ttrpg-tools-maps"
     enabled: true
+  # Sidebar: same order as the home page (content/index.md). Pages missing from the
+  # list go to the end of their category, A to Z. Names are lowercase addresses.
+  # Quartz only documents sortFn for TypeScript, but passes a string through as is.
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      folderDefaultState: open
+      sortFn: |
+        (a, b) => {
+          const order = [
+            "night-city", "our-story", "gear-catalog", "rules-and-tools",
+            "night-city-map", "places",
+            "crew", "people-we-know", "session-recaps", "net-54-bulletins",
+            "weapons", "armor", "cyberware", "netrunning-programs", "gear-and-services", "vehicles-and-robots",
+            "range-bands", "firefight-tracker",
+          ];
+          const rank = (n) => (order.indexOf(n.slugSegment.toLowerCase()) + 1) || order.length + 1;
+          return rank(a) - rank(b) || a.displayName.localeCompare(b.displayName, undefined, { numeric: true });
+        }
   # Old page addresses redirect through `aliases`; keep them out of the Properties box.
   - source: "@quartz-community/note-properties"
     enabled: true
