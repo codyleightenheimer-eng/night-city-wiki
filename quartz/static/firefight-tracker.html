@@ -212,9 +212,9 @@ details summary{cursor:pointer;font-family:'Oswald';font-weight:700;text-transfo
       <ul class="ref">
         <li>Initiative: 1D10 + REF + boosts (Combat Sense, Kerenzikov +1/+2, Sandevistan +3). Fast draw +3 init, −3 to hit. Ties go to the higher REF.</li>
         <li>To hit: REF + skill + WA + 1D10 + modifiers, equal to or over the number for your weapon's listed range and the target's range band (our range band house rule). Natural 10: roll again and add. Natural 1: fumble.</li>
-        <li>3-round burst: +3 when you need 20 or less, 1D6÷2 rounds hit (at least 1). Full auto: +1 per 10 rounds at Close, −1 per 10 farther out, one round hits per point over the number.</li>
+        <li>3-round burst: +3 when you need 15 or 20 (book Close and Medium), 1D6÷2 rounds hit (at least 1). Full auto: +1 per 10 rounds when you need 15, −1 per 10 when you need 20 or more, no aiming or scopes, one round hits per point over the number.</li>
         <li>Suppressive fire: anyone in the zone rolls Athletics + REF + 1D10 against rounds ÷ zone width in metres, or takes 1D6 rounds.</li>
-        <li>Engaged (point blank): maximum damage. Each extra action in a turn is −3.</li>
+        <li>Engaged (point blank): maximum damage. Extra actions stack: −3 on the second, −6 on the third.</li>
         <li>Hit location 1D10: 1 head, 2–4 torso, 5 right arm, 6 left arm, 7–8 right leg, 9–0 left leg.</li>
         <li>Damage − armor SP (cover combined by the proportional rule). Head hits double what got through. Then − BTM. Anything past armor does at least 1.</li>
         <li>AP: armor at half SP and the damage that gets through is halved. AP rockets, and slugs against hard armor: half SP, damage not halved. Edged weapons vs soft armor: half SP. Mono blades: a third of soft SP, two thirds of hard.</li>
@@ -246,11 +246,11 @@ const REACHTXT={Holdout:'Up to 30 m',Short:'31-90 m: pistol, shotgun',Mid:'91-25
 const CAL=[['5mm','1d6'],['6mm','1d6+1'],['9mm','2d6+1'],['10mm','2d6+3'],['11mm','3d6'],['12mm','4d6+1'],['00 shot','4d6'],['5.56','5d6'],['7.62','6d6+2'],['20mm','4d10']];
 const AMMO={n:['Normal',1,0],ap:['AP round (or slug vs soft armor)',1/2,1],apx:['AP rocket (or slug vs hard armor)',1/2,0],edge:['Edged vs soft armor',1/2,0],ms:['Mono blade vs soft armor',1/3,0],mh:['Mono blade vs hard armor',2/3,0]};
 const MODE={one:'Single shots',burst:'3-round burst',full:'Full auto',sup:'Suppressive'};
-// [key, label, value, needs aiming or a scope]
+// [key, label, value, 1 = needs aiming or a scope, 2 = a sight, so lost only on a fast draw]
 const MODS=[['still','Target not moving',4],['m11','Moving target, REF 11–12',-3],['m13','Moving target, REF 13–14',-4],['m15','Moving target, REF 15+',-5],['sil','Target silhouetted',2],
   ['big','Large target (vehicle)',4],['small','Small target',-4],['tiny','Tiny target',-6],['amb','Ambush',5],['ric','Ricochet or indirect fire',-5],['blind','Blinded by light or dust',-3],
   ['turn','Turning to face target',-2],['two','Using two weapons',-3],['run','Firing while running',-3],['hip','Rifle or shotgun from the hip',-2],['tur','Turret mounted',2],['veh','On a vehicle, no turret',-4],
-  ['laser','Laser sight',1],['tscope','Targeting scope',1,1],['tele','Telescopic sight (+1 at 20, +2 at 30)',0,1],['smart','Smartgun or smartgoggles',2]];
+  ['laser','Laser sight',1,2],['tscope','Targeting scope',1,1],['tele','Telescopic sight (+1 at 20, +2 at 30)',0,1],['smart','Smartgun or smartgoggles',2]];
 const FUM=['','','','','','Drops the weapon.','Weapon goes off, or hits something harmless.','Weapon jams for a turn.','Wounds themselves: use Resolve a hit on them.','Hits someone on their own side.','Hits someone on their own side.'];
 const KEY='fnff-tracker-v1';
 const $=id=>document.getElementById(id);
@@ -385,13 +385,13 @@ function plan(){
   const c=byId(A.by);if(!c)return null;const w=wpn(c),dv=REACH[w.reach][A.band];
   const auto=w.mode==='full',noAim=auto||c.fast,list=[];
   const add=(n,v)=>{if(v)list.push([n,v])};
-  for(const [k,n,v,aimy] of MODS){if(!A.mods[k]||(aimy&&noAim))continue;add(n,k==='tele'?(dv===20?1:dv===30?2:0):v)}
+  for(const [k,n,v,aimy] of MODS){if(!A.mods[k]||(aimy===2?c.fast:aimy&&noAim))continue;add(n,k==='tele'?(dv===20?1:dv===30?2:0):v)}
   if(!noAim)add(`Aiming ${A.aim} round${A.aim===1?'':'s'}`,A.aim);
   if(A.called)add('Aimed at a location',-4);
   if(c.fast)add('Fast draw',-3);
   if(A.extra)add('Extra actions',-3*A.extra);
-  if(w.mode==='burst'&&dv&&dv<=20)add('3-round burst',3);
-  if(auto){const n=Math.floor(w.rounds/10);add(`Full auto, ${w.rounds} rounds`,dv<=15?n:-n)}
+  if(w.mode==='burst'&&(dv===15||dv===20))add('3-round burst',3);
+  if(auto){const n=Math.floor(w.rounds/10);add(`Full auto, ${w.rounds} rounds`,dv===15?n:dv>15?-n:0)}
   const mod=list.reduce((a,x)=>a+x[1],0),base=effRef(c)+w.skill+w.wa;
   return {c,w,dv,list,mod,base,need:dv-base-mod,noAim};
 }
@@ -543,8 +543,8 @@ function renderAtk(){
       <div class="grid"><div><label for="k-aim">Aiming, rounds</label><select id="k-aim" ${noAim?'disabled':''}>${[0,1,2,3].map(i=>opt(i,i?`${i} (+${i})`:'None',noAim?0:A.aim)).join('')}</select></div>
       <div><label for="k-extra">Extra actions</label><select id="k-extra">${[0,1,2,3].map(i=>opt(i,i?`${i} (−${3*i})`:'None',A.extra)).join('')}</select></div>
       <div style="grid-column:span 2"><label for="k-called">Aimed at (−4)</label><select id="k-called">${opt('','Nowhere special: roll location',A.called)}${LOCS.map(l=>opt(l.k,l.n,A.called)).join('')}</select></div></div>
-      ${noAim?`<p class="note">${w.mode==='full'?'Full auto':'Fast draw'}: no aiming or scopes.</p>`:''}
-      <div class="mods">${MODS.map(([k,n,v,s])=>`<label class="ck"><input type="checkbox" data-mod="${k}" ${A.mods[k]&&!(s&&noAim)?'checked':''} ${s&&noAim?'disabled':''}> ${n}<i>${v?sgn(v):''}</i></label>`).join('')}</div></details>`}
+      ${noAim?`<p class="note">${w.mode==='full'?'Full auto':'Fast draw'}: no aiming or scopes${c.fast?', and no laser sight':''}.</p>`:''}
+      <div class="mods">${MODS.map(([k,n,v,a])=>[k,n,v,a===2?c.fast:a]).map(([k,n,v,s])=>`<label class="ck"><input type="checkbox" data-mod="${k}" ${A.mods[k]&&!(s&&noAim)?'checked':''} ${s&&noAim?'disabled':''}> ${n}<i>${v?sgn(v):''}</i></label>`).join('')}</div></details>`}
     <div class="need" id="k-need">${needHtml()}</div>
     <div class="row" style="margin-top:8px;align-items:flex-end"><button class="hot" id="k-go" type="button">${sup?'Roll their save':'Roll attack and apply hits'}</button>
       <div style="flex:1 1 150px"><label for="k-die">Or type the die you rolled</label><input id="k-die" value="${esc(A.die)}" autocomplete="off" placeholder="7, or 7 4 for two shots"></div></div>
