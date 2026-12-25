@@ -161,7 +161,6 @@ details summary{cursor:pointer;font-family:'Oswald';font-weight:700;text-transfo
       <div class="row">
         <label class="ck"><input type="checkbox" id="o-reroll"> Re-roll initiative every round</label>
         <label class="ck"><input type="checkbox" id="o-party"> Party initiative (one 1D10 for all PCs)</label>
-        <label class="ck"><input type="checkbox" id="o-staged"> Staged penetration (armor loses 1 SP per hit through)</label>
       </div>
       <div class="row" style="margin-top:6px">
         <button class="sm" id="b-endnpc">End fight: remove NPCs</button>
@@ -267,7 +266,7 @@ function sampleState(){
   const c=[mk('Vex','pc',9,7,2,[0,18,18,0]),mk('Patch','pc',6,6,0,[0,14,14,0],3),mk('Jinx','pc',7,5,0,[0,10,10,0]),
     mk('Booster 1','npc',7,7,1,[0,14,14,0]),mk('Booster 2','npc',7,7,1,[0,14,14,0]),mk('Booster boss','npc',8,8,2,[10,18,18,0])];
   c[0].w={...gun(),skill:7,wa:1,reach:'Long',dmg:'5d6',mode:'full',rounds:20,rel:'5'};c[5].w={...gun(),skill:6,reach:'Mid',mode:'burst',rel:'5'};
-  return {c,round:1,cur:null,acted:[],log:[],saves:[],opt:{reroll:true,party:false,staged:true},sample:true};
+  return {c,round:1,cur:null,acted:[],log:[],saves:[],opt:{reroll:true,party:false,staged:false},sample:true};
 }
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 function snap(){undo.push(JSON.stringify(S));if(undo.length>60)undo.shift()}
@@ -354,7 +353,7 @@ function land(c,o){
     if(k==='head'){steps.push(`Head hit doubles it: ${through} × 2 = ${through*2}.`);through*=2}
     const b=btm(c.bod);final=Math.max(1,through-b);
     steps.push(`BTM −${b} (BOD ${c.bod}): ${final} damage${through-b<1?' (minimum 1)':''}.`);
-    if(S.opt.staged&&(c.sp[k]||0)>0){c.sp[k]--;steps.push(`Staged penetration: ${L.n} armor drops to SP ${c.sp[k]}.`)}
+    
     setDmg(c,c.dmg+final);
     if(final>8&&k!=='torso'&&c.status!=='dead'){
       if(k==='head'){c.status='dead';steps.push(`More than 8 to the head: killed outright.`);ev.push(`${c.name}: head wound over 8. Dead.`)}
@@ -597,7 +596,7 @@ function render(){
   $('rnd').textContent=S.round;
   const cur=byId(S.cur);$('who').textContent=cur?`${cur.name} is up`:S.c.some(c=>c.init!=null)?'Press Next turn to begin':'Roll initiative to start';
   $('b-undo').disabled=!undo.length;
-  $('o-reroll').checked=S.opt.reroll;$('o-party').checked=S.opt.party;$('o-staged').checked=S.opt.staged;
+  $('o-reroll').checked=S.opt.reroll;$('o-party').checked=S.opt.party;
   $('sample-note').style.display=S.sample?'':'none';
   renderOrder();renderSaves();renderAtk();renderSel();
   $('log').innerHTML=S.log.length?S.log.map(e=>`<li><span>R${e.r}</span> ${esc(e.t)}</li>`).join(''):'<li>Nothing yet.</li>';
@@ -612,7 +611,7 @@ function doUndo(){if(!undo.length)return;S=JSON.parse(undo.pop());if(!byId(selId
 $('b-endnpc').onclick=()=>{snap();const n=S.c.filter(c=>c.side==='npc').length;S.c=S.c.filter(c=>c.side==='pc');S.saves=S.saves.filter(s=>byId(s.cid));S.c.forEach(c=>{c.init=null;c.roll=null;c.fast=false;if(c.status==='stunned')c.status='ok'});S.round=1;S.cur=null;S.acted=[];log(`Fight over. ${n} NPC${n===1?'':'s'} removed; PC wounds kept.`);S.sample=false;save();render()};
 $('b-clear').onclick=()=>{snap();S.c=[];S.saves=[];S.round=1;S.cur=null;S.acted=[];S.log=[];S.sample=false;selId=null;hit.last=null;save();render()};
 $('b-heal').onclick=()=>{snap();S.c.forEach(c=>{c.init=null;c.roll=null});S.round=1;S.cur=null;S.acted=[];log('Initiative cleared, back to round 1.');save();render()};
-for(const [id,k] of [['o-reroll','reroll'],['o-party','party'],['o-staged','staged']])$(id).onchange=e=>{S.opt[k]=e.target.checked;save()};
+for(const [id,k] of [['o-reroll','reroll'],['o-party','party']])$(id).onchange=e=>{S.opt[k]=e.target.checked;save()};
 $('add').onsubmit=addCombatants;
 $('presets').innerHTML=PRESETS.map((p,i)=>`<button type="button" class="sm" data-pre="${i}">${p.n}</button>`).join('');
 $('presets').onclick=e=>{const b=e.target.closest('[data-pre]');if(!b)return;const p=PRESETS[b.dataset.pre];
@@ -703,7 +702,7 @@ function start(d){
   let s=d&&d.S;
   if(!s){try{s=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}}
   S=s&&Array.isArray(s.c)?s:sampleState();
-  S.opt=Object.assign({reroll:true,party:false,staged:true},S.opt||{});S.saves=S.saves||[];S.acted=S.acted||[];S.log=S.log||[];
+  S.opt=Object.assign({reroll:true,party:false},S.opt||{});S.opt.staged=false;S.saves=S.saves||[];S.acted=S.acted||[];S.log=S.log||[];
   S.c.forEach(c=>{c.lost=c.lost||[];c.sp=c.sp||{}});
   if(S.sample&&!S.c.some(c=>c.init!=null)){rollInit();S.sample=true;const f=order()[0];startTurn(f);
   }
