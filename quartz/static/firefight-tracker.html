@@ -161,6 +161,7 @@ details summary{cursor:pointer;font-family:'Oswald';font-weight:700;text-transfo
       <div class="row">
         <label class="ck"><input type="checkbox" id="o-reroll"> Re-roll initiative every round</label>
         <label class="ck"><input type="checkbox" id="o-party"> Party initiative (one 1D10 for all PCs)</label>
+        <label class="ck"><input type="checkbox" id="o-staged"> Armor and cover wear (lose 1 SP per hit through)</label>
       </div>
       <div class="row" style="margin-top:6px">
         <button class="sm" id="b-endnpc">End fight: remove NPCs</button>
@@ -215,7 +216,7 @@ details summary{cursor:pointer;font-family:'Oswald';font-weight:700;text-transfo
         <li>Suppressive fire: anyone in the zone rolls Athletics + REF + 1D10 against rounds ÷ zone width in metres, or takes 1D6 rounds.</li>
         <li>Engaged (point blank): maximum damage. Extra actions stack: −3 on the second, −6 on the third.</li>
         <li>Hit location 1D10: 1 head, 2–4 torso, 5 right arm, 6 left arm, 7–8 right leg, 9–0 left leg.</li>
-        <li>Damage − armor SP (cover combined by the proportional rule). Head hits double what got through. Then − BTM. Anything past armor does at least 1.</li>
+        <li>Damage − armor SP (cover combined by the proportional rule). If it gets through, armor and cover each lose 1 SP. Head hits double what got through. Then − BTM. Anything past armor does at least 1.</li>
         <li>AP: armor at half SP and the damage that gets through is halved. AP rockets, and slugs against hard armor: half SP, damage not halved. Edged weapons vs soft armor: half SP. Mono blades: a third of soft SP, two thirds of hard.</li>
         <li>More than 8 points to a limb in one hit: limb is gone, Death save at Mortal 0. To the head: dead.</li>
         <li>Stun save every time damage is taken: 1D10 ≤ BOD − wound level penalty. Fail = out; roll again each turn to come back.</li>
@@ -266,7 +267,7 @@ function sampleState(){
   const c=[mk('Vex','pc',9,7,2,[0,18,18,0]),mk('Patch','pc',6,6,0,[0,14,14,0],3),mk('Jinx','pc',7,5,0,[0,10,10,0]),
     mk('Booster 1','npc',7,7,1,[0,14,14,0]),mk('Booster 2','npc',7,7,1,[0,14,14,0]),mk('Booster boss','npc',8,8,2,[10,18,18,0])];
   c[0].w={...gun(),skill:7,wa:1,reach:'Long',dmg:'5d6',mode:'full',rounds:20,rel:'5'};c[5].w={...gun(),skill:6,reach:'Mid',mode:'burst',rel:'5'};
-  return {c,round:1,cur:null,acted:[],log:[],saves:[],opt:{reroll:true,party:false,staged:false},sample:true};
+  return {c,round:1,cur:null,acted:[],log:[],saves:[],opt:{reroll:true,party:false,staged:true},sample:true};
 }
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 function snap(){undo.push(JSON.stringify(S));if(undo.length>60)undo.shift()}
@@ -346,14 +347,15 @@ function land(c,o){
   const cov=+o.cover||0;let stop=sp;
   if(cov>0){stop=prop(sp,cov);steps.push(`Cover SP ${cov} with armor ${sp} (proportional): stops ${stop}.`)}
   else steps.push(`Armor stops ${stop}.`);
-  let through=dr.total-stop,final=0;const ev=[];
+  let through=dr.total-stop,final=0,newCover;const ev=[];
+  if(through>0&&cov>0&&S.opt.staged){newCover=cov-1;steps.push(`Cover was beaten: its SP drops to ${newCover}.`)}
   if(through<=0){steps.push(`Nothing gets through. No damage, no stun save.`)}
   else{
     if(am[2]){const h=Math.floor(through/2);steps.push(`AP: ${through} through, halved to ${h}.`);through=h}
     if(k==='head'){steps.push(`Head hit doubles it: ${through} × 2 = ${through*2}.`);through*=2}
     const b=btm(c.bod);final=Math.max(1,through-b);
     steps.push(`BTM −${b} (BOD ${c.bod}): ${final} damage${through-b<1?' (minimum 1)':''}.`);
-    
+    if(S.opt.staged&&(c.sp[k]||0)>0){c.sp[k]--;steps.push(`Armor wear: ${L.n} armor drops to SP ${c.sp[k]}.`)}
     setDmg(c,c.dmg+final);
     if(final>8&&k!=='torso'&&c.status!=='dead'){
       if(k==='head'){c.status='dead';steps.push(`More than 8 to the head: killed outright.`);ev.push(`${c.name}: head wound over 8. Dead.`)}
@@ -362,13 +364,13 @@ function land(c,o){
     if(c.status!=='dead')addSave(c,'stun','Took damage');
     else S.saves=S.saves.filter(s=>s.cid!==c.id);
   }
-  return {steps,final,L,k,stop,total:dr.total,ev};
+  return {steps,final,L,k,stop,total:dr.total,ev,newCover};
 }
 function resolveHit(){
   const c=byId(selId);if(!c)return;
   const dr=dice(hit.dmg);if(!dr){hit.last={err:'Damage must be a number or dice like 3d6+1.'};renderSel();return}
   snap();
-  const r=land(c,{loc:hit.loc,dr,ammo:hit.ammo,cover:hit.cover}),ln=r.L.n.toLowerCase();
+  const r=land(c,{loc:hit.loc,dr,ammo:hit.ammo,cover:hit.cover}),ln=r.L.n.toLowerCase();if(r.newCover!==undefined)hit.cover=r.newCover;
   log(r.final?`${c.name} hit in the ${ln} for ${r.final} (${r.total} rolled). Now ${c.dmg}/40, ${LV[lvl(c.dmg)]||'unhurt'}.`:`${c.name} hit in the ${ln}, stopped by armor (${r.total} vs SP ${r.stop}).`);
   r.ev.forEach(log);
   hit.last={steps:r.steps,final:r.final,name:c.name,loc:r.L.n};
@@ -405,7 +407,7 @@ function volley(on,n,p,steps){
   for(let i=0;i<n;i++){
     if(on.status==='dead'){steps.push(`${on.name} is dead. No need to roll the last ${n-i}.`);break}
     const dr=(pb&&w.mode!=='sup'&&maxDice(w.dmg))||dice(w.dmg);
-    const r=land(on,{loc:w.mode!=='sup'&&A.called||'roll',dr,ammo:w.ammo,cover:A.cover});
+    const r=land(on,{loc:w.mode!=='sup'&&A.called||'roll',dr,ammo:w.ammo,cover:A.cover});if(r.newCover!==undefined)A.cover=r.newCover;
     steps.push(`Round ${i+1}: `+r.steps.join(' '));sum+=r.final;got++;by.push([r.L.n.toLowerCase(),r.final]);r.ev.forEach(x=>by.push(x));
   }
   return {sum,got,by};
@@ -596,7 +598,7 @@ function render(){
   $('rnd').textContent=S.round;
   const cur=byId(S.cur);$('who').textContent=cur?`${cur.name} is up`:S.c.some(c=>c.init!=null)?'Press Next turn to begin':'Roll initiative to start';
   $('b-undo').disabled=!undo.length;
-  $('o-reroll').checked=S.opt.reroll;$('o-party').checked=S.opt.party;
+  $('o-reroll').checked=S.opt.reroll;$('o-party').checked=S.opt.party;$('o-staged').checked=S.opt.staged;
   $('sample-note').style.display=S.sample?'':'none';
   renderOrder();renderSaves();renderAtk();renderSel();
   $('log').innerHTML=S.log.length?S.log.map(e=>`<li><span>R${e.r}</span> ${esc(e.t)}</li>`).join(''):'<li>Nothing yet.</li>';
@@ -611,7 +613,7 @@ function doUndo(){if(!undo.length)return;S=JSON.parse(undo.pop());if(!byId(selId
 $('b-endnpc').onclick=()=>{snap();const n=S.c.filter(c=>c.side==='npc').length;S.c=S.c.filter(c=>c.side==='pc');S.saves=S.saves.filter(s=>byId(s.cid));S.c.forEach(c=>{c.init=null;c.roll=null;c.fast=false;if(c.status==='stunned')c.status='ok'});S.round=1;S.cur=null;S.acted=[];log(`Fight over. ${n} NPC${n===1?'':'s'} removed; PC wounds kept.`);S.sample=false;save();render()};
 $('b-clear').onclick=()=>{snap();S.c=[];S.saves=[];S.round=1;S.cur=null;S.acted=[];S.log=[];S.sample=false;selId=null;hit.last=null;save();render()};
 $('b-heal').onclick=()=>{snap();S.c.forEach(c=>{c.init=null;c.roll=null});S.round=1;S.cur=null;S.acted=[];log('Initiative cleared, back to round 1.');save();render()};
-for(const [id,k] of [['o-reroll','reroll'],['o-party','party']])$(id).onchange=e=>{S.opt[k]=e.target.checked;save()};
+for(const [id,k] of [['o-reroll','reroll'],['o-party','party'],['o-staged','staged']])$(id).onchange=e=>{S.opt[k]=e.target.checked;save()};
 $('add').onsubmit=addCombatants;
 $('presets').innerHTML=PRESETS.map((p,i)=>`<button type="button" class="sm" data-pre="${i}">${p.n}</button>`).join('');
 $('presets').onclick=e=>{const b=e.target.closest('[data-pre]');if(!b)return;const p=PRESETS[b.dataset.pre];
@@ -702,7 +704,7 @@ function start(d){
   let s=d&&d.S;
   if(!s){try{s=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}}
   S=s&&Array.isArray(s.c)?s:sampleState();
-  S.opt=Object.assign({reroll:true,party:false},S.opt||{});S.opt.staged=false;S.saves=S.saves||[];S.acted=S.acted||[];S.log=S.log||[];
+  S.opt=Object.assign({reroll:true,party:false,staged:true},S.opt||{});S.saves=S.saves||[];S.acted=S.acted||[];S.log=S.log||[];
   S.c.forEach(c=>{c.lost=c.lost||[];c.sp=c.sp||{}});
   if(S.sample&&!S.c.some(c=>c.init!=null)){rollInit();S.sample=true;const f=order()[0];startTurn(f);
   }
